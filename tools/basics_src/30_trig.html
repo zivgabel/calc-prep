@@ -1,0 +1,162 @@
+
+<!-- ============================ PART C: TRIG ============================ -->
+<div data-part="trig" id="trig">
+<div class="part-head">
+  <div class="d">חלק ג'</div>
+  <h2>טריגונומטריה</h2>
+  <p>בקורס זוויות נמדדות ב<b>רדיאנים</b>, ו-\(\sin,\cos,\tan\) מוגדרים בעזרת <b>מעגל היחידה</b>. הערכים המיוחדים <b>לא</b> מופיעים בדף הנוסחאות – צריך לדעת אותם בעל פה (או לדעת לשחזר אותם מהמעגל).</p>
+  <nav class="toc" aria-label="תוכן חלק ג'">
+    <a href="#b10">רדיאנים ומעגל היחידה</a><a href="#b11">ערכים מיוחדים וגרפים</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<section class="topic" id="b10">
+<h3><span class="n">10</span>רדיאנים ומעגל היחידה</h3>
+<h4>מעלות ↔ רדיאנים</h4>
+<p>סיבוב שלם הוא \(360^\circ\), וברדיאנים הוא \(2\pi\) (ההיקף של מעגל ברדיוס 1). מכאן כל ההמרות: <span class="nosheet">לזכור בעל פה</span></p>
+\[2\pi=360^\circ\qquad\pi=180^\circ\qquad\frac\pi2=90^\circ\]
+\[\frac\pi3=60^\circ\qquad\frac\pi4=45^\circ\qquad\frac\pi6=30^\circ\]
+<p>כדי להמיר מעלות לרדיאנים כופלים ב-\(\frac{\pi}{180}\); מרדיאנים למעלות כופלים ב-\(\frac{180}{\pi}\) (או פשוט מציבים \(\pi=180^\circ\)).</p>
+
+<div class="ex"><header>דוגמה 10.1 · המרות</header><div class="body">
+<p class="q">(א) המירו \(150^\circ\) לרדיאנים. &nbsp; (ב) המירו \(\frac{3\pi}{4}\) למעלות.</p>
+<steps>
+# (א)
+150^\circ\cdot\frac{\pi}{180^\circ}=\frac{150\pi}{180} || כופלים ב-\(\frac{\pi}{180}\)
+! =\frac{5\pi}{6} || מצמצמים ב-30
+# (ב)
+\frac{3\pi}{4}=\frac{3\cdot180^\circ}{4} || מציבים \(\pi=180^\circ\)
+! =\frac{540^\circ}{4}=135^\circ || \(3\cdot180=540\), ומחלקים ב-4
+</steps>
+</div></div>
+
+<h4>מעגל היחידה</h4>
+<p>מעגל היחידה הוא מעגל ברדיוס 1 שמרכזו בראשית. מודדים זווית \(\alpha\) מהחלק החיובי של ציר x, <b>נגד כיוון השעון</b> (זווית שלילית – עם כיוון השעון). הקרן פוגשת את המעגל בנקודה אחת, ו<b>זו ההגדרה</b>:</p>
+<div class="callout memo"><span class="tag">לזכור בעל פה – ההגדרה</span>
+<p>הנקודה על מעגל היחידה בזווית \(\alpha\) היא \((\cos\alpha,\ \sin\alpha)\): <b>הקוסינוס הוא שיעור ה-x, והסינוס הוא שיעור ה-y</b>.</p>
+<p>\(\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}\), &nbsp; \(\cot\alpha=\dfrac{\cos\alpha}{\sin\alpha}\).</p>
+<p>\(\sin^2\alpha+\cos^2\alpha=1\) – פיתגורס בתוך המעגל (\(x^2+y^2=1\)). לא בדף!</p>
+<p>\(-1\le\sin\alpha\le1\), &nbsp; \(-1\le\cos\alpha\le1\) – כי הנקודה על מעגל ברדיוס 1.</p>
+</div>
+<figure class="narrow">{{fig:uc_def}}<figcaption>הזווית \(\alpha=\frac\pi3\). הקטע הירוק (על ציר x) הוא \(\cos\alpha=\frac12\); הקטע האדום (גובה) הוא \(\sin\alpha=\frac{\sqrt3}2\).</figcaption></figure>
+
+<h4>הרביעים והסימנים</h4>
+<p>הצירים מחלקים את המעגל לארבעה רביעים, ממוספרים נגד כיוון השעון. הסימן של cos הוא הסימן של x, והסימן של sin הוא הסימן של y: <span class="nosheet">לזכור בעל פה</span></p>
+<div class="tbl"><table class="c">
+<thead><tr><th>רביע</th><th>זוויות</th><th>\(\sin\)</th><th>\(\cos\)</th><th>\(\tan\)</th></tr></thead>
+<tbody>
+<tr><td>I</td><td>\(0\lt\alpha\lt\frac\pi2\)</td><td>+</td><td>+</td><td>+</td></tr>
+<tr><td>II</td><td>\(\frac\pi2\lt\alpha\lt\pi\)</td><td>+</td><td>−</td><td>−</td></tr>
+<tr><td>III</td><td>\(\pi\lt\alpha\lt\frac{3\pi}2\)</td><td>−</td><td>−</td><td>+</td></tr>
+<tr><td>IV</td><td>\(\frac{3\pi}2\lt\alpha\lt2\pi\)</td><td>−</td><td>+</td><td>−</td></tr>
+</tbody></table></div>
+<p>כדי לזכור: ברביע I הכול חיובי; ב-II רק sin; ב-III רק tan; ב-IV רק cos.</p>
+<p><b>מחזוריות:</b> הוספת סיבוב שלם (\(2\pi\)) מחזירה לאותה נקודה, ולכן \(\sin(\alpha+2\pi)=\sin\alpha\) ו-\(\cos(\alpha+2\pi)=\cos\alpha\). ל-tan ול-cot המחזור קצר יותר: \(\pi\). <span class="nosheet">לזכור בעל פה</span></p>
+
+<check>
+<cq>
+<q>המירו: \(210^\circ\) לרדיאנים, ו-\(\frac{5\pi}{3}\) למעלות.</q>
+<p>\(\frac{7\pi}{6}\) ו-\(300^\circ\).</p>
+<steps>
+210\cdot\frac{\pi}{180}=\frac{210\pi}{180}=\frac{7\pi}{6} || מצמצמים ב-30
+! \frac{5\pi}{3}=\frac{5\cdot180^\circ}{3}=300^\circ || מציבים \(\pi=180^\circ\)
+</steps>
+</cq>
+<cq>
+<q>הזווית \(\alpha\) ברביע III. מה הסימנים של \(\sin\alpha\), \(\cos\alpha\) ו-\(\tan\alpha\)?</q>
+<p>\(\sin\alpha\lt0\), \(\cos\alpha\lt0\), \(\tan\alpha\gt0\).</p>
+<p>ברביע III הנקודה משמאל לציר y (x שלילי → cos שלילי) ומתחת לציר x (y שלילי → sin שלילי). tan הוא מנה של שני שליליים, ולכן חיובי.</p>
+</cq>
+<cq>
+<q>ידוע ש-\(\sin\alpha=\frac35\) ו-\(\alpha\) ברביע II. מצאו את \(\cos\alpha\).</q>
+<p>\(\cos\alpha=-\frac45\)</p>
+<steps>
+\cos^2\alpha=1-\sin^2\alpha || מהזהות \(\sin^2\alpha+\cos^2\alpha=1\)
+=1-\frac9{25}=\frac{16}{25} || \(\sin^2\alpha=\left(\frac35\right)^2=\frac9{25}\), ו-\(1=\frac{25}{25}\)
+\cos\alpha=\pm\frac45 || שורש: שתי אפשרויות
+! \cos\alpha=-\frac45 || ברביע II הקוסינוס שלילי
+</steps>
+</cq>
+</check>
+</section>
+
+<section class="topic" id="b11">
+<h3><span class="n">11</span>הערכים המיוחדים של sin, cos, tan</h3>
+<div class="callout memo"><span class="tag">לזכור בעל פה – לא בדף הנוסחאות</span>
+<div class="tbl"><table class="c">
+<thead><tr><th>\(\alpha\)</th><th>\(0\)</th><th>\(\frac\pi6\)</th><th>\(\frac\pi4\)</th><th>\(\frac\pi3\)</th><th>\(\frac\pi2\)</th><th>\(\pi\)</th><th>\(\frac{3\pi}2\)</th></tr></thead>
+<tbody>
+<tr><th>מעלות</th><td>\(0^\circ\)</td><td>\(30^\circ\)</td><td>\(45^\circ\)</td><td>\(60^\circ\)</td><td>\(90^\circ\)</td><td>\(180^\circ\)</td><td>\(270^\circ\)</td></tr>
+<tr><th>\(\sin\)</th><td>\(0\)</td><td>\(\frac12\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac{\sqrt3}2\)</td><td>\(1\)</td><td>\(0\)</td><td>\(-1\)</td></tr>
+<tr><th>\(\cos\)</th><td>\(1\)</td><td>\(\frac{\sqrt3}2\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac12\)</td><td>\(0\)</td><td>\(-1\)</td><td>\(0\)</td></tr>
+<tr><th>\(\tan\)</th><td>\(0\)</td><td>\(\frac{\sqrt3}3=\frac1{\sqrt3}\)</td><td>\(1\)</td><td>\(\sqrt3\)</td><td>לא קיים</td><td>\(0\)</td><td>לא קיים</td></tr>
+<tr><th>\(\cot\)</th><td>לא קיים</td><td>\(\sqrt3\)</td><td>\(1\)</td><td>\(\frac1{\sqrt3}\)</td><td>\(0\)</td><td>לא קיים</td><td>\(0\)</td></tr>
+</tbody></table></div>
+<p><b>טריק לשורת ה-sin:</b> \(\frac{\sqrt0}2,\ \frac{\sqrt1}2,\ \frac{\sqrt2}2,\ \frac{\sqrt3}2,\ \frac{\sqrt4}2\) עבור \(0,\frac\pi6,\frac\pi4,\frac\pi3,\frac\pi2\). שורת ה-cos היא אותה שורה בסדר הפוך. tan = sin חלקי cos.</p>
+</div>
+<figure>{{fig:uc_all}}<figcaption>הזוויות המיוחדות ברביע הראשון, והנקודות \((\cos\alpha,\sin\alpha)\) שלהן. שאר הרביעים הם "השתקפויות" של הרביע הראשון.</figcaption></figure>
+
+<h4>זוויות מחוץ לרביע הראשון</h4>
+<div class="recipe"><span class="tag">מתכון</span><h5>לחשב sin / cos / tan של זווית כמו \(\frac{5\pi}6\), \(\frac{4\pi}3\), \(-\frac\pi4\)</h5>
+<ol>
+<li><div>כותבים את הזווית כ-\(\pi-\beta\), \(\pi+\beta\) או \(2\pi-\beta\), כש-\(\beta\) היא \(\frac\pi6,\frac\pi4\) או \(\frac\pi3\) ("זווית הייחוס").</div></li>
+<li><div>הערך המוחלט שווה לערך של \(\beta\) מהטבלה.</div></li>
+<li><div>הסימן נקבע לפי הרביע (טבלת הסימנים בסעיף 10).</div></li>
+<li><div>לזווית שלילית: \(\sin(-x)=-\sin x\), \(\cos(-x)=\cos x\), \(\tan(-x)=-\tan x\) <span class="sheet">בדף הנוסחאות</span></div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 11.1 · ארבע זוויות</header><div class="body">
+<p class="q">חשבו: \(\sin\frac{5\pi}6\), \(\cos\frac{2\pi}3\), \(\cos\frac{7\pi}6\), \(\tan\left(-\frac\pi4\right)\).</p>
+<steps>
+# \(\sin\frac{5\pi}6\)
+\frac{5\pi}6=\pi-\frac\pi6 || רביע II, זווית ייחוס \(\frac\pi6\)
+! \sin\frac{5\pi}6=+\sin\frac\pi6=\frac12 || ברביע II sin חיובי
+# \(\cos\frac{2\pi}3\)
+\frac{2\pi}3=\pi-\frac\pi3 || רביע II, זווית ייחוס \(\frac\pi3\)
+! \cos\frac{2\pi}3=-\cos\frac\pi3=-\frac12 || ברביע II cos שלילי
+# \(\cos\frac{7\pi}6\)
+\frac{7\pi}6=\pi+\frac\pi6 || רביע III, זווית ייחוס \(\frac\pi6\)
+! \cos\frac{7\pi}6=-\cos\frac\pi6=-\frac{\sqrt3}2 || ברביע III cos שלילי
+# \(\tan\left(-\frac\pi4\right)\)
+\tan\left(-\frac\pi4\right)=-\tan\frac\pi4 || tan אי-זוגית (בדף הנוסחאות)
+! =-1 || \(\tan\frac\pi4=1\)
+</steps>
+</div></div>
+
+<h4>הגרפים <span class="sheet">בדף הנוסחאות</span></h4>
+<figure>{{fig:g_sin}}<figcaption>\(y=\sin x\): מחזור \(2\pi\), ערכים בין ‎−1 ל-1, מתאפסת ב-\(x=0,\pm\pi,\pm2\pi,\dots\)</figcaption></figure>
+<figure>{{fig:g_cos}}<figcaption>\(y=\cos x\): אותו גל כמו sin, מוזז ב-\(\frac\pi2\). ב-\(x=0\) שווה 1. מתאפסת ב-\(x=\pm\frac\pi2,\pm\frac{3\pi}2,\dots\)</figcaption></figure>
+<figure>{{fig:g_tan}}<figcaption>\(y=\tan x\): מחזור \(\pi\). לא מוגדרת איפה ש-\(\cos x=0\) (\(x=\frac\pi2+\pi k\)) – שם יש אסימפטוטות אנכיות (הקווים המקווקווים).</figcaption></figure>
+
+<check>
+<cq>
+<q>חשבו: \(\sin\frac{2\pi}3\) ו-\(\cos\pi\).</q>
+<p>\(\frac{\sqrt3}2\) ו-\(-1\).</p>
+<steps>
+\frac{2\pi}3=\pi-\frac\pi3\Rightarrow\sin\frac{2\pi}3=\sin\frac\pi3=\frac{\sqrt3}2 || רביע II, sin חיובי
+! \cos\pi=-1 || הנקודה בזווית \(\pi\) היא \((-1,0)\), והקוסינוס הוא שיעור ה-x
+</steps>
+</cq>
+<cq>
+<q>חשבו: \(\sin^2\frac\pi3+\cos^2\frac\pi3\) – פעם מהטבלה ופעם בלי טבלה.</q>
+<p>\(1\)</p>
+<steps>
+\left(\frac{\sqrt3}2\right)^2+\left(\frac12\right)^2=\frac34+\frac14 || מהטבלה
+=1 || \(\frac34+\frac14=\frac44\)
+! \sin^2\alpha+\cos^2\alpha=1 || בלי טבלה: זו הזהות הבסיסית, והיא נכונה לכל זווית \(\alpha\)
+</steps>
+</cq>
+<cq>
+<q>חשבו: \(\tan\frac{3\pi}4\).</q>
+<p>\(-1\)</p>
+<steps>
+\frac{3\pi}4=\pi-\frac\pi4 || רביע II, זווית ייחוס \(\frac\pi4\)
+! \tan\frac{3\pi}4=-\tan\frac\pi4=-1 || ברביע II tan שלילי
+</steps>
+</cq>
+</check>
+</section>
+
+</div></main>
+</div>

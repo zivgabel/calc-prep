@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>מאגר השאלות הרשמי – חדו"א 1</title>
+<meta name="description" content="שאלות אמריקאיות בפורמט של מבחן האמצע בחדו"א 1, עם פתרון שלב אחרי שלב והסבר למה כל תשובה שגויה שגויה">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="exam.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script defer src="site.js"></script>
+<script defer src="exam.js"></script>
+</head>
+<body data-part="exam">
+<nav class="topbar" aria-label="ניווט">
+  <div class="in">
+    <b>חדו"א 1 · מבחנים</b>
+    <a class="pill go" href="exams.html">כל המבחנים</a>
+    <a class="pill" data-part="basics" href="basics.html">רקע מאפס</a>
+    <a class="pill" data-part="sets" href="guide.html">חומר הקורס</a>
+    <a class="pill" data-part="lim" href="formulas.html">דף נוסחאות</a>
+    <a class="pill" href="index.html">דף הבית</a>
+    <button class="pill btn" id="themeBtn" type="button">מצב תצוגה</button>
+  </div>
+</nav>
+
+<header class="hero xhero">
+  <div class="kicker">חשבון דיפרנציאלי ואינטגרלי 1 · מבחן אמצע · פונקציות וגבולות</div>
+  <h1>מאגר השאלות הרשמי</h1>
+  <p class="lede">כל השאלות מקובץ שאלות המבחן של הקורס, פתורות שלב אחרי שלב. בקובץ המקורי יש מספור כפול (השאלות 24–27 מופיעות פעמיים, עם שאלות שונות) ושאלה 22 זהה לשאלה 19 – כאן השאלות ממוספרות מחדש 1–35, והכפילות של שאלה 22 הושמטה. ליד כל שאלה כתוב מה היה המספר שלה בקובץ. בדקנו כל תשובה מחדש (גם במחשב) – והתשובות המסומנות בקובץ נכונות בכולן.</p>
+  <p class="lede">35 שאלות אמריקאיות, תשובה אחת נכונה בכל שאלה. מסמנים תשובה בכל שאלה ובסוף לוחצים <b>"סיום ובדיקה"</b>. ליד כל שאלה יש פתרון שלב אחרי שלב, הסבר למה כל תשובה אחרת שגויה, וקישור למתכון המתאים בחומר הקורס.</p>
+  <div class="xbar">
+    <button class="xbtn" type="button" data-act="print-exam">🖨 הדפסת המבחן</button>
+    <button class="xbtn" type="button" data-act="print-key">🖨 הדפסת דף התשובות המנומק</button>
+    <button class="xbtn ghost" type="button" data-act="reset">התחלה מחדש</button>
+  </div>
+  <p class="xprog" aria-live="polite"></p>
+</header>
+<main class="xwrap" data-exam="bank">
+<article class="xq" id="q1" data-a="3">
+<h3><span class="xn">1</span><small>ערכים של sin ו-cos</small><span class="src">בקובץ: שאלה 1</span></h3>
+<div class="xstem"><p>ערכו של הביטוי \(\sin\left(-\frac{\pi}{6}\right)+\cos\left(-\frac{\pi}{6}\right)\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(0\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(\frac{\sqrt3+1}{2}\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-1\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(\frac{\sqrt3-1}{2}\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ד</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[\sin\left(-\frac{\pi}{6}\right)=-\sin\frac{\pi}{6}\]</div><div class="why">sin אי-זוגית: \(\sin(-x)=-\sin x\) (בדף הנוסחאות)</div></div>
+<div class="st"><div class="m">\[=-\frac12\]</div><div class="why">\(\sin\frac{\pi}{6}=\frac12\) – ערך ממעגל היחידה (לזכור בעל פה)</div></div>
+<div class="st"><div class="m">\[\cos\left(-\frac{\pi}{6}\right)=\cos\frac{\pi}{6}\]</div><div class="why">cos זוגית: \(\cos(-x)=\cos x\) (בדף הנוסחאות)</div></div>
+<div class="st"><div class="m">\[=\frac{\sqrt3}{2}\]</div><div class="why">\(\cos\frac{\pi}{6}=\frac{\sqrt3}{2}\) (לזכור בעל פה)</div></div>
+<div class="st"><div class="m">\[-\frac12+\frac{\sqrt3}{2}\]</div><div class="why">מחברים את שני החלקים</div></div>
+<div class="st res"><div class="m">\[=\frac{\sqrt3-1}{2}\]</div><div class="why">מכנה משותף 2</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> יוצא אם חושבים ש-\(\sin(-\frac{\pi}{6})\) ו-\(\cos(-\frac{\pi}{6})\) מבטלים זה את זה. הם בסימנים הפוכים, אבל לא באותו גודל: \(\frac12\ne\frac{\sqrt3}{2}\).</li><li><b>ב.</b> זו התשובה של מי ששוכח שהסינוס של זווית שלילית הוא שלילי (sin אי-זוגית) וכותב \(+\frac12\) במקום \(-\frac12\).</li><li><b>ג.</b> יוצא משתי טעויות: גם הופכים את סימן הקוסינוס (אבל cos זוגית – הסימן לא משתנה), וגם מבלבלים \(\cos\frac{\pi}{6}\) עם \(\cos\frac{\pi}{3}=\frac12\): \(-\frac12-\frac12=-1\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-trig-value">ערך של ביטוי כמו \(\sin(-\frac\pi4)+\cos(-\frac\pi3)\)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q2" data-a="0">
+<h3><span class="xn">2</span><small>טענות על ln</small><span class="src">בקובץ: שאלה 2</span></h3>
+<div class="xstem"><p>נתונה הפונקציה \(y=\ln\left(x^2+0.8\right)\). לפניך שתי טענות:
+<ol class="claims"><li>הפונקציה הנתונה מוגדרת <b>לכל</b> \(x\).</li><li>ערכים של הפונקציה הנתונה (ערכים של \(y\)) <b>חיוביים בלבד</b>.</li></ol></p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">הטענה הראשונה נכונה, והטענה השנייה שגויה.</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">הטענה הראשונה שגויה, והטענה השנייה נכונה.</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">שתי הטענות נכונות.</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">שתי הטענות שגויות.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="cap">טענה 1: מוגדרת לכל x?</div>
+<div class="st"><div class="m">\[x^2\ge0\]</div><div class="why">ריבוע של מספר אף פעם לא שלילי</div></div>
+<div class="st"><div class="m">\[x^2+0.8\ge0.8\]</div><div class="why">מוסיפים 0.8 לשני האגפים</div></div>
+<div class="st"><div class="m">\[x^2+0.8\gt0\]</div><div class="why">ln מוגדר כשמה שבתוכו חיובי ממש – וכאן זה תמיד מתקיים, טענה 1 נכונה</div></div>
+<div class="cap">טענה 2: ערכים חיוביים בלבד?</div>
+<div class="st"><div class="m">\[\ln(\ldots)\gt0 \iff (\ldots)\gt1\]</div><div class="why">ln חיובי רק כשמה שבתוכו גדול מ-1 (כי \(\ln1=0\) – לזכור בעל פה)</div></div>
+<div class="st"><div class="m">\[x=0:\ \ x^2+0.8=0.8\]</div><div class="why">בודקים את הנקודה שבה הביטוי הכי קטן</div></div>
+<div class="st"><div class="m">\[0.8\lt1\ \Rightarrow\ \ln0.8\lt0\]</div><div class="why">ln של מספר בין 0 ל-1 שלילי</div></div>
+<div class="st res"><div class="m">\[y(0)=\ln0.8\approx-0.22\lt0\]</div><div class="why">יש ערך שלילי → טענה 2 שגויה. התשובה: א</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> טענה 1 דווקא נכונה: \(x^2+0.8\ge0.8\gt 0\), אז אין x 'אסור'.</li><li><b>ג.</b> טענה 2 הייתה נכונה רק אם המספר שנוסף ל-\(x^2\) היה לפחות 1 (ראו שאלה 5). כאן ב-\(x=0\) יוצא \(\ln0.8\lt 0\).</li><li><b>ד.</b> טענה 1 נכונה – הביטוי שבתוך ה-ln חיובי לכל x.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-lnc">טענות על \(y=\ln(x^2+c)\): מוגדרת לכל x? ערכים חיוביים בלבד?</a></p>
+</div></details>
+</article>
+<article class="xq" id="q3" data-a="2">
+<h3><span class="xn">3</span><small>זוגיות</small><span class="src">בקובץ: שאלה 3</span></h3>
+<div class="xstem"><p>מבין הפונקציות הבאות, <b>פונקציה חסרת זוגיות</b> היא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(y=x\ln x^2\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(y=x^2\ln x^2\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(y=x\ln^2x\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(y=\frac{x}{\ln x^2}\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ג</b></p>
+<p>קודם בודקים את <b>תחום ההגדרה</b> – אם הוא לא סימטרי סביב 0, הפונקציה חסרת זוגיות ואין צורך להמשיך.</p>
+<div class="steps">
+<div class="cap">תחום ההגדרה</div>
+<div class="st"><div class="m">\[\ln x^2:\ \ x^2\gt0\iff x\ne0\]</div><div class="why">בא', ב', ד' יש \(\ln(x^2)\): התחום \(x\ne0\) – סימטרי (בד' גם \(x\ne\pm1\), עדיין סימטרי)</div></div>
+<div class="st"><div class="m">\[\ln^2x=(\ln x)^2:\ \ x\gt0\]</div><div class="why">בג' יש \(\ln x\) עצמו (בריבוע) – מוגדר רק ל-x חיובי</div></div>
+<div class="st"><div class="m">\[x=1\in D,\quad x=-1\notin D\]</div><div class="why">תחום לא סימטרי → ג' לא זוגית ולא אי-זוגית</div></div>
+<div class="cap">בדיקה של השאר: מציבים \(-x\)</div>
+<div class="st"><div class="m">\[(-x)\ln(-x)^2=-x\ln x^2\]</div><div class="why">א': \((-x)^2=x^2\), לכן \(f(-x)=-f(x)\) – אי-זוגית</div></div>
+<div class="st"><div class="m">\[(-x)^2\ln(-x)^2=x^2\ln x^2\]</div><div class="why">ב': \(f(-x)=f(x)\) – זוגית</div></div>
+<div class="st"><div class="m">\[\frac{-x}{\ln(-x)^2}=-\frac{x}{\ln x^2}\]</div><div class="why">ד': \(f(-x)=-f(x)\) – אי-זוגית</div></div>
+<div class="st res"><div class="m">\[y=x\ln^2x\]</div><div class="why">היחידה חסרת הזוגיות: ג</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> \(f(-x)=-x\ln x^2=-f(x)\) – היא אי-זוגית, כלומר יש לה זוגיות.</li><li><b>ב.</b> \(f(-x)=x^2\ln x^2=f(x)\) – זוגית.</li><li><b>ד.</b> \(f(-x)=-f(x)\) – אי-זוגית. המלכודת: \(\ln x^2\) מוגדר גם ל-x שלילי, בניגוד ל-\(\ln^2x=(\ln x)^2\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-parity">זוגית / אי-זוגית / חסרת זוגיות</a></p>
+</div></details>
+</article>
+<article class="xq" id="q4" data-a="3">
+<h3><span class="xn">4</span><small>תחום הגדרה</small><span class="src">בקובץ: שאלה 4</span></h3>
+<div class="xstem"><p>תחום ההגדרה של הפונקציה \(f(x)=\frac{\sqrt{2x+3}}{\sqrt{3x-2}}\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(x\ge-\frac32\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(x\gt \frac23\) או \(x\le-\frac32\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-\frac32\le x\lt \frac23\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(x\gt \frac23\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ד</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[2x+3\ge0\]</div><div class="why">מתחת לשורש (במונה) – לא שלילי</div></div>
+<div class="st"><div class="m">\[2x\ge-3\]</div><div class="why">מחסירים 3</div></div>
+<div class="st"><div class="m">\[x\ge-\frac32\]</div><div class="why">מחלקים ב-2 (חיובי – הכיוון נשאר)</div></div>
+<div class="st"><div class="m">\[3x-2\gt0\]</div><div class="why">שורש במכנה: מתחת לשורש לא שלילי, וגם המכנה \(\ne0\) → חיובי ממש</div></div>
+<div class="st"><div class="m">\[x\gt\frac23\]</div><div class="why">מוסיפים 2 ומחלקים ב-3</div></div>
+<div class="st"><div class="m">\[x\ge-\frac32\ \ \text{and}\ \ x\gt\frac23\]</div><div class="why">כל התנאים חייבים להתקיים יחד (and = וגם) → חיתוך</div></div>
+<div class="st res"><div class="m">\[x\gt\frac23\]</div><div class="why">כל מספר שגדול מ-\(\frac23\) גדול גם מ-\(-\frac32\)</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> זה רק התנאי של המונה – שכחו את השורש שבמכנה.</li><li><b>ב.</b> זה הפתרון של \(\frac{2x+3}{3x-2}\ge0\) – כאילו יש שורש אחד על כל השבר. אבל יש שני שורשים נפרדים: ב-\(x\le-\frac32\) שני הביטויים שליליים, ואין שורש למספר שלילי.</li><li><b>ג.</b> בתחום הזה \(3x-2\lt 0\) – שורש של מספר שלילי במכנה. זה בדיוק התחום ה'אסור'.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-domain">תחום הגדרה (שורשים, לוגריתמים, מכנים, arcsin/arccos)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q5" data-a="2">
+<h3><span class="xn">5</span><small>טענות על ln</small><span class="src">בקובץ: שאלה 5</span></h3>
+<div class="xstem"><p>נתונה הפונקציה \(y=\ln\left(x^2+1.8\right)\). לפניך שתי טענות:
+<ol class="claims"><li>הפונקציה הנתונה מוגדרת <b>לכל</b> \(x\).</li><li>ערכים של הפונקציה הנתונה (ערכים של \(y\)) <b>חיוביים בלבד</b>.</li></ol></p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">הטענה הראשונה נכונה, והטענה השנייה שגויה.</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">הטענה הראשונה שגויה, והטענה השנייה נכונה.</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">שתי הטענות נכונות.</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">שתי הטענות שגויות.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ג</b></p>
+<div class="steps">
+<div class="cap">טענה 1</div>
+<div class="st"><div class="m">\[x^2\ge0\]</div><div class="why">ריבוע אף פעם לא שלילי</div></div>
+<div class="st"><div class="m">\[x^2+1.8\ge1.8\gt0\]</div><div class="why">מוסיפים 1.8 – תמיד חיובי, לכן ln מוגדר לכל x: טענה 1 נכונה</div></div>
+<div class="cap">טענה 2</div>
+<div class="st"><div class="m">\[x^2+1.8\ge1.8\gt1\]</div><div class="why">הביטוי שבתוך ה-ln תמיד גדול מ-1</div></div>
+<div class="st"><div class="m">\[\ln(x^2+1.8)\ge\ln1.8\]</div><div class="why">ln פונקציה עולה – מספר גדול יותר נותן ln גדול יותר</div></div>
+<div class="st"><div class="m">\[\ln1.8\gt\ln1=0\]</div><div class="why">\(\ln1=0\) (לזכור בעל פה)</div></div>
+<div class="st res"><div class="m">\[y\ge\ln1.8\gt0\]</div><div class="why">כל הערכים חיוביים → טענה 2 נכונה. התשובה: ג</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> גם טענה 2 נכונה: הערך הקטן ביותר הוא \(\ln1.8\gt 0\).</li><li><b>ב.</b> טענה 1 נכונה – \(x^2+1.8\) תמיד חיובי.</li><li><b>ד.</b> שתיהן נכונות; ההבדל משאלה 2 הוא שכאן הקבוע 1.8 גדול מ-1.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-lnc">טענות על \(y=\ln(x^2+c)\): מוגדרת לכל x? ערכים חיוביים בלבד?</a></p>
+</div></details>
+</article>
+<article class="xq" id="q6" data-a="3">
+<h3><span class="xn">6</span><small>ערכי arcsin ו-arccos</small><span class="src">בקובץ: שאלה 6</span></h3>
+<div class="xstem"><p>ערכו של הביטוי \(\arcsin\left(-\frac12\right)+\arccos\left(\frac12\right)\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(0\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(\frac{\pi}{2}\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(\frac{\pi}{12}\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(\frac{\pi}{6}\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ד</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[\arcsin\left(-\frac12\right)=-\arcsin\frac12\]</div><div class="why">arcsin אי-זוגית</div></div>
+<div class="st"><div class="m">\[\arcsin\frac12=\frac{\pi}{6}\]</div><div class="why">הזווית בטווח \([-\frac{\pi}{2},\frac{\pi}{2}]\) שהסינוס שלה \(\frac12\) (טווח arcsin – לזכור בעל פה)</div></div>
+<div class="st"><div class="m">\[\arcsin\left(-\frac12\right)=-\frac{\pi}{6}\]</div><div class="why">מצרפים את שתי השורות</div></div>
+<div class="st"><div class="m">\[\arccos\frac12=\frac{\pi}{3}\]</div><div class="why">הזווית בטווח \([0,\pi]\) שהקוסינוס שלה \(\frac12\)</div></div>
+<div class="st"><div class="m">\[-\frac{\pi}{6}+\frac{\pi}{3}=-\frac{\pi}{6}+\frac{2\pi}{6}\]</div><div class="why">מכנה משותף 6</div></div>
+<div class="st res"><div class="m">\[=\frac{\pi}{6}\]</div><div class="why">מצמצמים: \(\frac{2\pi}{6}-\frac{\pi}{6}=\frac{\pi}{6}\)</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> יוצא אם חושבים ש-\(\arccos\frac12=\frac{\pi}{6}\) (מבלבלים עם arcsin): \(-\frac{\pi}{6}+\frac{\pi}{6}=0\).</li><li><b>ב.</b> יוצא אם שוכחים את המינוס של \(\arcsin(-\frac12)\): \(\frac{\pi}{6}+\frac{\pi}{3}=\frac{\pi}{2}\).</li><li><b>ג.</b> יוצא אם כותבים \(\arccos\frac12=\frac{\pi}{4}\) (מבלבלים עם \(\cos\frac{\pi}{4}=\frac{\sqrt2}{2}\)): \(-\frac{\pi}{6}+\frac{\pi}{4}=\frac{\pi}{12}\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-arc">ערך של \(\arcsin\), \(\arccos\), \(\arctan\), \(\text{arccot}\)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q7" data-a="2">
+<h3><span class="xn">7</span><small>זוגיות</small><span class="src">בקובץ: שאלה 7</span></h3>
+<div class="xstem"><p>מבין הפונקציות הבאות, <b>הפונקציה הזוגית</b> היא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(y=\frac{x^3}{\ln|x|}\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(y=\frac{\ln|x|}{x^3}\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(y=\frac{x^2+1}{\ln|x|}\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(y=\frac{x^3+1}{\ln|x|}\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ג</b></p>
+<div class="steps">
+<div class="cap">תחום</div>
+<div class="st"><div class="m">\[x\ne0,\ \ \ln|x|\ne0\iff x\ne\pm1\]</div><div class="why">תחום סימטרי בכל הארבע, אז בודקים \(f(-x)\)</div></div>
+<div class="st"><div class="m">\[\ln|-x|=\ln|x|\]</div><div class="why">\(|-x|=|x|\) – החלק הזה זוגי</div></div>
+<div class="cap">כל אחת</div>
+<div class="st"><div class="m">\[\frac{(-x)^3}{\ln|x|}=-\frac{x^3}{\ln|x|}\]</div><div class="why">א': \((-x)^3=-x^3\) – אי-זוגית</div></div>
+<div class="st"><div class="m">\[\frac{\ln|x|}{(-x)^3}=-\frac{\ln|x|}{x^3}\]</div><div class="why">ב': אי-זוגית</div></div>
+<div class="st"><div class="m">\[\frac{(-x)^2+1}{\ln|x|}=\frac{x^2+1}{\ln|x|}\]</div><div class="why">ג': \((-x)^2=x^2\) → \(f(-x)=f(x)\) – זוגית</div></div>
+<div class="st"><div class="m">\[\frac{-x^3+1}{\ln|x|}\]</div><div class="why">ד': לא \(f(x)\) ולא \(-f(x)\) (למשל ב-\(x=2\): המונה 9, ב-\(x=-2\): \(-7\)) – חסרת זוגיות</div></div>
+<div class="st res"><div class="m">\[y=\frac{x^2+1}{\ln|x|}\]</div><div class="why">התשובה: ג</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> \(x^3\) אי-זוגית ו-\(\ln|x|\) זוגית; אי-זוגית חלקי זוגית = אי-זוגית.</li><li><b>ב.</b> זוגית חלקי אי-זוגית = אי-זוגית.</li><li><b>ד.</b> \(x^3+1\) חסרת זוגיות (חיבור של אי-זוגית וקבוע), ולכן גם המנה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-parity">זוגית / אי-זוגית / חסרת זוגיות</a></p>
+</div></details>
+</article>
+<article class="xq" id="q8" data-a="2">
+<h3><span class="xn">8</span><small>תחום הגדרה</small><span class="src">בקובץ: שאלה 8</span></h3>
+<div class="xstem"><p>תחום ההגדרה של הפונקציה \(f(x)=\arcsin\left(1-x^2\right)\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(-1\le x\le1\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(x\ge\sqrt2\) או \(x\le-\sqrt2\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-\sqrt2\le x\le\sqrt2\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(-\sqrt2\lt x\lt \sqrt2\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ג</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[-1\le 1-x^2\le1\]</div><div class="why">arcsin מוגדרת רק למספרים בין \(-1\) ל-\(1\), כולל הקצוות (לזכור בעל פה)</div></div>
+<div class="st"><div class="m">\[-2\le -x^2\le0\]</div><div class="why">מחסירים 1 מכל שלושת האגפים</div></div>
+<div class="st"><div class="m">\[0\le x^2\le2\]</div><div class="why">כופלים ב-\((-1)\) – כיווני אי-השוויון מתהפכים</div></div>
+<div class="st"><div class="m">\[x^2\ge0\]</div><div class="why">החלק השמאלי – תמיד נכון</div></div>
+<div class="st"><div class="m">\[x^2\le2\]</div><div class="why">נשאר רק החלק הימני</div></div>
+<div class="st res"><div class="m">\[-\sqrt2\le x\le\sqrt2\]</div><div class="why">\(x^2\le c\iff -\sqrt c\le x\le\sqrt c\)</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> זה התנאי על הביטוי שבתוך ה-arcsin, לא על x – עצרו באמצע הדרך.</li><li><b>ב.</b> הפכו את כיוון אי-השוויון: זה הפתרון של \(x^2\ge2\).</li><li><b>ד.</b> הקצוות חייבים להיכלל: arcsin מוגדרת גם ב-\(\pm1\) (למשל \(\arcsin1=\frac{\pi}{2}\)), וב-\(x=\pm\sqrt2\) הביטוי שווה בדיוק לקצה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-domain">תחום הגדרה (שורשים, לוגריתמים, מכנים, arcsin/arccos)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q9" data-a="1">
+<h3><span class="xn">9</span><small>זוגיות</small><span class="src">בקובץ: שאלה 9</span></h3>
+<div class="xstem"><p>מבין הפונקציות הבאות, <b>הפונקציה האי-זוגית</b> היא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(y=\sin^2x\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(y=\sin^3x\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(y=\cos^2x\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(y=\cos^3x\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[\sin(-x)=-\sin x,\quad \cos(-x)=\cos x\]</div><div class="why">זוגיות של sin ו-cos (בדף הנוסחאות)</div></div>
+<div class="st"><div class="m">\[\sin^2(-x)=(-\sin x)^2=\sin^2x\]</div><div class="why">א': מינוס בריבוע נעלם – זוגית</div></div>
+<div class="st"><div class="m">\[\sin^3(-x)=(-\sin x)^3=-\sin^3x\]</div><div class="why">ב': מינוס בחזקה אי-זוגית נשאר – אי-זוגית</div></div>
+<div class="st"><div class="m">\[\cos^2(-x)=(\cos x)^2=\cos^2x\]</div><div class="why">ג': \(\cos(-x)=\cos x\), אין מינוס – זוגית</div></div>
+<div class="st"><div class="m">\[\cos^3(-x)=(\cos x)^3=\cos^3x\]</div><div class="why">ד': גם כאן אין מינוס שיישאר – זוגית (כל חזקה של cos זוגית)</div></div>
+<div class="st res"><div class="m">\[y=\sin^3x\]</div><div class="why">התשובה: ב</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> \((-\sin x)^2=\sin^2x\) – זוגית: חזקה זוגית 'מוחקת' את המינוס.</li><li><b>ג.</b> cos זוגית ולכן \(\cos^2x\) זוגית.</li><li><b>ד.</b> cos זוגית ולכן גם \(\cos^3x\) זוגית – החזקה האי-זוגית לא עוזרת כשאין מינוס להעביר.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-parity">זוגית / אי-זוגית / חסרת זוגיות</a></p>
+</div></details>
+</article>
+<article class="xq" id="q10" data-a="3">
+<h3><span class="xn">10</span><small>טענות על ln</small><span class="src">בקובץ: שאלה 10</span></h3>
+<div class="xstem"><p>נתונה הפונקציה \(y=\ln\left(x^2\right)\). לפניך שתי טענות:
+<ol class="claims"><li>הפונקציה הנתונה מוגדרת <b>לכל</b> \(x\).</li><li>ערכים של הפונקציה הנתונה (ערכים של \(y\)) <b>חיוביים בלבד</b>.</li></ol></p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">הטענה הראשונה נכונה, והטענה השנייה שגויה.</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">הטענה הראשונה שגויה, והטענה השנייה נכונה.</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">שתי הטענות נכונות.</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">שתי הטענות שגויות.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ד</b></p>
+<div class="steps">
+<div class="cap">טענה 1</div>
+<div class="st"><div class="m">\[x=0:\ \ \ln(0^2)=\ln0\]</div><div class="why">ln מוגדר רק למספר חיובי ממש, ו-0 לא חיובי</div></div>
+<div class="st res"><div class="m">\[x=0\notin D\]</div><div class="why">לכן הפונקציה לא מוגדרת לכל x (D = תחום ההגדרה) – טענה 1 שגויה</div></div>
+<div class="cap">טענה 2</div>
+<div class="st"><div class="m">\[x=\frac12:\ \ \ln\frac14\]</div><div class="why">מחפשים x שבו \(x^2\lt 1\)</div></div>
+<div class="st"><div class="m">\[\frac14\lt1\Rightarrow\ln\frac14\lt0\]</div><div class="why">ln של מספר בין 0 ל-1 שלילי</div></div>
+<div class="st res"><div class="m">\[y\left(\tfrac12\right)\approx-1.39\lt0\]</div><div class="why">יש ערך שלילי → טענה 2 שגויה. התשובה: ד</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> טענה 1 שגויה: ב-\(x=0\) מקבלים \(\ln0\), שלא מוגדר.</li><li><b>ב.</b> טענה 2 שגויה: לכל \(0\lt |x|\lt 1\) יוצא \(\ln(x^2)\lt 0\).</li><li><b>ג.</b> שתיהן שגויות – ראו \(x=0\) ו-\(x=\frac12\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-lnc">טענות על \(y=\ln(x^2+c)\): מוגדרת לכל x? ערכים חיוביים בלבד?</a></p>
+</div></details>
+</article>
+<article class="xq" id="q11" data-a="1">
+<h3><span class="xn">11</span><small>זוגיות</small><span class="src">בקובץ: שאלה 11</span></h3>
+<div class="xstem"><p>איזו מבין הפונקציות הבאות <b>חסרת זוגיות</b>?</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(y=\sin^2x+1\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(y=\sin^3x+1\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(y=\cos^2x+1\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(y=\cos^3x+1\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[\sin^2(-x)+1=\sin^2x+1\]</div><div class="why">א': זוגית</div></div>
+<div class="st"><div class="m">\[\cos^2(-x)+1=\cos^2x+1\]</div><div class="why">ג': cos זוגית – לכן זוגית</div></div>
+<div class="st"><div class="m">\[\cos^3(-x)+1=\cos^3x+1\]</div><div class="why">ד': גם כאן cos זוגית – זוגית</div></div>
+<div class="st"><div class="m">\[\sin^3(-x)+1=-\sin^3x+1\]</div><div class="why">ב': מציבים \(-x\)</div></div>
+<div class="st"><div class="m">\[f\left(\frac{\pi}{2}\right)=1^3+1=2\]</div><div class="why">בודקים במספר: \(\sin\frac{\pi}{2}=1\)</div></div>
+<div class="st"><div class="m">\[f\left(-\frac{\pi}{2}\right)=(-1)^3+1=0\]</div><div class="why">0 לא שווה ל-\(f(x)=2\) וגם לא ל-\(-f(x)=-2\)</div></div>
+<div class="st res"><div class="m">\[y=\sin^3x+1\]</div><div class="why">חסרת זוגיות: ב</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> \(\sin^2\) זוגית, וזוגית ועוד קבוע נשארת זוגית.</li><li><b>ג.</b> זוגית (cos זוגית).</li><li><b>ד.</b> זוגית: \(\cos^3(-x)=\cos^3x\). הוספת קבוע לא מקלקלת זוגיות – רק 'אי-זוגיות'.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-parity">זוגית / אי-זוגית / חסרת זוגיות</a></p>
+</div></details>
+</article>
+<article class="xq" id="q12" data-a="2">
+<h3><span class="xn">12</span><small>תחום הגדרה</small><span class="src">בקובץ: שאלה 12</span></h3>
+<div class="xstem"><p>תחום ההגדרה של הפונקציה \(f(x)=\arcsin\left(x^2-1\right)\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(-1\le x\le1\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(x\ge\sqrt2\) או \(x\le-\sqrt2\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-\sqrt2\le x\le\sqrt2\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(-\sqrt2\lt x\lt \sqrt2\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ג</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[-1\le x^2-1\le1\]</div><div class="why">arcsin מוגדרת רק למספרים בין \(-1\) ל-\(1\), כולל הקצוות (לזכור בעל פה)</div></div>
+<div class="st"><div class="m">\[0\le x^2\le2\]</div><div class="why">מוסיפים 1 לכל שלושת האגפים</div></div>
+<div class="st"><div class="m">\[0\le x^2\ \text{and}\ x^2\le2\]</div><div class="why">מפרקים את אי-השוויון הכפול לשני תנאים (and = וגם)</div></div>
+<div class="st"><div class="m">\[x^2\ge0\]</div><div class="why">החלק השמאלי – תמיד נכון</div></div>
+<div class="st"><div class="m">\[x^2\le2\]</div><div class="why">נשאר רק החלק הימני</div></div>
+<div class="st res"><div class="m">\[-\sqrt2\le x\le\sqrt2\]</div><div class="why">\(x^2\le c\iff -\sqrt c\le x\le\sqrt c\)</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> זה התנאי על הביטוי שבתוך ה-arcsin, לא על x – עצרו באמצע הדרך.</li><li><b>ב.</b> הפכו את כיוון אי-השוויון: זה הפתרון של \(x^2\ge2\).</li><li><b>ד.</b> הקצוות חייבים להיכלל: arcsin מוגדרת גם ב-\(\pm1\) (למשל \(\arcsin1=\frac{\pi}{2}\)), וב-\(x=\pm\sqrt2\) הביטוי שווה בדיוק לקצה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-domain">תחום הגדרה (שורשים, לוגריתמים, מכנים, arcsin/arccos)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q13" data-a="1">
+<h3><span class="xn">13</span><small>גבול רציונלי באינסוף</small><span class="src">בקובץ: שאלה 13</span></h3>
+<div class="xstem"><p>ערכו של הגבול \(\displaystyle\lim_{x\to-\infty}\frac{x^3+3x^2-7}{7x+4}\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(\frac17\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(\infty\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-\frac17\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(-\infty\)</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">תשובה אחרת.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac{x^3+3x^2-7}{7x+4}=\frac{x^3\left(1+\frac3x-\frac7{x^3}\right)}{x\left(7+\frac4x\right)}\]</div><div class="why">מוציאים מכל ביטוי את החזקה הגבוהה שלו</div></div>
+<div class="st"><div class="m">\[=x^2\cdot\frac{1+\frac3x-\frac7{x^3}}{7+\frac4x}\]</div><div class="why">\(\frac{x^3}{x}=x^2\)</div></div>
+<div class="st"><div class="m">\[\frac3x,\ \frac7{x^3},\ \frac4x\to0\]</div><div class="why">מספר חלקי ביטוי שגדל (בערך מוחלט) בלי סוף → 0</div></div>
+<div class="st"><div class="m">\[\frac{1+0-0}{7+0}=\frac17\]</div><div class="why">השבר שנשאר</div></div>
+<div class="st"><div class="m">\[x^2\to+\infty\]</div><div class="why">ריבוע של מספר שלילי גדול הוא חיובי גדול</div></div>
+<div class="st res"><div class="m">\[+\infty\cdot\frac17=+\infty\]</div><div class="why">אינסוף כפול מספר חיובי – אינסוף</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> \(\frac17\) הוא יחס המקדמים – זה נכון רק כשהחזקות במונה ובמכנה שוות. כאן במונה חזקה 3 ובמכנה 1.</li><li><b>ג.</b> יחס מקדמים עם סימן – אבל החזקות לא שוות, אז התשובה אינסופית.</li><li><b>ד.</b> מלכודת הסימן: נשאר \(x^2\), לא \(x\). ריבוע של שלילי חיובי, לכן \(+\infty\). (אם היה נשאר \(x^3\) או \(x\) – אז \(-\infty\).)</li><li><b>ה.</b> התשובה \(\infty\) מופיעה ברשימה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-rational-inf">\(\frac\infty\infty\) רציונלית – משווים חזקות (וגם "מצאו b")</a></p>
+</div></details>
+</article>
+<article class="xq" id="q14" data-a="1">
+<h3><span class="xn">14</span><small>גבול חד-צדדי עם \(e^{1/x}\)</small><span class="src">בקובץ: שאלה 14</span></h3>
+<div class="xstem"><p>גבול של הפונקציה \(f(x)=\frac{x}{1+e^{\frac1x}}\) בנקודה \(x=0\) שווה ל-</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(1\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(0\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">גבול לא קיים.</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">אי אפשר לדעת.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<p>ב-\(e^{1/x}\) ליד 0 תמיד בודקים כל צד בנפרד.</p>
+<div class="steps">
+<div class="cap">מימין: \(x\to0^+\)</div>
+<div class="st"><div class="m">\[\frac1x\to+\infty\]</div><div class="why">1 חלקי מספר חיובי קטן מאוד – חיובי ענק</div></div>
+<div class="st"><div class="m">\[e^{\frac1x}\to+\infty\]</div><div class="why">e בחזקת מספר ענק</div></div>
+<div class="st"><div class="m">\[\frac{x}{1+e^{1/x}}\to\left[\frac{0}{\infty}\right]=0\]</div><div class="why">מונה ל-0 ומכנה גדל – זה לא מקרה בלתי מוגדר, התוצאה 0</div></div>
+<div class="cap">משמאל: \(x\to0^-\)</div>
+<div class="st"><div class="m">\[\frac1x\to-\infty\]</div><div class="why">1 חלקי מספר שלילי קטן – שלילי ענק</div></div>
+<div class="st"><div class="m">\[e^{\frac1x}\to0\]</div><div class="why">\(e^{-\infty}=0\) (בדף הנוסחאות)</div></div>
+<div class="st"><div class="m">\[\frac{x}{1+e^{1/x}}\to\frac{0}{1+0}=0\]</div><div class="why">מציבים</div></div>
+<div class="st res"><div class="m">\[\lim_{x\to0}f(x)=0\]</div><div class="why">שני הצדדים נותנים 0 → הגבול קיים ושווה 0</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> אין כאן \(\frac00\) שמחייב חישוב מיוחד: המונה שואף ל-0 והמכנה לא שואף ל-0. ה-1 שייך לגבול המפורסם \(\frac{\sin x}{x}\), שלא קשור לכאן.</li><li><b>ג.</b> נכון ש-\(e^{1/x}\) לבדו מתנהג אחרת בכל צד (\(\infty\) מימין, 0 משמאל), אבל אחרי החלוקה שני הצדדים נותנים 0 – והגבול קיים.</li><li><b>ד.</b> אפשר לדעת: מחשבים כל גבול חד-צדדי בנפרד.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-exp-onesided">\(e^{1/x}\), \(0.8^{1/x}\), \(\sin(0.8^{1/x})\) – גבולות חד-צדדיים ב-0</a></p>
+</div></details>
+</article>
+<article class="xq" id="q15" data-a="0">
+<h3><span class="xn">15</span><small>שורש ב-\(-\infty\)</small><span class="src">בקובץ: שאלה 15</span></h3>
+<div class="xstem"><p>ערכו של הגבול \(\displaystyle\lim_{x\to-\infty}\frac{6x+5}{\sqrt{x^2+2x}-x}\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(-3\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(-6\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(3\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(-\infty\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[x\to-\infty\ \Rightarrow\ x\lt0\]</div><div class="why">כל ההמשך תלוי בזה ש-x שלילי</div></div>
+<div class="st"><div class="m">\[\sqrt{x^2}=|x|=-x\]</div><div class="why">שורש של ריבוע הוא ערך מוחלט (בדף), ול-x שלילי \(|x|=-x\) (לזכור!)</div></div>
+<div class="st"><div class="m">\[\sqrt{x^2+2x}=\sqrt{x^2\left(1+\frac2x\right)}\]</div><div class="why">מוציאים \(x^2\) כגורם משותף בתוך השורש</div></div>
+<div class="st"><div class="m">\[=\sqrt{x^2}\cdot\sqrt{1+\frac2x}=-x\sqrt{1+\frac2x}\]</div><div class="why">שורש של מכפלה = מכפלת שורשים, ו-\(\sqrt{x^2}=-x\)</div></div>
+<div class="st"><div class="m">\[\sqrt{x^2+2x}-x=-x\sqrt{1+\frac2x}-x\]</div><div class="why">מציבים במכנה</div></div>
+<div class="st"><div class="m">\[=-x\left(\sqrt{1+\frac2x}+1\right)\]</div><div class="why">גורם משותף \(-x\)</div></div>
+<div class="st"><div class="m">\[6x+5=x\left(6+\frac5x\right)\]</div><div class="why">מוציאים x במונה</div></div>
+<div class="st"><div class="m">\[\frac{x\left(6+\frac5x\right)}{-x\left(\sqrt{1+\frac2x}+1\right)}=-\frac{6+\frac5x}{\sqrt{1+\frac2x}+1}\]</div><div class="why">מצמצמים x</div></div>
+<div class="st"><div class="m">\[\to-\frac{6+0}{\sqrt{1+0}+1}\]</div><div class="why">\(\frac5x\to0,\ \frac2x\to0\)</div></div>
+<div class="st res"><div class="m">\[=-\frac62=-3\]</div><div class="why">מחשבים: \(\sqrt1+1=2\)</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> יוצא אם מתעלמים מהשורש במכנה (\(\frac{6x}{-x}=-6\)). אבל ב-\(-\infty\) השורש תורם עוד \(-x\), כלומר המכנה הוא בערך \(-2x\).</li><li><b>ג.</b> יוצא אם כותבים את המכנה כ-\(2x\) במקום \(-2x\). בדיקת סימן: המונה שלילי (x שלילי), המכנה חיובי (סכום של שני דברים חיוביים) – התשובה חייבת להיות שלילית.</li><li><b>ד.</b> זה מה שיוצא אם כותבים \(\sqrt{x^2}=x\) (נכון רק ל-x חיובי): אז המכנה \(x(\sqrt{1+\frac2x}-1)\) שואף ל-1, והמונה ל-\(-\infty\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-sqrt-inf">\(\frac\infty\infty\) עם שורש – \(\sqrt{x^2}=-x\) כש-\(x\to-\infty\)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q16" data-a="0">
+<h3><span class="xn">16</span><small>פרמטר בפונקציה מפוצלת</small><span class="src">בקובץ: שאלה 16 (שם &#x27;אחרת&#x27; מסומנת שוב ד)</span></h3>
+<div class="xstem"><p>נתונה הפונקציה \(g(x)=\begin{cases}\dfrac{x^2-1}{x-1}, &amp; x\lt1\\ ax-2, &amp; x\ge1\end{cases}\)<br>עבור איזה ערך של \(a\) קיים גבול של הפונקציה בנקודה \(x=1\)?</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(a=4\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(a=2\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(a=-3\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(a=-1\)</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">אחרת.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<p>גבול קיים בנקודת התפר ⇔ הגבול משמאל שווה לגבול מימין.</p>
+<div class="steps">
+<div class="cap">משמאל (\(x\lt1\))</div>
+<div class="st"><div class="m">\[\frac{x^2-1}{x-1}=\frac{(x-1)(x+1)}{x-1}\]</div><div class="why">הפרש ריבועים \(a^2-b^2=(a-b)(a+b)\) (בדף)</div></div>
+<div class="st"><div class="m">\[=x+1\]</div><div class="why">מצמצמים – מותר כי \(x\ne1\)</div></div>
+<div class="st"><div class="m">\[\lim_{x\to1^-}g(x)=1+1=2\]</div><div class="why">מציבים</div></div>
+<div class="cap">מימין (\(x\ge1\))</div>
+<div class="st"><div class="m">\[\lim_{x\to1^+}g(x)=a\cdot1-2=a-2\]</div><div class="why">פונקציה קווית – מציבים</div></div>
+<div class="cap">משווים</div>
+<div class="st"><div class="m">\[a-2=2\]</div><div class="why">גבול משמאל = גבול מימין</div></div>
+<div class="st res"><div class="m">\[a=4\]</div><div class="why">מוסיפים 2</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> יוצא אם מחליטים שהגבול משמאל הוא 0 'כי המונה מתאפס': \(a-2=0\). אבל ב-\(x=1\) גם המכנה מתאפס – זה \(\frac00\), צריך לצמצם.</li><li><b>ג.</b> בדיקה: עם \(a=-3\) הגבול מימין הוא \(-3-2=-5\), ומשמאל 2 – לא שווים.</li><li><b>ד.</b> בדיקה: עם \(a=-1\) מימין \(-3\), משמאל 2 – לא שווים.</li><li><b>ה.</b> יש ערך יחיד, \(a=4\), והוא ברשימה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-pw-param">לאיזה a קיים גבול של פונקציה מפוצלת</a></p>
+</div></details>
+</article>
+<article class="xq" id="q17" data-a="0">
+<h3><span class="xn">17</span><small>גבול חד-צדדי עם \(a^{1/x}\)</small><span class="src">בקובץ: שאלה 17</span></h3>
+<div class="xstem"><p>איזה מהגבולות <b>לא קיים</b>?</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo wide" data-i="0"><span class="L">א</span><span class="t">\(\displaystyle\lim_{x\to0^-}\sin\left(0.8^{\frac1x}\right)\)</span></button></li><li><button type="button" class="xo wide" data-i="1"><span class="L">ב</span><span class="t">\(\displaystyle\lim_{x\to0^+}\sin\left(0.8^{\frac1x}\right)\)</span></button></li><li><button type="button" class="xo wide" data-i="2"><span class="L">ג</span><span class="t">\(\displaystyle\lim_{x\to\infty}\sin\left(0.8^{\frac1x}\right)\)</span></button></li><li><button type="button" class="xo wide" data-i="3"><span class="L">ד</span><span class="t">\(\displaystyle\lim_{x\to-\infty}\sin\left(0.8^{\frac1x}\right)\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<p>הבסיס 0.8 קטן מ-1: בחזקה חיובית ענקית הוא שואף ל-0, ובחזקה שלילית ענקית – לאינסוף.</p>
+<div class="steps">
+<div class="cap">א: \(x\to0^-\)</div>
+<div class="st"><div class="m">\[\frac1x\to-\infty\]</div><div class="why">1 חלקי שלילי קטן</div></div>
+<div class="st"><div class="m">\[0.8^{\frac1x}=\left(\frac{1}{0.8}\right)^{-\frac1x}=1.25^{-\frac1x}\to+\infty\]</div><div class="why">בסיס קטן מ-1 בחזקה שלילית = ההופכי (גדול מ-1) בחזקה חיובית ענקית</div></div>
+<div class="st"><div class="m">\[\sin(\to\infty)\]</div><div class="why">sin של מספר שגדל בלי סוף ממשיך להתנדנד בין \(-1\) ל-\(1\) – אין גבול</div></div>
+<div class="cap">ב: \(x\to0^+\)</div>
+<div class="st"><div class="m">\[0.8^{+\infty}=0\ \Rightarrow\ \sin0=0\]</div><div class="why">קיים</div></div>
+<div class="cap">ג, ד: \(x\to\pm\infty\)</div>
+<div class="st"><div class="m">\[\frac1x\to0,\ \ 0.8^0=1\ \Rightarrow\ \sin1\]</div><div class="why">קיים (מספר, בערך 0.84)</div></div>
+<div class="st res"><div class="m">\[\lim_{x\to0^-}\sin\left(0.8^{1/x}\right)\ \nexists\]</div><div class="why">הגבול הזה לא קיים – התשובה: א</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> מימין \(\frac1x\to+\infty\) ולכן \(0.8^{1/x}\to0\) ו-\(\sin\to\sin0=0\). הגבול קיים.</li><li><b>ג.</b> \(\frac1x\to0\), לכן \(0.8^{1/x}\to0.8^0=1\), והגבול הוא \(\sin1\) – מספר.</li><li><b>ד.</b> גם כאן \(\frac1x\to0\) והגבול הוא \(\sin1\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-exp-onesided">\(e^{1/x}\), \(0.8^{1/x}\), \(\sin(0.8^{1/x})\) – גבולות חד-צדדיים ב-0</a></p>
+</div></details>
+</article>
+<article class="xq" id="q18" data-a="1">
+<h3><span class="xn">18</span><small>\(\infty-\infty\) עם שורש</small><span class="src">בקובץ: שאלה 18</span></h3>
+<div class="xstem"><p>ערכו של הגבול \(\displaystyle\lim_{x\to-\infty}\left(\sqrt{x^2+3x+10}-x\right)\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(0\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(\infty\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-\frac32\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(\frac32\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<p>לפני כל צמוד – מציבים ובודקים אם זה בכלל מקרה בלתי מוגדר.</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2+3x+10\to+\infty\]</div><div class="why">\(x^2\) שולט וגדל</div></div>
+<div class="st"><div class="m">\[\sqrt{x^2+3x+10}\to+\infty\]</div><div class="why">שורש של מספר ענק – ענק</div></div>
+<div class="st"><div class="m">\[x\to-\infty\ \Rightarrow\ -x\to+\infty\]</div><div class="why">מינוס של שלילי ענק – חיובי ענק</div></div>
+<div class="st"><div class="m">\[\sqrt{x^2+3x+10}-x=\sqrt{\ldots}+(-x)\]</div><div class="why">מחסירים מספר שלילי = מוסיפים חיובי</div></div>
+<div class="st res"><div class="m">\[\to(+\infty)+(+\infty)=+\infty\]</div><div class="why">זה לא \(\infty-\infty\)! שני האיברים חיוביים ומתחברים</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> 'השורש והאיקס מבטלים זה את זה' – זה קורה רק ב-\(+\infty\). ב-\(-\infty\) הם בסימנים הפוכים ומצטברים.</li><li><b>ג.</b> יוצא אם מפעילים צמוד אוטומטית וגם שוכחים ש-\(\sqrt{x^2}=-x\). הצמוד הוא כלי ל-\(\infty-\infty\), וכאן אין \(\infty-\infty\).</li><li><b>ד.</b> זה הגבול ב-\(+\infty\) (שם באמת יש \(\infty-\infty\), והצמוד נותן \(\frac32\)). ב-\(-\infty\) התשובה \(\infty\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-inf-minus">\(\infty-\infty\): \(\sqrt{x^2+\dots}-x\) ב-\(\pm\infty\)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q19" data-a="0">
+<h3><span class="xn">19</span><small>\(\infty-\infty\) עם שורש</small><span class="src">בקובץ: שאלות 19 ו-22 (זהות)</span></h3>
+<div class="xstem"><p>אם \(\displaystyle\lim_{x\to\infty}\left(\sqrt{x^2+x}-x\right)=A\) ו-\(\displaystyle\lim_{x\to-\infty}\left(\sqrt{x^2-x}+x\right)=B\), אז</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(A=B\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(A\gt B\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(A\lt B\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">הגבולות לא קיימים.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="cap">A: \(x\to+\infty\), מקרה \(\infty-\infty\) → צמוד</div>
+<div class="st"><div class="m">\[\frac{\left(\sqrt{x^2+x}-x\right)\left(\sqrt{x^2+x}+x\right)}{\sqrt{x^2+x}+x}\]</div><div class="why">כופלים ומחלקים את \(\sqrt{x^2+x}-x\) בצמוד שלו, \(\sqrt{x^2+x}+x\)</div></div>
+<div class="st"><div class="m">\[=\frac{\left(x^2+x\right)-x^2}{\sqrt{x^2+x}+x}\]</div><div class="why">במונה: \((p-q)(p+q)=p^2-q^2\) (בדף)</div></div>
+<div class="st"><div class="m">\[=\frac{x}{\sqrt{x^2+x}+x}\]</div><div class="why">\(x^2-x^2=0\), נשאר x</div></div>
+<div class="st"><div class="m">\[\sqrt{x^2+x}=\sqrt{x^2\left(1+\frac1x\right)}\]</div><div class="why">מוציאים \(x^2\) כגורם משותף בתוך השורש</div></div>
+<div class="st"><div class="m">\[=x\sqrt{1+\frac1x}\]</div><div class="why">x חיובי, לכן \(\sqrt{x^2}=x\)</div></div>
+<div class="st"><div class="m">\[\frac{x}{x\sqrt{1+\frac1x}+x}=\frac{x}{x\left(\sqrt{1+\frac1x}+1\right)}\]</div><div class="why">מציבים במכנה ומוציאים גורם משותף x</div></div>
+<div class="st"><div class="m">\[=\frac{1}{\sqrt{1+\frac1x}+1}\]</div><div class="why">מצמצמים x</div></div>
+<div class="st"><div class="m">\[\to\frac{1}{\sqrt{1+0}+1}=\frac12\]</div><div class="why">\(\frac1x\to0\)</div></div>
+<div class="cap">B: \(x\to-\infty\), שוב \(\infty-\infty\) (\(\sqrt{\ldots}\to\infty\), \(x\to-\infty\))</div>
+<div class="st"><div class="m">\[\frac{\left(\sqrt{x^2-x}+x\right)\left(\sqrt{x^2-x}-x\right)}{\sqrt{x^2-x}-x}\]</div><div class="why">כופלים ומחלקים את \(\sqrt{x^2-x}+x\) בצמוד שלו, \(\sqrt{x^2-x}-x\)</div></div>
+<div class="st"><div class="m">\[=\frac{\left(x^2-x\right)-x^2}{\sqrt{x^2-x}-x}\]</div><div class="why">במונה: \((p+q)(p-q)=p^2-q^2\)</div></div>
+<div class="st"><div class="m">\[=\frac{-x}{\sqrt{x^2-x}-x}\]</div><div class="why">\(x^2-x^2=0\), נשאר \(-x\)</div></div>
+<div class="st"><div class="m">\[\sqrt{x^2-x}=\sqrt{x^2\left(1-\frac1x\right)}\]</div><div class="why">מוציאים \(x^2\) כגורם משותף בתוך השורש</div></div>
+<div class="st"><div class="m">\[=-x\sqrt{1-\frac1x}\]</div><div class="why">x שלילי, לכן \(\sqrt{x^2}=|x|=-x\)</div></div>
+<div class="st"><div class="m">\[\frac{-x}{\sqrt{x^2-x}-x}=\frac{-x}{-x\sqrt{1-\frac1x}-x}\]</div><div class="why">מציבים במכנה</div></div>
+<div class="st"><div class="m">\[=\frac{-x}{-x\left(\sqrt{1-\frac1x}+1\right)}\]</div><div class="why">גורם משותף \(-x\) במכנה</div></div>
+<div class="st"><div class="m">\[=\frac{1}{\sqrt{1-\frac1x}+1}\to\frac12\]</div><div class="why">מצמצמים \(-x\); \(\frac1x\to0\)</div></div>
+<div class="st res"><div class="m">\[A=B=\frac12\]</div><div class="why">שני הגבולות שווים: התשובה א</div></div>
+</div>
+<p>דרך קצרה ל-B: מציבים \(x=-t\) (ואז \(t\to+\infty\)): \(\sqrt{t^2+t}-t\) – בדיוק הביטוי של A.</p>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> יוצא אם בחישוב של B כותבים \(\sqrt{x^2}=x\) למרות ש-x שלילי; אז B יוצא 'שלילי' ולכאורה קטן מ-A.</li><li><b>ג.</b> ההצבה \(x=-t\) הופכת את B בדיוק ל-A, אז אחד לא יכול להיות גדול מהשני.</li><li><b>ד.</b> שניהם קיימים ושווים \(\frac12\); \(\infty-\infty\) הוא מקרה שצריך לחשב, לא 'גבול שלא קיים'.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-inf-minus">\(\infty-\infty\): \(\sqrt{x^2+\dots}-x\) ב-\(\pm\infty\)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q20" data-a="0">
+<h3><span class="xn">20</span><small>שורש ב-\(-\infty\)</small><span class="src">בקובץ: שאלה 20</span></h3>
+<div class="xstem"><p>נתונים שני שוויונים:
+<ol class="claims"><li>\(\displaystyle\lim_{x\to-\infty}\frac{\sqrt{x^2+5}}{2x+3}=\lim_{x\to\infty}\frac{\sqrt{x^2+5}}{2x+3}=\frac12\)</li>
+<li>\(\displaystyle\lim_{x\to-\infty}\frac{\sqrt{x^4+5}}{2x^2+3}=\lim_{x\to\infty}\frac{\sqrt{x^4+5}}{2x^2+3}=\frac12\)</li></ol>בחר:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">השוויון הראשון שגוי, והשוויון השני נכון.</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">השוויון הראשון נכון, והשוויון השני שגוי.</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">שניהם נכונים.</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">שניהם שגויים.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="cap">שוויון 1</div>
+<div class="st"><div class="m">\[\sqrt{x^2+5}=\sqrt{x^2\left(1+\frac5{x^2}\right)}\]</div><div class="why">מוציאים \(x^2\) כגורם משותף בתוך השורש</div></div>
+<div class="st"><div class="m">\[=\sqrt{x^2}\cdot\sqrt{1+\frac5{x^2}}\]</div><div class="why">שורש של מכפלה = מכפלת שורשים</div></div>
+<div class="st"><div class="m">\[=|x|\sqrt{1+\frac5{x^2}}\]</div><div class="why">\(\sqrt{x^2}=|x|\) (בדף)</div></div>
+<div class="st"><div class="m">\[2x+3=x\left(2+\frac3x\right)\]</div><div class="why">מוציאים x במכנה</div></div>
+<div class="st"><div class="m">\[x\to+\infty:\ \ \frac{x\sqrt{1+\frac5{x^2}}}{x\left(2+\frac3x\right)}\]</div><div class="why">x חיובי: \(|x|=x\)</div></div>
+<div class="st"><div class="m">\[=\frac{\sqrt{1+\frac5{x^2}}}{2+\frac3x}\to\frac{\sqrt1}{2}=\frac12\]</div><div class="why">מצמצמים x; \(\frac5{x^2}\to0,\ \frac3x\to0\)</div></div>
+<div class="st"><div class="m">\[x\to-\infty:\ \ \frac{-x\sqrt{1+\frac5{x^2}}}{x\left(2+\frac3x\right)}\]</div><div class="why">x שלילי: \(|x|=-x\)</div></div>
+<div class="st"><div class="m">\[=-\frac{\sqrt{1+\frac5{x^2}}}{2+\frac3x}\to-\frac{\sqrt1}{2}=-\frac12\]</div><div class="why">מצמצמים x – המינוס נשאר</div></div>
+<div class="st"><div class="m">\[-\frac12\ne\frac12\]</div><div class="why">שני הגבולות שונים → שוויון 1 שגוי</div></div>
+<div class="cap">שוויון 2</div>
+<div class="st"><div class="m">\[\sqrt{x^4+5}=\sqrt{x^4}\cdot\sqrt{1+\frac5{x^4}}\]</div><div class="why">מוציאים \(x^4\) בתוך השורש, כמו קודם</div></div>
+<div class="st"><div class="m">\[=x^2\sqrt{1+\frac5{x^4}}\]</div><div class="why">\(\sqrt{x^4}=|x^2|=x^2\) – אף פעם לא שלילי, בשני הכיוונים</div></div>
+<div class="st"><div class="m">\[\frac{x^2\sqrt{1+\frac5{x^4}}}{x^2\left(2+\frac3{x^2}\right)}=\frac{\sqrt{1+\frac5{x^4}}}{2+\frac3{x^2}}\]</div><div class="why">מוציאים \(x^2\) במכנה ומצמצמים</div></div>
+<div class="st"><div class="m">\[\to\frac{\sqrt1}{2}=\frac12\]</div><div class="why">גם ב-\(+\infty\) וגם ב-\(-\infty\) – כאן שום סימן לא תלוי בכיוון</div></div>
+<div class="st res"><div class="m">\[(1)\ \times,\quad (2)\ \checkmark\]</div><div class="why">שוויון 1 שגוי, שוויון 2 נכון – התשובה: א</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> הפוך: הראשון שגוי (ב-\(-\infty\) יוצא \(-\frac12\)), והשני נכון.</li><li><b>ג.</b> הראשון שגוי בגלל \(\sqrt{x^2}=-x\) ב-\(-\infty\).</li><li><b>ד.</b> השני נכון: \(\sqrt{x^4}=x^2\) חיובי גם ל-x שלילי, אז אין בעיית סימן.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-sqrt-inf">\(\frac\infty\infty\) עם שורש – \(\sqrt{x^2}=-x\) כש-\(x\to-\infty\)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q21" data-a="1">
+<h3><span class="xn">21</span><small>גבול רציונלי באינסוף</small><span class="src">בקובץ: שאלה 21</span></h3>
+<div class="xstem"><p>אם ידוע ש-\(\displaystyle\lim_{x\to-\infty}\frac{6x^4+3x^2-x+b}{bx^4-5x^3-3}=\frac35\), אז ערכו של \(b\) הוא</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(b=-10\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(b=10\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(b=\frac35\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(b=-\frac35\)</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">\(b=-\frac53\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac{6x^4+3x^2-x+b}{bx^4-5x^3-3}\]</div><div class="why">הביטוי שבתוך הגבול</div></div>
+<div class="st"><div class="m">\[=\frac{x^4\left(6+\frac3{x^2}-\frac1{x^3}+\frac{b}{x^4}\right)}{x^4\left(b-\frac5x-\frac3{x^4}\right)}\]</div><div class="why">מוציאים \(x^4\) (החזקה הגבוהה) – בהנחה ש-\(b\ne0\)</div></div>
+<div class="st"><div class="m">\[=\frac{6+\frac3{x^2}-\frac1{x^3}+\frac{b}{x^4}}{b-\frac5x-\frac3{x^4}}\to\frac6b\]</div><div class="why">מצמצמים \(x^4\); כל השברים הקטנים → 0</div></div>
+<div class="st"><div class="m">\[\frac6b=\frac35\]</div><div class="why">משווים לנתון</div></div>
+<div class="st"><div class="m">\[3b=30\]</div><div class="why">כפל בהצלבה</div></div>
+<div class="st res"><div class="m">\[b=10\]</div><div class="why">מחלקים ב-3</div></div>
+</div>
+<p>(אם \(b=0\) המכנה הוא מחזקה 3 והגבול אינסופי – לא \(\frac35\).)</p>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> מינוס 'מ-\(-\infty\)'? \(x^4\) מצטמצם עם \(x^4\), והסימן של x לא משנה כלום. \(\frac{6}{-10}=-\frac35\ne\frac35\).</li><li><b>ג.</b> מבלבלים בין b לבין ערך הגבול.</li><li><b>ד.</b> שוב ערך הגבול (עם סימן) במקום b.</li><li><b>ה.</b> לוקחים מקדם של חזקה לא מובילה (\(-5x^3\) במכנה). באינסוף קובעים רק המקדמים של \(x^4\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-rational-inf">\(\frac\infty\infty\) רציונלית – משווים חזקות (וגם "מצאו b")</a></p>
+</div></details>
+</article>
+<article class="xq" id="q22" data-a="0">
+<h3><span class="xn">22</span><small>כלל הסנדוויץ'</small><span class="src">בקובץ: שאלה 23</span></h3>
+<div class="xstem"><p>הפונקציה \(f(x)\) בסביבת הנקודה \(x=0\) מקיימת את אי-השוויון:
+\[\frac{\sin x}{\tan x}\le f(x)\le\left(1+x^2\right)^{\frac{1}{x^2+1}}\]
+אז \(\displaystyle\lim_{x\to0}f(x)\) שווה ל-</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(1\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(e\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(2\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(\frac1e\)</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">אי אפשר לדעת.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="cap">החסם התחתון</div>
+<div class="st"><div class="m">\[\frac{\sin x}{\tan x}=\frac{\sin x}{\frac{\sin x}{\cos x}}\]</div><div class="why">\(\tan x=\frac{\sin x}{\cos x}\) (בדף)</div></div>
+<div class="st"><div class="m">\[=\sin x\cdot\frac{\cos x}{\sin x}=\cos x\]</div><div class="why">חלוקה בשבר = כפל בהופכי</div></div>
+<div class="st"><div class="m">\[\lim_{x\to0}\cos x=\cos0=1\]</div><div class="why">cos רציפה – מציבים</div></div>
+<div class="cap">החסם העליון</div>
+<div class="st"><div class="m">\[\left(1+x^2\right)^{\frac{1}{x^2+1}}\to(1+0)^{\frac{1}{0+1}}=1^1\]</div><div class="why">מציבים: המעריך שואף ל-1, לא לאינסוף</div></div>
+<div class="st"><div class="m">\[1^1=1\]</div><div class="why">זה לא מקרה \(1^\infty\) – פשוט 1</div></div>
+<div class="cap">סנדוויץ'</div>
+<div class="st"><div class="m">\[1\le\lim f\le1\]</div><div class="why">שני החסמים שואפים לאותו מספר</div></div>
+<div class="st res"><div class="m">\[\lim_{x\to0}f(x)=1\]</div><div class="why">כלל הסנדוויץ'</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> מזהים 'צורה של e', אבל e מגיע רק כש-\((1+\square)^{1/\square}\) עם אותו \(\square\to0\) במעריך (\(1^\infty\)). כאן המעריך \(\frac{1}{x^2+1}\to1\).</li><li><b>ג.</b> אין סיבה לחבר את שני החסמים; שניהם שואפים ל-1.</li><li><b>ד.</b> \(e^{-1}\) מתקבל ממקרה \(1^\infty\) אחר – כאן אין \(1^\infty\).</li><li><b>ה.</b> אפשר לדעת: כששני החסמים שואפים לאותו מספר, כלל הסנדוויץ' קובע את הגבול.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-sandwich">כלל הסנדוויץ' / "מי שואפת ל-0 באינסוף" (\(\frac{\sin x}x\))</a></p>
+</div></details>
+</article>
+<article class="xq" id="q23" data-a="0">
+<h3><span class="xn">23</span><small>גבול של חזקה</small><span class="src">בקובץ: שאלה 24 (המופע הראשון)</span></h3>
+<div class="xstem"><p>הגבול \(\displaystyle\lim_{x\to\infty}\left(\frac{2x^3+4x^2}{4x^3+2x^2}\right)^{\frac{x-1}{x^2-1}}\) שווה ל-</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(1\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(e\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(0\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(\infty\)</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">אחרת.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<p>גבול של \(f^g\): קודם בודקים לאן שואפים הבסיס והמעריך בנפרד.</p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac{2x^3+4x^2}{4x^3+2x^2}\to\frac24=\frac12\]</div><div class="why">בסיס: חזקות שוות במונה ובמכנה → יחס המקדמים</div></div>
+<div class="st"><div class="m">\[\frac{x-1}{x^2-1}=\frac{x-1}{(x-1)(x+1)}\]</div><div class="why">מעריך: הפרש ריבועים במכנה</div></div>
+<div class="st"><div class="m">\[=\frac{1}{x+1}\to0\]</div><div class="why">מצמצמים; 1 חלקי ענק → 0</div></div>
+<div class="st"><div class="m">\[\left(\frac12\right)^0\]</div><div class="why">בסיס שואף למספר חיובי (לא 1) ומעריך למספר – פשוט מציבים</div></div>
+<div class="st res"><div class="m">\[=1\]</div><div class="why">כל מספר חיובי בחזקת 0 שווה 1</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> זה לא \(1^\infty\): הבסיס שואף ל-\(\frac12\) והמעריך ל-0.</li><li><b>ג.</b> יוצא אם חושבים שהמעריך שואף לאינסוף (\((\frac12)^\infty=0\)). אבל \(\frac{x-1}{x^2-1}=\frac{1}{x+1}\to0\).</li><li><b>ד.</b> בסיס קטן מ-1 לא יכול לתת אינסוף, ובכל מקרה המעריך שואף ל-0.</li><li><b>ה.</b> התשובה 1 מופיעה ברשימה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-power-limit">גבולות מוכרים וגבול של חזקה \(f^g\) (בסיס שלא שואף ל-1)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q24" data-a="0">
+<h3><span class="xn">24</span><small>צמוד עם פרמטר</small><span class="src">בקובץ: שאלה 25 (המופע הראשון)</span></h3>
+<div class="xstem"><p>אם \(a\gt 0\) מספר קבוע אז הגבול הבא \(\displaystyle\lim_{x\to a}\frac{x^2-a^2}{\sqrt{x^2+8a^2}-3a}\) שווה ל:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(6a\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(a\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(0\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">לא קיים</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">אחרת</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[x=a:\ \ \frac{a^2-a^2}{\sqrt{9a^2}-3a}=\frac{0}{3a-3a}=\frac00\]</div><div class="why">מציבים: \(\sqrt{9a^2}=3a\) כי \(a\gt 0\) – מקרה \(\frac00\), יש שורש → צמוד</div></div>
+<div class="st"><div class="m">\[\frac{(x^2-a^2)\left(\sqrt{x^2+8a^2}+3a\right)}{\left(\sqrt{x^2+8a^2}-3a\right)\left(\sqrt{x^2+8a^2}+3a\right)}\]</div><div class="why">כופלים מונה ומכנה בצמוד של המכנה</div></div>
+<div class="st"><div class="m">\[=\frac{(x^2-a^2)\left(\sqrt{x^2+8a^2}+3a\right)}{x^2+8a^2-9a^2}\]</div><div class="why">במכנה: \((p-q)(p+q)=p^2-q^2\)</div></div>
+<div class="st"><div class="m">\[=\frac{(x^2-a^2)\left(\sqrt{x^2+8a^2}+3a\right)}{x^2-a^2}\]</div><div class="why">\(8a^2-9a^2=-a^2\)</div></div>
+<div class="st"><div class="m">\[=\sqrt{x^2+8a^2}+3a\]</div><div class="why">מצמצמים \(x^2-a^2\) (\(x\ne a\))</div></div>
+<div class="st"><div class="m">\[\to\sqrt{9a^2}+3a=3a+3a\]</div><div class="why">מציבים \(x=a\)</div></div>
+<div class="st res"><div class="m">\[=6a\]</div><div class="why">מחברים</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> יוצא אם מצמצמים \(\frac{x^2-a^2}{\ldots}\) 'בעין' או שוכחים את הצמוד שנשאר במונה. אחרי הצמצום נשאר \(\sqrt{x^2+8a^2}+3a\), שהוא \(6a\).</li><li><b>ג.</b> יוצא אם מציבים \(x=a\) רק במונה. מקרה \(\frac00\) הוא לא 0 – חייבים לפשט קודם.</li><li><b>ד.</b> \(\frac00\) לא אומר שהגבול לא קיים – אחרי הצמוד הוא יוצא \(6a\).</li><li><b>ה.</b> התשובה \(6a\) ברשימה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-conjugate">\(\frac00\) עם שורש – כפל בצמוד (גם עם פרמטר a)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q25" data-a="0">
+<h3><span class="xn">25</span><small>\(1^\infty\) – גבול של e</small><span class="src">בקובץ: שאלה 26 (המופע הראשון)</span></h3>
+<div class="xstem"><p>הגבול \(\displaystyle\lim_{x\to\infty}\left(\frac{2x+a}{2x-1}\right)^{4x-b}\) שווה ל-</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(e^{2a+2}\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(\infty\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(2a+b\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(1\)</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">\(\ln(a-b)\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac{2x+a}{2x-1}\to1,\quad 4x-b\to\infty\]</div><div class="why">בסיס → 1, מעריך → ∞: מקרה \(1^\infty\)</div></div>
+<div class="st"><div class="m">\[\lim f^g=e^{\lim (f-1)\cdot g}\]</div><div class="why">מתכון ה-e ל-\(1^\infty\) (לא בדף – לזכור בעל פה)</div></div>
+<div class="st"><div class="m">\[f-1=\frac{2x+a}{2x-1}-1\]</div><div class="why">מחסירים 1 מהבסיס</div></div>
+<div class="st"><div class="m">\[=\frac{2x+a-(2x-1)}{2x-1}\]</div><div class="why">מכנה משותף: \(1=\frac{2x-1}{2x-1}\)</div></div>
+<div class="st"><div class="m">\[=\frac{a+1}{2x-1}\]</div><div class="why">פותחים סוגריים: \(2x+a-2x+1\)</div></div>
+<div class="st"><div class="m">\[(f-1)\cdot g=\frac{(a+1)(4x-b)}{2x-1}\]</div><div class="why">כופלים במעריך</div></div>
+<div class="st"><div class="m">\[\to(a+1)\cdot\frac42=2(a+1)\]</div><div class="why">\(\frac{4x-b}{2x-1}\to\frac42\) (חזקות שוות)</div></div>
+<div class="st res"><div class="m">\[e^{2a+2}\]</div><div class="why">מציבים במתכון</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> 'בסיס גדול מ-1 בחזקת אינסוף' – אבל הבסיס שואף ל-1 בדיוק, וזה מקרה בלתי מוגדר שצריך לחשב.</li><li><b>ג.</b> שכחו את ה-e ואת החישוב – \(2a+b\) לא יוצא משום שלב נכון.</li><li><b>ד.</b> \(1^\infty\) הוא לא 1 – זה מקרה בלתי מוגדר.</li><li><b>ה.</b> ln לא מופיע בשום שלב של המתכון.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-one-inf">\(1^\infty\) → \(e^{\lim\alpha\beta}\) (כולל פרמטרים והשוואות)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q26" data-a="0">
+<h3><span class="xn">26</span><small>השוואת גבולות</small><span class="src">בקובץ: שאלה 27 (המופע הראשון)</span></h3>
+<div class="xstem"><p>נתון כי \(\displaystyle\lim_{x\to0}(1+\sin x)^{\frac{1}{\sin x}}=K\) וגם \(\displaystyle\lim_{x\to0}(1+\cos x)^{\frac{1}{\cos x}}=L\). איזו מהטענות הבאות נכונה?</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(K\gt L\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(K=L\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(K\lt L\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">אחד מהגבולות לא קיים</span></button></li><li><button type="button" class="xo" data-i="4"><span class="L">ה</span><span class="t">שני גבולות לא קיימים</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="cap">K</div>
+<div class="st"><div class="m">\[\sin x\to0\]</div><div class="why">ב-\(x\to0\)</div></div>
+<div class="st"><div class="m">\[(1+\square)^{\frac1\square}\to e\ \ (\square\to0)\]</div><div class="why">הגבול המפורסם של e (בדף), עם \(\square=\sin x\)</div></div>
+<div class="st"><div class="m">\[K=e\approx2.718\]</div><div class="why">המספר e</div></div>
+<div class="cap">L</div>
+<div class="st"><div class="m">\[\cos x\to\cos0=1\]</div><div class="why">קוסינוס של 0</div></div>
+<div class="st"><div class="m">\[(1+\cos x)^{\frac{1}{\cos x}}\to(1+1)^{\frac11}=2\]</div><div class="why">הבסיס שואף ל-2 (לא ל-1) – זה לא \(1^\infty\), פשוט מציבים</div></div>
+<div class="st"><div class="m">\[L=2\]</div><div class="why">הבסיס 2 בחזקת 1</div></div>
+<div class="st res"><div class="m">\[K=e\gt2=L\]</div><div class="why">התשובה: א</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> יוצא אם מתייחסים לשניהם כאל 'הגבול של e'. אבל ב-L הבסיס \(1+\cos x\to2\), לא ל-1.</li><li><b>ג.</b> \(e\approx2.718\) גדול מ-2.</li><li><b>ד.</b> שני הגבולות קיימים: \(K=e\), \(L=2\).</li><li><b>ה.</b> שני הגבולות קיימים.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-one-inf">\(1^\infty\) → \(e^{\lim\alpha\beta}\) (כולל פרמטרים והשוואות)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q27" data-a="0">
+<h3><span class="xn">27</span><small>השוואת גבולות</small><span class="src">בקובץ: שאלה 24 (המופע השני)</span></h3>
+<div class="xstem"><p>השווה את שני הגבולות. איזו מהטענות הבאות נכונה?</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo wide" data-i="0"><span class="L">א</span><span class="t">\(\displaystyle\lim_{x\to\infty}\left(\frac{x+6}{3x}\right)^x\lt \lim_{x\to\infty}\left(\frac{x+6}{x-3}\right)^x\)</span></button></li><li><button type="button" class="xo wide" data-i="1"><span class="L">ב</span><span class="t">\(\displaystyle\lim_{x\to\infty}\left(\frac{x+6}{3x}\right)^x=\lim_{x\to\infty}\left(\frac{x+6}{x-3}\right)^x\)</span></button></li><li><button type="button" class="xo wide" data-i="2"><span class="L">ג</span><span class="t">\(\displaystyle\lim_{x\to\infty}\left(\frac{x+6}{3x}\right)^x\gt \lim_{x\to\infty}\left(\frac{x+6}{x-3}\right)^x\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">לא ניתן לדעת</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="cap">הגבול השמאלי</div>
+<div class="st"><div class="m">\[\frac{x+6}{3x}\to\frac13\]</div><div class="why">חזקות שוות → יחס המקדמים</div></div>
+<div class="st"><div class="m">\[\left(\frac13\right)^{\infty}=0\]</div><div class="why">בסיס בין 0 ל-1 בחזקת אינסוף → 0 (זה לא \(1^\infty\))</div></div>
+<div class="cap">הגבול הימני</div>
+<div class="st"><div class="m">\[\frac{x+6}{x-3}\to1,\ \ x\to\infty\]</div><div class="why">מקרה \(1^\infty\) → מתכון ה-e</div></div>
+<div class="st"><div class="m">\[f-1=\frac{x+6-(x-3)}{x-3}=\frac{9}{x-3}\]</div><div class="why">מכנה משותף</div></div>
+<div class="st"><div class="m">\[(f-1)\cdot x=\frac{9x}{x-3}\to9\]</div><div class="why">חזקות שוות</div></div>
+<div class="st"><div class="m">\[e^9\]</div><div class="why">מציבים במתכון: \(e^{\lim(f-1)\cdot g}\)</div></div>
+<div class="st res"><div class="m">\[0\lt e^9\]</div><div class="why">השמאלי קטן מהימני: א</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> יוצא אם חושבים ששניהם 'גבולות של e'. בשמאלי הבסיס שואף ל-\(\frac13\), לא ל-1.</li><li><b>ג.</b> הפוך: השמאלי הוא 0 והימני \(e^9\gt 0\).</li><li><b>ד.</b> אפשר לחשב את שניהם בדיוק: 0 ו-\(e^9\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-one-inf">\(1^\infty\) → \(e^{\lim\alpha\beta}\) (כולל פרמטרים והשוואות)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q28" data-a="0">
+<h3><span class="xn">28</span><small>הצבה \(f(x+1)\)</small><span class="src">בקובץ: שאלה 25 (המופע השני)</span></h3>
+<div class="xstem"><p>נתון: \(f(x)=x^2-4x\). בחר את הטענה הנכונה.</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(f(x+1)=x^2-2x-3\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(f(x+1)=x^2-6x+5\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(f(x+1)=x^2-4x+1\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(f(x+1)=x^2+3x-2\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[f(x+1)=(x+1)^2-4(x+1)\]</div><div class="why">מחליפים <b>כל</b> x ב-\((x+1)\) – עם סוגריים</div></div>
+<div class="st"><div class="m">\[(x+1)^2=x^2+2x+1\]</div><div class="why">כפל מקוצר \((a+b)^2=a^2+2ab+b^2\) (בדף)</div></div>
+<div class="st"><div class="m">\[-4(x+1)=-4x-4\]</div><div class="why">פתיחת סוגריים</div></div>
+<div class="st"><div class="m">\[x^2+2x+1-4x-4\]</div><div class="why">מחברים</div></div>
+<div class="st res"><div class="m">\[=x^2-2x-3\]</div><div class="why">כינוס איברים: \(2x-4x=-2x\), \(1-4=-3\)</div></div>
+</div>
+<p>בדיקה מהירה: ב-\(x=0\) צריך לצאת \(f(1)=1-4=-3\). רק בתשובה א' יוצא \(-3\).</p>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> זה \(f(x-1)\): \((x-1)^2-4(x-1)=x^2-6x+5\) – הזזה לכיוון הלא נכון.</li><li><b>ג.</b> זה \(f(x)+1\): הוסיפו 1 לפונקציה במקום להציב \(x+1\).</li><li><b>ד.</b> בבדיקה \(x=0\) יוצא \(-2\), לא \(f(1)=-3\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-fx1">\(f(x+1)\) – הצבה של ביטוי בפונקציה</a></p>
+</div></details>
+</article>
+<article class="xq" id="q29" data-a="0">
+<h3><span class="xn">29</span><small>תחום הגדרה</small><span class="src">בקובץ: שאלה 26 (המופע השני)</span></h3>
+<div class="xstem"><p>תחום ההגדרה של הפונקציה \(f(x)=\sqrt{-x^2+4}+\ln x\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(0\lt x\le2\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(x\le-2\) או \(x\gt 0\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-2\lt x\le0\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(-2\le x\le2\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[-x^2+4\ge0\]</div><div class="why">מתחת לשורש – לא שלילי</div></div>
+<div class="st"><div class="m">\[4\ge x^2\]</div><div class="why">מעבירים \(x^2\) אגף</div></div>
+<div class="st"><div class="m">\[-2\le x\le2\]</div><div class="why">\(x^2\le4\iff|x|\le2\)</div></div>
+<div class="st"><div class="m">\[x\gt0\]</div><div class="why">ln – רק מספר חיובי ממש</div></div>
+<div class="st"><div class="m">\[-2\le x\le2\ \ \text{and}\ \ x\gt0\]</div><div class="why">שני האיברים מחוברים → שני התנאים יחד (and = וגם, חיתוך)</div></div>
+<div class="st res"><div class="m">\[0\lt x\le2\]</div><div class="why">החלק המשותף לשני התנאים</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> 'או' במקום 'וגם', ובנוסף הפכו את תנאי השורש (\(x\le-2\) הוא הפתרון של \(x^2\ge4\)).</li><li><b>ג.</b> זה בדיוק המקום שבו \(\ln x\) <b>לא</b> מוגדר.</li><li><b>ד.</b> זה רק התנאי של השורש – שכחו את \(\ln x\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-domain">תחום הגדרה (שורשים, לוגריתמים, מכנים, arcsin/arccos)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q30" data-a="1">
+<h3><span class="xn">30</span><small>תחום הגדרה</small><span class="src">בקובץ: שאלה 27 (המופע השני)</span></h3>
+<div class="xstem"><p>תחום ההגדרה של הפונקציה \(f(x)=\sqrt{x^2-3x+4}+\ln\left(4-x^2\right)\) הוא:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(x\gt 2\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(-2\lt x\lt 2\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(-4\le x\lt -2\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">אחרת.</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<div class="steps">
+<div class="cap">השורש: \(x^2-3x+4\ge0\)</div>
+<div class="st"><div class="m">\[\Delta=b^2-4ac=(-3)^2-4\cdot1\cdot4\]</div><div class="why">דיסקרימיננטה (בדף)</div></div>
+<div class="st"><div class="m">\[=9-16=-7\lt0\]</div><div class="why">אין שורשים – הפרבולה לא חותכת את ציר x</div></div>
+<div class="st"><div class="m">\[a=1\gt0\]</div><div class="why">פרבולה 'מחייכת' שכולה מעל הציר</div></div>
+<div class="st"><div class="m">\[x^2-3x+4\gt0\]</div><div class="why">התנאי של השורש לא מגביל כלום</div></div>
+<div class="cap">ה-ln: \(4-x^2\gt0\)</div>
+<div class="st"><div class="m">\[x^2\lt4\]</div><div class="why">מעבירים אגף</div></div>
+<div class="st res"><div class="m">\[-2\lt x\lt2\]</div><div class="why">\(x^2\lt4\iff|x|\lt2\)</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> הפכו את כיוון אי-השוויון: \(x\gt 2\) הוא חלק מהפתרון של \(x^2\gt 4\), ושם \(\ln(4-x^2)\) לא מוגדר.</li><li><b>ג.</b> שם \(4-x^2\lt 0\) – ln של מספר שלילי.</li><li><b>ד.</b> התשובה \(-2\lt x\lt 2\) ברשימה.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-domain">תחום הגדרה (שורשים, לוגריתמים, מכנים, arcsin/arccos)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q31" data-a="2">
+<h3><span class="xn">31</span><small>הצבה \(f(x+1)\)</small><span class="src">בקובץ: שאלה 28</span></h3>
+<div class="xstem"><p>אם \(f(x)=x^2+4x-5\), אז:</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(f(x+1)=x^2+2x-8\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(f(x+1)=x^2-9\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(f(x+1)=x^2+6x\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(f(x+1)=x^2+8x+7\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ג</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[f(x+1)=(x+1)^2+4(x+1)-5\]</div><div class="why">מחליפים כל x ב-\((x+1)\)</div></div>
+<div class="st"><div class="m">\[=x^2+2x+1+4x+4-5\]</div><div class="why">\((x+1)^2=x^2+2x+1\) ופתיחת סוגריים</div></div>
+<div class="st res"><div class="m">\[=x^2+6x\]</div><div class="why">כינוס: \(2x+4x=6x\), \(1+4-5=0\)</div></div>
+</div>
+<p>בדיקה מהירה: ב-\(x=0\) צריך לצאת \(f(1)=1+4-5=0\) – רק בג' יוצא 0.</p>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> זה \(f(x-1)\): \((x-1)^2+4(x-1)-5=x^2+2x-8\).</li><li><b>ב.</b> זה \(f(x-2)\): \((x-2)^2+4(x-2)-5=x^2-9\).</li><li><b>ד.</b> זה \(f(x+2)\): \((x+2)^2+4(x+2)-5=x^2+8x+7\).</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-fx1">\(f(x+1)\) – הצבה של ביטוי בפונקציה</a></p>
+</div></details>
+</article>
+<article class="xq" id="q32" data-a="0">
+<h3><span class="xn">32</span><small>כלל הסנדוויץ'</small><span class="src">בקובץ: שאלה 29</span></h3>
+<div class="xstem"><p>איזו מבין הפונקציות הבאות מקיימת \(\displaystyle\lim_{x\to\infty}f(x)=0\)?</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(f(x)=\frac{\sin x}{x}\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(f(x)=2^x\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(f(x)=\ln x\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(f(x)=\cos x\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<p class="xnote">⚠ זהירות: \(\frac{\sin x}{x}\to1\) רק כש-\(x\to0\). באינסוף זה 0.</p><div class="steps">
+<div class="st"><div class="m">\[-1\le\sin x\le1\]</div><div class="why">sin חסומה (לזכור)</div></div>
+<div class="st"><div class="m">\[-\frac1x\le\frac{\sin x}{x}\le\frac1x\]</div><div class="why">מחלקים ב-x חיובי (\(x\to\infty\)) – הכיוונים נשמרים</div></div>
+<div class="st"><div class="m">\[\pm\frac1x\to0\]</div><div class="why">שני החסמים שואפים ל-0</div></div>
+<div class="st res"><div class="m">\[\frac{\sin x}{x}\to0\]</div><div class="why">סנדוויץ' ("חסומה כפול שואפת ל-0")</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> \(2^x\to\infty\) (בסיס גדול מ-1).</li><li><b>ג.</b> \(\ln x\to\infty\), לאט – אבל בלי גבול עליון.</li><li><b>ד.</b> \(\cos x\) מתנדנדת בין \(-1\) ל-1 ואין לה גבול באינסוף.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-sandwich">כלל הסנדוויץ' / "מי שואפת ל-0 באינסוף" (\(\frac{\sin x}x\))</a></p>
+</div></details>
+</article>
+<article class="xq" id="q33" data-a="1">
+<h3><span class="xn">33</span><small>גרף \(y=a|x|+b\)</small><span class="src">בקובץ: שאלה 30</span></h3>
+<div class="xstem"><p>הציור שלפניך מתאר את גרף הפונקציה:</p></div>
+<figure class="xfig"><svg class="plot" viewBox="0 0 360 230" role="img" aria-label="גרף בצורת V: קודקוד על ציר y מתחת לראשית, שתי קרניים עולות" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip702176e1"><rect x="30" y="16" width="304" height="194"/></clipPath></defs><g clip-path="url(#clip702176e1)"><path class="pl-curve" d="M30 43.3 L182 170 L334 43.3" style="stroke:var(--c1,#1f5fae)"/></g><line class="pl-axis" x1="24" y1="94" x2="342" y2="94"/><path class="pl-arrow" d="M348 94 l-9 -4.5 v9 z"/><line class="pl-axis" x1="182" y1="214" x2="182" y2="10"/><path class="pl-arrow" d="M182 4 l-4.5 9 h9 z"/><text class="pl-al" x="346" y="112" text-anchor="end">x</text><text class="pl-al" x="190" y="14" text-anchor="start">y</text></svg></figure>
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(y=\frac23\cdot|x|+4\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(y=\frac23\cdot|x|-4\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(y=-\frac23\cdot|x|-4\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(y=-\frac23\cdot|x|+4\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<p>בגרף של \(y=a|x|+b\): הקודקוד הוא \((0,b)\), וסימן של a קובע אם ה-V פתוח למעלה (\(a\gt 0\)) או למטה (\(a\lt 0\)).</p>
+<div class="steps">
+<div class="st"><div class="m">\[(0,b),\ \ b\lt0\]</div><div class="why">הקודקוד על ציר y, מתחת לראשית – לכן b שלילי</div></div>
+<div class="st"><div class="m">\[x=0:\ \ y=a\cdot0+b=b\]</div><div class="why">הצבה: \(|0|=0\), אז בקודקוד \(y=b\)</div></div>
+<div class="st"><div class="m">\[a\gt0\]</div><div class="why">ה-V פתוח למעלה (הקרניים עולות משני הצדדים) – לכן a חיובי</div></div>
+<div class="st"><div class="m">\[a\gt0,\ b\lt0\]</div><div class="why">מבין התשובות רק אחת עם a חיובי ו-b שלילי</div></div>
+<div class="st res"><div class="m">\[y=\frac23|x|-4\]</div><div class="why">התשובה: ב</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> \(b=+4\): הקודקוד היה מעל הראשית.</li><li><b>ג.</b> \(a\lt 0\): ה-V היה הפוך (פתוח למטה).</li><li><b>ד.</b> גם a וגם b בסימן הלא נכון: V הפוך שקודקודו מעל הראשית.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-abs-line">איזו נוסחה מתאימה לגרף \(y=a|x|+b\)</a></p>
+</div></details>
+</article>
+<article class="xq" id="q34" data-a="1">
+<h3><span class="xn">34</span><small>גרף של פונקציה מפוצלת</small><span class="src">בקובץ: שאלה 31</span></h3>
+<div class="xstem"><p>הציור שלפניך מתאר פונקציה:</p></div>
+<figure class="xfig"><svg class="plot" viewBox="0 0 360 230" role="img" aria-label="משמאל לציר y עקומה מעריכית שמגיעה לנקודה מלאה בגובה 1; מימין ישר יורד שמתחיל בעיגול ריק בגובה 2" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip0c5a3552"><rect x="30" y="16" width="304" height="194"/></clipPath></defs><g clip-path="url(#clip0c5a3552)"><path class="pl-curve" d="M30 141.2 L65.2 140.1 L92.6 138.3 L115.2 135.5 L133.9 131.7 L142.6 129.3 L150.4 126.6 L158.3 123.2 L165.2 119.7 L171.7 115.7 L178.3 111.1 L184.3 106.1 L190 100.6" style="stroke:var(--c1,#1f5fae)"/><path class="pl-curve" d="M190 59.3 L334 208" style="stroke:var(--c1,#1f5fae)"/></g><line class="pl-axis" x1="24" y1="141.91" x2="342" y2="141.91"/><path class="pl-arrow" d="M348 141.91 l-9 -4.5 v9 z"/><line class="pl-axis" x1="190" y1="214" x2="190" y2="10"/><path class="pl-arrow" d="M190 4 l-4.5 9 h9 z"/><text class="pl-al" x="346" y="159.91" text-anchor="end">x</text><text class="pl-al" x="198" y="14" text-anchor="start">y</text><line class="pl-tick" x1="186" y1="100.61" x2="194" y2="100.61"/><text class="pl-tl" x="183" y="105.11" text-anchor="end">1</text><line class="pl-tick" x1="186" y1="59.3" x2="194" y2="59.3"/><text class="pl-tl" x="183" y="63.8" text-anchor="end">2</text><circle class="pl-open" cx="190" cy="59.3" r="4.6" style="stroke:var(--c1,#1f5fae);fill:var(--card,#fff)"/><circle class="pl-closed" cx="190" cy="100.61" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/></svg></figure>
+<ol class="xopts"><li><button type="button" class="xo wide" data-i="0"><span class="L">א</span><span class="t">\(f(x)=\begin{cases}e^x, &amp; x\lt 0\\ -x+2, &amp; x\ge0\end{cases}\)</span></button></li><li><button type="button" class="xo wide" data-i="1"><span class="L">ב</span><span class="t">\(f(x)=\begin{cases}e^x, &amp; x\le0\\ -x+2, &amp; x\gt 0\end{cases}\)</span></button></li><li><button type="button" class="xo wide" data-i="2"><span class="L">ג</span><span class="t">\(f(x)=\begin{cases}e^x-1, &amp; x\le0\\ x+2, &amp; x\gt 0\end{cases}\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>ב</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[y=e^x\]</div><div class="why">עקומה מעריכית שמתקרבת ל-0 משמאל ועולה – \(e^x\)</div></div>
+<div class="st"><div class="m">\[e^0=1\]</div><div class="why">בקצה הימני שלה, ב-\(x=0\), גובה 1 – והעיגול שם <b>מלא</b></div></div>
+<div class="st"><div class="m">\[e^x,\ \ x\le0\]</div><div class="why">עיגול מלא = הנקודה שייכת לחלק הזה → \(x\le0\)</div></div>
+<div class="st"><div class="m">\[m=-1,\ \ (0,2)\]</div><div class="why">החלק הימני: ישר יורד בשיפוע \(-1\) (בכל צעד ימינה יורד 1), שמתחיל בגובה 2</div></div>
+<div class="st"><div class="m">\[y=-x+2\]</div><div class="why">ישר עם שיפוע \(-1\) וחותך את ציר y ב-2</div></div>
+<div class="st"><div class="m">\[-x+2,\ \ x\gt0\]</div><div class="why">עיגול ריק = הנקודה לא שייכת לחלק הזה</div></div>
+<div class="st res"><div class="m">\[f(0)=e^0=1\]</div><div class="why">בדיקה: הערך ב-0 הוא 1 (העיגול המלא) – מתאים רק לב'</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>א.</b> כאן \(f(0)=-0+2=2\), כלומר העיגול המלא היה בגובה 2 והריק בגובה 1 – הפוך מהציור.</li><li><b>ג.</b> \(e^0-1=0\), אז החלק השמאלי היה מסתיים בגובה 0, ו-\(x+2\) הוא ישר <b>עולה</b> – בציור הישר יורד.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-piecewise-graph">איזו נוסחה מתאימה לגרף של פונקציה מפוצלת</a></p>
+</div></details>
+</article>
+<article class="xq" id="q35" data-a="0">
+<h3><span class="xn">35</span><small>טווח של פונקציה טריגונומטרית</small><span class="src">בקובץ: שאלה 32</span></h3>
+<div class="xstem"><p>מבין ארבע הטענות הבאות, מצא את הטענה <b>הנכונה</b>.</p></div>
+
+<ol class="xopts"><li><button type="button" class="xo" data-i="0"><span class="L">א</span><span class="t">\(-2\le\sin4x-1\le0\)</span></button></li><li><button type="button" class="xo" data-i="1"><span class="L">ב</span><span class="t">\(0\le2\cos x\le2\)</span></button></li><li><button type="button" class="xo" data-i="2"><span class="L">ג</span><span class="t">\(0\le1+\tan3x\le3\)</span></button></li><li><button type="button" class="xo" data-i="3"><span class="L">ד</span><span class="t">\(0\le\sin^3x\le2\)</span></button></li></ol>
+<details class="xsol"><summary>פתרון שלב אחרי שלב</summary><div class="xbody">
+<p class="xans">התשובה הנכונה: <b>א</b></p>
+<div class="steps">
+<div class="st"><div class="m">\[-1\le\sin4x\le1\]</div><div class="why">sin של כל ביטוי נמצא בין \(-1\) ל-1 (לזכור)</div></div>
+<div class="st"><div class="m">\[-1-1\le\sin4x-1\le1-1\]</div><div class="why">מחסירים 1 מכל האגפים</div></div>
+<div class="st res"><div class="m">\[-2\le\sin4x-1\le0\]</div><div class="why">טענה א' נכונה</div></div>
+<div class="st"><div class="m">\[-2\le2\cos x\le2\]</div><div class="why">ב': כופלים ב-2 – הערך הקטן הוא \(-2\), לא 0</div></div>
+<div class="st"><div class="m">\[-\infty\lt\tan3x\lt\infty\]</div><div class="why">ג': tan לא חסומה</div></div>
+<div class="st"><div class="m">\[-1\le\sin^3x\le1\]</div><div class="why">ד': חזקה שלישית שומרת סימן – יכולה להיות שלילית</div></div>
+</div>
+<div class="xwhy"><b>למה לא האחרות:</b><ul><li><b>ב.</b> \(\cos x\) יכול להיות שלילי (למשל \(\cos\pi=-1\)), ואז \(2\cos x=-2\lt 0\).</li><li><b>ג.</b> tan מקבל כל ערך ממשי, למשל \(\tan3x=-5\) נותן \(1+\tan3x=-4\).</li><li><b>ד.</b> \(\sin^3x\) שלילי כש-\(\sin x\) שלילי (למשל \((-1)^3=-1\)). הוא בין \(-1\) ל-1.</li></ul></div>
+<p class="xguide">📘 המתכון בחומר הקורס: <a href="guide.html#r-trig-range">איזו טענה נכונה: \(-2\le\sin4x-1\le0\) וכדומה</a></p>
+</div></details>
+</article>
+<div class="xdone">
+  <button class="xbtn big" type="button" data-act="check">סיום ובדיקה</button>
+  <div class="xscore" aria-live="polite"></div>
+</div>
+</main>
+<footer>
+<p>הפתרונות נבדקו שלב אחרי שלב וכל מפתח תשובות נבדק גם במחשב. מצאתם משהו שנראה לא נכון? כדאי לבדוק מול סיכומי הקורס ולספר לנו.</p>
+<p><a href="index.html">דף הבית</a> · <a href="basics.html">רקע מאפס</a> · <a href="guide.html">חומר הקורס</a> · <a href="formulas.html">דף נוסחאות</a> · <a href="exams.html">מבחנים</a></p>
+</footer>
+</body>
+</html>

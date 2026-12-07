@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>חדו"א 1 – דף הנוסחאות</title>
+<meta name="description" content="החלק של דף הנוסחאות שרלוונטי למבחן האמצע בחדו&quot;א 1 – כל נוסחה עם הסבר מתי משתמשים בה – ורשימה מלאה של כל מה שצריך לזכור בעל פה כי הוא לא מופיע בדף">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="site.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body class="formulas">
+<nav class="topbar" aria-label="ניווט">
+  <div class="in">
+    <b>חדו"א 1 · דף נוסחאות</b>
+    <a class="pill" data-part="basics" href="#f-basics">יסודות</a>
+    <a class="pill" data-part="func" href="#f-func">זוגיות וערך מוחלט</a>
+    <a class="pill" data-part="lim" href="#f-lim">גבולות</a>
+    <a class="pill" data-part="famous" href="#f-famous">גבולות מפורסמים</a>
+    <a class="pill" data-part="exam" href="#f-memo">לזכור בעל פה</a>
+    <a class="pill" href="guide.html">חומר הקורס</a>
+    <a class="pill" href="basics.html">רקע מאפס</a>
+    <a class="pill" href="exams.html">מבחנים</a>
+    <a class="pill" href="index.html">דף הבית</a>
+    <button class="pill btn" id="themeBtn" type="button">מצב תצוגה</button>
+  </div>
+</nav>
+
+<header class="hero" data-part="lim">
+  <div class="kicker">חשבון דיפרנציאלי ואינטגרלי 1 · הכנה למבחן אמצע</div>
+  <h1>דף הנוסחאות</h1>
+  <p class="lede">במבחן מקבלים דף "נוסחאות עזר" של 5 עמודים. כאן מופיע <b>החלק שלו שרלוונטי למבחן האמצע</b> – כל נוסחה בכרטיס נפרד, עם משפט אחד על <b>מתי</b> משתמשים בה וקישור להסבר המלא. אחרי זה בא החלק החשוב לא פחות: <a href="#f-memo"><b>כל מה שצריך ולא מופיע בדף</b></a> – אותו לומדים בעל פה. לחיצה על כרטיס מגדילה אותו.</p>
+  <div class="days">
+    <a class="day" href="#f-basics" data-part="basics"><div class="d">עמוד 1 בדף</div><h2>יסודות</h2><p>כפל מקוצר, משוואה ריבועית, ישר, חוקי חזקות, שורשים ולוגריתמים.</p></a>
+    <a class="day" href="#f-func" data-part="func"><div class="d">עמוד 1 בדף</div><h2>זוגיות וערך מוחלט</h2><p>הגדרות זוגית / אי-זוגית / חסרת זוגיות, זוגיות של sin, cos, tan, cot, ו-\(\sqrt{x^2}=|x|\).</p></a>
+    <a class="day" href="#f-lim" data-part="lim"><div class="d">עמוד 2 בדף</div><h2>גבולות</h2><p>המקרים הבלתי מוגדרים, חשבון אינסוף, גבולות מוכרים ושבעת הגבולות המפורסמים.</p></a>
+    <a class="day" href="#f-memo" data-part="exam"><div class="d">לא בדף!</div><h2>לזכור בעל פה</h2><p>מעגל היחידה, טווחי arcsin/arccos, \(\ln1=0\), כללי תחום הגדרה, דיסקרימיננטה, \(\sqrt{x^2}=-x\) ב-\(-\infty\), מתכון ה-e ל-\(1^\infty\) ועוד.</p></a>
+  </div>
+  <div class="legend">
+    <span><span class="sheet">בדף הנוסחאות</span> מופיע בדף שמקבלים במבחן</span>
+    <span><span class="nosheet">לזכור בעל פה</span> לא מופיע בדף – צריך לזכור</span>
+    <button class="pill btn printbtn" type="button" onclick="window.print()">🖨 הדפסת הדף</button>
+  </div>
+</header>
+
+<main class="page"><div class="flow">
+<div class="callout note"><span class="tag">מה עוד יש בדף – ולא צריך למבחן האמצע</span>
+<p>בדף המלא יש גם: <b>רציפות</b> (הגדרה, סוגי אי-רציפות, משפט ערך הביניים, משפט קיצון מוחלט) – מופיעה בסוף סיכום 5 ובקצרה ב<a href="guide.html#s4-13">חומר הקורס 4.13</a>, אבל אין עליה שאלות במאגר של מבחן האמצע; <b>כלל לופיטל</b>, <b>נגזרות</b> (הגדרה, חוקי גזירה, נגזרות של פונקציות היסוד), <b>חקירת פונקציה</b> (אסימפטוטות, עלייה/ירידה, קיצון), <b>קמירות ופיתול</b> ו<b>טורי מקלורן</b> – כל אלה שייכים להמשך הקורס (מבחן הסיום), לא למבחן האמצע. לופיטל דורש נגזרות – במבחן האמצע פותרים גבולות <b>בלי</b> לופיטל, בכלים שבחומר הקורס.</p>
+<p>ובסוף הדף יש <b>גרפים של פונקציות היסוד</b>: \(a^x\), \(\log_ax\), sin, cos, tan, cot, arcsin, arccos, arctan, arccot. הם כן שימושיים – מהם קוראים טווחים, סימנים וגבולות באינסוף (ראו <a href="guide.html#s4-10">4.10</a>).</p>
+</div>
+</div></main>
+
+<!-- ====================================================== BASICS -->
+<div data-part="basics" id="f-basics">
+<div class="part-head">
+  <div class="d">עמוד 1 בדף · יסודות</div>
+  <h2>יסודות</h2>
+  <p>הכלים האלגבריים: פותחים סוגריים, מפרקים לגורמים, פותרים משוואה ריבועית, מפשטים חזקות ולוגריתמים. ההסבר המלא – ב<a href="basics.html">רקע מאפס</a>.</p>
+</div>
+<main class="page"><div class="flow"><div class="fgrid">
+
+<div class="fcard"><span class="fname">כפל מקוצר (1)–(3)</span>
+<div class="fx">\[a^2-b^2=(a+b)(a-b)\]\[(a+b)^2=a^2+2ab+b^2\]\[(a-b)^2=a^2-2ab+b^2\]</div>
+<p class="fnote"><b>מתי:</b> פירוק \(x^2-9=(x-3)(x+3)\) במצב \(\frac00\), פתיחת \((x+1)^2\) ב-\(f(x+1)\), והפרש הריבועים שמאחורי הכפל בצמוד. <a href="basics.html#b6">רקע 6</a> · <a href="guide.html#r-factor">גבולות 4.5</a> · <a href="guide.html#r-conjugate">צמוד 4.6</a></p>
+</div>
+
+<div class="fcard"><span class="fname">כפל מקוצר (4)–(5) · חזקה שלישית</span>
+<div class="fx">\[(a+b)^3=a^3+3a^2b+3ab^2+b^3\]\[(a-b)^3=a^3-3a^2b+3ab^2-b^3\]</div>
+<p class="fnote"><b>מתי:</b> פתיחת סוגריים בחזקה 3 (למשל \(f(x+1)\) כש-\(f(x)=x^3\)), ובמציאת המקדם המוביל: \((2x-1)^3=8x^3+\dots\). <a href="basics.html#b6">רקע 6</a></p>
+</div>
+
+<div class="fcard"><span class="fname">כפל מקוצר (6)–(7) · סכום/הפרש קוביות</span>
+<div class="fx">\[a^3+b^3=(a+b)(a^2-ab+b^2)\]\[a^3-b^3=(a-b)(a^2+ab+b^2)\]</div>
+<p class="fnote"><b>מתי:</b> \(\frac00\) עם \(x^3-8\) או \(x^3+27\) – מוציאים את הגורם \((x-2)\) / \((x+3)\) ומצמצמים. <a href="guide.html#s4-5">גבולות 4.5, דוגמה 3</a></p>
+</div>
+
+<div class="fcard"><span class="fname">פונקציה ריבועית</span>
+<div class="fx">\[ax^2+bx+c=0\ (a\ne0):\]\[ x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\]\[x_K=-\frac{b}{2a}\]</div>
+<p class="fnote"><b>מתי:</b> שורשים של טרינום (לפירוק, לטבלת סימנים בתחום הגדרה, לאי-שוויונות); \(x_K\) = ה-x של קודקוד הפרבולה. מה שלא בדף: מקרי הדיסקרימיננטה והפירוק \(a(x-x_1)(x-x_2)\) – <a href="#m-alg">למטה</a>. <a href="basics.html#b8">רקע 8</a></p>
+</div>
+
+<div class="fcard"><span class="fname">קו ישר</span>
+<div class="fx">\[m=\frac{y_2-y_1}{x_2-x_1}\]\[ y-y_0=m(x-x_0)\]\[ m_1\cdot m_2=-1\]</div>
+<p class="fnote"><b>מתי:</b> שיפוע משתי נקודות, משוואת ישר דרך נקודה (למשל זיהוי חלק ישר בגרף של פונקציה מפוצלת), ישרים מאונכים. <a href="guide.html#s1-3">חומר הקורס 1.3</a> · <a href="guide.html#r-piecewise-graph">מתכון 3.1</a></p>
+</div>
+
+<div class="fcard"><span class="fname">חוקי חזקה (1)–(5)</span>
+<div class="fx">\[a^n\cdot a^m=a^{n+m}\]\[ a^n:a^m=a^{n-m}\]\[(a^n)^m=a^{nm}\]\[(ab)^n=a^nb^n\]\[\left(\frac ab\right)^n=\frac{a^n}{b^n}\]</div>
+<p class="fnote"><b>מתי:</b> בכל פישוט. במיוחד \((a^n)^m=a^{nm}\) – ה"חזקה של חזקה" שבונה את e ב-\(1^\infty\) ומפשטת \((3^x)^{2/x}=9\). <a href="basics.html#b4">רקע 4</a> · <a href="guide.html#s5-3">5.3</a></p>
+</div>
+
+<div class="fcard"><span class="fname">חוקי שורש (1)–(3)</span>
+<div class="fx">\[\sqrt[n]{ab}=\sqrt[n]a\cdot\sqrt[n]b\]\[\sqrt[n]{\frac ab}=\frac{\sqrt[n]a}{\sqrt[n]b}\]\[\left(\sqrt[n]a\right)^n=a\]</div>
+<p class="fnote"><b>מתי:</b> "הוצאת" \(x^2\) מהשורש בגבולות באינסוף: \(\sqrt{x^2+6}=\sqrt{x^2}\sqrt{1+\frac6{x^2}}\). <a href="guide.html#r-sqrt-inf">4.8</a></p>
+</div>
+
+<div class="fcard"><span class="fname">חוקי לוגריתם (1)–(4)</span>
+<div class="fx">\[\log_m(ab)=\log_ma+\log_mb\]\[\log_m\frac ab=\log_ma-\log_mb\]\[\log_ma^k=k\log_ma\]\[\log_ab=\frac{\log_mb}{\log_ma}\]</div>
+<p class="fnote"><b>מתי:</b> פישוט ביטויים עם ln, הוכחת זוגיות (\(\ln\frac{3-x}{3+x}\)), ומעבר בסיס (למשל \(\log_2x=\frac{\ln x}{\ln2}\)). <a href="basics.html#b5">רקע 5</a> · <a href="guide.html#s3-5">3.5</a></p>
+</div>
+
+<div class="fcard"><span class="fname">הגדרות חזקה ולוגריתם</span>
+<div class="fx">\[a^{-n}=\frac1{a^n}\]\[ a^{\frac mn}=\sqrt[n]{a^m}\]\[\log_mb=x\iff m^x=b\]</div>
+<p class="fnote"><b>מתי:</b> מעבר בין שורש לחזקה (משווים מעלות \(\sqrt[4]{x^5}=x^{5/4}\)), \(e^{-\infty}=\frac1{e^\infty}=0\), ופתרון משוואות עם log. <a href="basics.html#b4">רקע 4</a> · <a href="guide.html#s4-7">4.7</a></p>
+</div>
+
+</div></div></main>
+</div>
+
+<!-- ====================================================== PARITY + ABS -->
+<div data-part="func" id="f-func">
+<div class="part-head">
+  <div class="d">עמוד 1 בדף · תכונות היסוד של פונקציה ממשית</div>
+  <h2>זוגיות, ערך מוחלט ושורש ריבועי</h2>
+</div>
+<main class="page"><div class="flow"><div class="fgrid">
+
+<div class="fcard"><span class="fname">זוגיות (1)–(3)</span>
+<div class="fx">\[f(-x)=f(x)\]\[ f(-x)=-f(x)\]</div>
+<p class="fnote">למעלה – זוגית: \(f(-x)=f(x)\) לכל x. למטה – אי-זוגית: \(f(-x)=-f(x)\) לכל x. חסרת זוגיות: קיים x שבו \(f(-x)\ne f(x)\) <b>וגם</b> \(f(-x)\ne-f(x)\). <b>מתי:</b> שאלות "איזו פונקציה זוגית / חסרת זוגיות". לא כתוב בדף: קודם בודקים שהתחום סימטרי! <a href="guide.html#r-parity">מתכון 3.5</a></p>
+</div>
+
+<div class="fcard"><span class="fname">זוגיות (4) · טריגונומטריות</span>
+<div class="fx">\[\sin(-x)=-\sin x\]\[\tan(-x)=-\tan x\]\[\cot(-x)=-\cot x\]\[\cos(-x)=\cos x\]</div>
+<p class="fnote"><b>מתי:</b> ערכים בזוויות שליליות (\(\sin(-\frac\pi6)=-\frac12\)) ושאלות זוגיות של \(\sin^3x\), \(\cos^2x+1\) וכו'. <a href="guide.html#r-trig-value">מתכון 2.2</a> · <a href="guide.html#s3-5">3.5</a></p>
+</div>
+
+<div class="fcard"><span class="fname">ערך מוחלט ושורש ריבועי</span>
+<div class="fx">\[|x|=\begin{cases}x, &amp; x\ge0\\ -x, &amp; x\lt0\end{cases}\]\[ y=\sqrt{x^2}=|x|\]</div>
+<p class="fnote"><b>מתי:</b> פתיחת ערך מוחלט לשני מקרים (גרפים, גבולות חד-צדדיים), ו-\(\sqrt{x^2}=|x|=-x\) כש-\(x\to-\infty\) – המלכודת הכי נפוצה בגבולות. <a href="guide.html#s3-3">3.3</a> · <a href="guide.html#r-onesided">4.2</a> · <a href="guide.html#r-sqrt-inf">4.8</a></p>
+</div>
+
+</div></div></main>
+</div>
+
+<!-- ====================================================== LIMITS -->
+<div data-part="lim" id="f-lim">
+<div class="part-head">
+  <div class="d">עמוד 2 בדף · גבולות</div>
+  <h2>גבולות: מקרים בלתי מוגדרים, חשבון אינסוף, גבולות מוכרים</h2>
+</div>
+<main class="page"><div class="flow"><div class="fgrid">
+
+<div class="fcard"><span class="fname">רשימת מקרים בלתי מוגדרים</span>
+<div class="fx">\[\frac00,\quad\frac\infty\infty,\quad0\cdot\infty,\quad\infty-\infty\]\[1^\infty,\quad0^0,\quad\infty^0\]</div>
+<p class="fnote"><b>מתי:</b> אחרי ההצבה. יצא אחד מאלה → אסור לעצור, צריך כלי (פירוק, צמוד, חזקה גבוהה, e). כל דבר אחר (\(\infty+\infty\), \(\frac{5}{\infty}\), \(0^\infty\)…) <b>לא</b> בלתי מוגדר. <a href="guide.html#s4-4">4.4</a> · <a href="guide.html#r-strategy">מפת החלטות</a></p>
+</div>
+
+<div class="fcard"><span class="fname">כללי חשבון אינסוף (a סופי, b&gt;0)</span>
+<div class="fx">\[\infty\cdot\infty=\infty\quad\ -\infty\cdot\infty=-\infty\]\[\infty+\infty=\infty\quad\ \infty+a=\infty\]\[\frac a\infty=0\quad\ \frac\infty b=\infty\]\[\frac b{0^-}=-\infty\quad\ \frac b{0^+}=\infty\]</div>
+<p class="fnote"><b>מתי:</b> בכל "הצבה" של אינסוף או של 0 במכנה: \(\frac3{x-2}\) ליד 2, \(\frac1{2+e^{1/x}}\) ליד 0, \(\sqrt{x^2+\dots}-x\) ב-\(-\infty\). <a href="guide.html#s4-4">4.4</a></p>
+</div>
+
+<div class="fcard"><span class="fname">גבולות מוכרים · \(a^x\) ו-ln</span>
+<div class="fx">\[\lim_{x\to\infty}a^x=\begin{cases}\infty, &amp; a\gt1\\0, &amp; 0\lt a\lt1\end{cases}\]\[\lim_{x\to-\infty}a^x=\begin{cases}0, &amp; a\gt1\\ \infty, &amp; 0\lt a\lt1\end{cases}\]\[\lim_{x\to0}\ln x=-\infty\]\[\lim_{x\to\infty}\ln x=\infty\]</div>
+<p class="fnote"><b>מתי:</b> \(\frac3{1+2^x}\) באינסוף, \(\left(\frac25\right)^\infty=0\) (חזקה שבסיסה לא 1), ו-\(e^{1/x}\), \(0.8^{1/x}\) ליד 0 (שם \(\frac1x\to\pm\infty\)). (\(\ln x\) מוגדר רק ל-\(x\gt0\), אז "\(x\to0\)" פירושו \(0^+\).) <a href="guide.html#r-power-limit">4.10</a> · <a href="guide.html#r-exp-onesided">4.11</a></p>
+</div>
+
+<div class="fcard"><span class="fname">גבולות מוכרים · arctan, arccot, טריגו</span>
+<div class="fx">\[\lim_{x\to\infty}\arctan x=\frac\pi2\]\[\lim_{x\to-\infty}\arctan x=-\frac\pi2\]\[\lim_{x\to\infty}\text{arccot}\,x=0\]\[\lim_{x\to-\infty}\text{arccot}\,x=\pi\]</div>
+<p class="fnote">ו-\(\lim_{x\to\pm\infty}\) של \(\sin x,\cos x,\tan x,\cot x\) – <b>לא קיימים</b>. <b>מתי:</b> \(\arctan(\ln x)\), \(\arctan\frac1x\) ליד 0, ו"איזה גבול לא קיים" (\(\sin(\infty)\)). <a href="guide.html#s4-10">4.10</a> · <a href="guide.html#s4-11">4.11</a></p>
+</div>
+
+</div></div></main>
+</div>
+
+<!-- ====================================================== FAMOUS LIMITS -->
+<div data-part="famous" id="f-famous">
+<div class="part-head">
+  <div class="d">עמוד 2 בדף · גבולות מצוינים (מפורסמים)</div>
+  <h2>שבעת הגבולות המפורסמים</h2>
+  <p>המספור כמו בדף. בכולם אפשר להחליף את x בכל ביטוי \(\square\) ששואף לאותו מקום – בתנאי שהוא מופיע <b>אותו דבר</b> בכל המקומות (זה <span class="nosheet">לזכור בעל פה</span>).</p>
+</div>
+<main class="page"><div class="flow"><div class="fgrid">
+
+<div class="fcard"><span class="fname">(1)–(2) · \(x^n-a^n\)</span>
+<div class="fx">\[\lim_{x\to1}\frac{x^n-1}{x-1}=n\]\[\lim_{x\to a}\frac{x^n-a^n}{x-a}=na^{n-1}\]</div>
+<p class="fnote"><b>מתי:</b> \(\frac00\) כמו \(\frac{x^5-32}{x-2}\to5\cdot2^4=80\), גם עם n שבר (\(\sqrt x=x^{1/2}\)) – חוסך פירוק או צמוד. <a href="guide.html#r-famous-other">5.4</a></p>
+</div>
+
+<div class="fcard"><span class="fname">(3)–(4) · מעריכית ולוגריתמית</span>
+<div class="fx">\[\lim_{x\to0}\frac{a^x-1}{x}=\ln a\]\[\lim_{x\to0}\frac{\log_a(1+x)}{x}=\frac1{\ln a}\]</div>
+<p class="fnote"><b>מתי:</b> \(\frac00\) עם \(5^x-1\), \(e^{2x}-1\), \(\ln(1+4x)\). עם \(a=e\): \(\frac{e^x-1}x\to1\), \(\frac{\ln(1+x)}x\to1\) (כי \(\ln e=1\)). <a href="guide.html#r-famous-other">5.4</a></p>
+</div>
+
+<div class="fcard"><span class="fname">(5)–(6) · טריגונומטריים</span>
+<div class="fx">\[\lim_{x\to0}\frac{\sin x}{x}=\lim_{x\to0}\frac{\tan x}{x}=1\]\[\lim_{x\to0}\frac{\sin ax}{bx}=\lim_{x\to0}\frac{\tan ax}{bx}=\frac ab\]</div>
+<p class="fnote"><b>מתי:</b> \(\frac00\) עם sin/tan שהארגומנט שלהם שואף ל-0: \(\frac{\sin3x}{\tan5x}\to\frac35\), \(\frac{\sin(x-2)}{x-2}\to1\). זהירות: \(\lim_{x\to\infty}\frac{\sin x}x=0\). <a href="guide.html#r-sinx">5.1</a></p>
+</div>
+
+<div class="fcard"><span class="fname">(7) · המספר e</span>
+<div class="fx">\[\lim_{x\to0}(1+x)^{\frac1x}=e\]\[\lim_{x\to\infty}\left(1+\frac1x\right)^x=e\]</div>
+<p class="fnote"><b>מתי:</b> מקרה \(1^\infty\). בדף יש רק את המקרה הזה; את המתכון הכללי \(\lim(1+\alpha)^\beta=e^{\lim\alpha\beta}\) צריך <a href="#m-lim">לזכור בעל פה</a>. <a href="guide.html#r-one-inf">5.3</a></p>
+</div>
+
+<div class="fcard beyond"><span class="fname">כלל לופיטל – מעבר למבחן האמצע</span>
+<div class="fx">\[\lim_{x\to a}\frac{f(x)}{g(x)}=\lim_{x\to a}\frac{f'(x)}{g'(x)}\quad\left(\tfrac00,\ \tfrac\infty\infty\right)\]</div>
+<p class="fnote">מופיע בדף, אבל דורש נגזרות – שנלמדות אחרי מבחן האמצע. במבחן האמצע פותרים בכלים של חומר הקורס (פירוק, צמוד, גבולות מפורסמים).</p>
+</div>
+
+</div></div></main>
+</div>
+
+<!-- ====================================================== MEMORIZE -->
+<div data-part="exam" id="f-memo">
+<div class="part-head">
+  <div class="d">לא מופיע בדף הנוסחאות</div>
+  <h2>לזכור בעל פה <span class="nosheet">לזכור בעל פה</span></h2>
+  <p>כל מה שצריך במבחן האמצע ו<b>לא</b> כתוב בדף שמקבלים. כדאי לעבור על הרשימה הזו כמה פעמים לפני המבחן – ולנסות לכתוב אותה מהזיכרון על דף ריק.</p>
+  <nav class="toc" aria-label="תוכן: לזכור בעל פה">
+    <a href="#m-trig">טריגונומטריה</a><a href="#m-arc">arcsin / arccos / arctan / arccot</a><a href="#m-exp">מעריכים ולוגריתמים</a><a href="#m-alg">משוואות ואי-שוויונות</a><a href="#m-domain">תחום הגדרה</a><a href="#m-func">זוגיות והזזות</a><a href="#m-lim">גבולות</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<section class="topic" id="m-trig">
+<h3><span class="n">1</span>טריגונומטריה: מעגל היחידה והערכים המיוחדים</h3>
+<div class="tbl"><table class="c">
+<caption>ערכים מיוחדים (\(\pi\) רדיאנים \(=180^\circ\))</caption>
+<thead><tr><th>x</th><th>0</th><th>\(\frac\pi6\) (30°)</th><th>\(\frac\pi4\) (45°)</th><th>\(\frac\pi3\) (60°)</th><th>\(\frac\pi2\) (90°)</th><th>\(\pi\)</th><th>\(\frac{3\pi}2\)</th><th>\(2\pi\)</th></tr></thead>
+<tbody>
+<tr><th>\(\sin x\)</th><td>0</td><td>\(\frac12\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac{\sqrt3}2\)</td><td>1</td><td>0</td><td>\(-1\)</td><td>0</td></tr>
+<tr><th>\(\cos x\)</th><td>1</td><td>\(\frac{\sqrt3}2\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac12\)</td><td>0</td><td>\(-1\)</td><td>0</td><td>1</td></tr>
+<tr><th>\(\tan x\)</th><td>0</td><td>\(\frac{\sqrt3}3=\frac1{\sqrt3}\)</td><td>1</td><td>\(\sqrt3\)</td><td>לא מוגדר</td><td>0</td><td>לא מוגדר</td><td>0</td></tr>
+</tbody></table></div>
+<p>טריק לזכירה: \(\sin\) של \(0,\frac\pi6,\frac\pi4,\frac\pi3,\frac\pi2\) הוא \(\frac{\sqrt0}2,\frac{\sqrt1}2,\frac{\sqrt2}2,\frac{\sqrt3}2,\frac{\sqrt4}2\); ו-cos – אותה שורה הפוכה. (<a href="basics.html#b11">רקע 11</a>, <a href="guide.html#s2-2">חומר הקורס 2.2</a>)</p>
+<figure class="narrow"><svg class="plot uc" viewBox="0 0 380 380" role="img" aria-label="מעגל היחידה: הזוויות המיוחדות והנקודות (cos, sin) שלהן, וסימני הרביעים" xmlns="http://www.w3.org/2000/svg"><text class="pl-lab" x="254.6" y="130.4" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">I</text><text class="pl-lab" x="125.4" y="130.4" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">II</text><text class="pl-lab" x="125.4" y="259.6" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">III</text><text class="pl-lab" x="254.6" y="259.6" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">IV</text><line class="pl-axis" x1="8" y1="190" x2="366" y2="190"/><path class="pl-arrow" d="M374 190 l-9 -4.5 v9 z"/><line class="pl-axis" x1="190" y1="372" x2="190" y2="14"/><path class="pl-arrow" d="M190 6 l-4.5 9 h9 z"/><circle cx="190" cy="190" r="129.2" style="fill:none;stroke:var(--ink,#1b1d22);stroke-width:2"/><text class="pl-tl" x="323.2" y="206" text-anchor="start">1</text><text class="pl-tl" x="56.8" y="206" text-anchor="end">−1</text><text class="pl-tl" x="185" y="75.8" text-anchor="end">1</text><text class="pl-tl" x="185" y="313.2" text-anchor="end">−1</text><text class="pl-al" x="372" y="208" text-anchor="end">x</text><text class="pl-al" x="198" y="14" text-anchor="start">y</text><line x1="190" y1="190" x2="319.2" y2="190" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="319.2" cy="190" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="341.16" y="195" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">0</text><text class="pl-tl" x="341.16" y="209" text-anchor="start" style="font-size:11.5px">(1, 0)</text><line x1="190" y1="190" x2="301.89" y2="125.4" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="301.89" cy="125.4" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="320.91" y="119.42" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">π/6</text><text class="pl-tl" x="320.91" y="133.42" text-anchor="start" style="font-size:11.5px">(√3/2, 1/2)</text><line x1="190" y1="190" x2="281.36" y2="98.64" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="281.36" cy="98.64" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="296.89" y="88.11" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">π/4</text><text class="pl-tl" x="296.89" y="102.11" text-anchor="start" style="font-size:11.5px">(√2/2, √2/2)</text><line x1="190" y1="190" x2="254.6" y2="78.11" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="254.6" cy="78.11" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="265.58" y="64.09" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">π/3</text><text class="pl-tl" x="265.58" y="78.09" text-anchor="start" style="font-size:11.5px">(1/2, √3/2)</text><line x1="190" y1="190" x2="190" y2="60.8" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="190" cy="60.8" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="190" y="43.84" text-anchor="middle" style="fill:var(--accent,#5b3fa0);font-size:14px">π/2</text><text class="pl-tl" x="190" y="57.84" text-anchor="middle" style="font-size:11.5px">(0, 1)</text><line x1="190" y1="190" x2="60.8" y2="190" style="stroke:var(--ink-2,#4a4f59);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="60.8" cy="190" r="4.2" style="fill:var(--ink-2,#4a4f59);stroke:var(--ink-2,#4a4f59)"/><text class="pl-lab" x="38.84" y="195" text-anchor="end" style="fill:var(--ink-2,#4a4f59);font-size:14px">π</text><text class="pl-tl" x="38.84" y="209" text-anchor="end" style="font-size:11.5px">(−1, 0)</text><line x1="190" y1="190" x2="190" y2="319.2" style="stroke:var(--ink-2,#4a4f59);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="190" cy="319.2" r="4.2" style="fill:var(--ink-2,#4a4f59);stroke:var(--ink-2,#4a4f59)"/><text class="pl-lab" x="190" y="346.16" text-anchor="middle" style="fill:var(--ink-2,#4a4f59);font-size:14px">3π/2</text><text class="pl-tl" x="190" y="360.16" text-anchor="middle" style="font-size:11.5px">(0, −1)</text></svg><figcaption>נקודה על מעגל היחידה בזווית x היא \((\cos x,\sin x)\): cos = שיעור x, sin = שיעור y.</figcaption></figure>
+<div class="fgrid">
+<div class="fcard"><span class="fname">סימנים ברביעים</span>
+<div class="fx">\[\begin{array}{c|c}\sin\gt0 &amp; \sin,\cos,\tan\gt0\\ \hline \tan\gt0 &amp; \cos\gt0\end{array}\]</div>
+<p class="fnote">הטבלה מסודרת כמו המעגל: ברביע I (ימין-למעלה, \(0\lt x\lt\frac\pi2\)) הכול חיובי; ברביע II (שמאל-למעלה) רק sin חיובי; ב-III (שמאל-למטה) רק tan (ו-cot); ב-IV (ימין-למטה) רק cos. למשל \(\cos\frac{2\pi}3=-\frac12\) (רביע II). <a href="guide.html#s2-2">2.2</a></p></div>
+<div class="fcard"><span class="fname">הזהות היסודית והגדרות</span>
+<div class="fx">\[\sin^2x+\cos^2x=1\]\[\tan x=\frac{\sin x}{\cos x}\]\[\cot x=\frac{\cos x}{\sin x}=\frac1{\tan x}\]</div>
+<p class="fnote">שימושים: \(1-\cos^2x=\sin^2x\) בגבול \(\frac{1-\cos x}{x^2}=\frac12\) (<a href="guide.html#s5-1">5.1</a>); tan לא מוגדר כש-\(\cos x=0\), cot כש-\(\sin x=0\).</p></div>
+<div class="fcard"><span class="fname">חסימות ומחזוריות</span>
+<div class="fx">\[-1\le\sin x\le1\]\[-1\le\cos x\le1\]\[ T_{\sin}=T_{\cos}=2\pi\]\[ T_{\tan}=T_{\cot}=\pi\]</div>
+<p class="fnote">מכאן תחום הערכים של \(A\sin(kx)+B\): בין \(B-|A|\) ל-\(B+|A|\) (<a href="guide.html#r-trig-range">מתכון 2.3</a>), וכלל "חסומה כפול שואפת ל-0" (<a href="guide.html#r-sandwich">4.12</a>). tan, cot לא חסומות.</p></div>
+</div>
+</section>
+
+<section class="topic" id="m-arc">
+<h3><span class="n">2</span>פונקציות טריגונומטריות הפוכות</h3>
+<div class="tbl"><table class="c">
+<caption>תחום הגדרה וטווח (הגרפים בסוף הדף – אבל הטווחים לא כתובים במפורש)</caption>
+<thead><tr><th>פונקציה</th><th>תחום הגדרה</th><th>טווח (הערכים שהיא מחזירה)</th><th>זוגיות</th></tr></thead>
+<tbody>
+<tr><td>\(\arcsin x\)</td><td>\(-1\le x\le1\)</td><td>\(\left[-\frac\pi2,\frac\pi2\right]\)</td><td>אי-זוגית: \(\arcsin(-x)=-\arcsin x\)</td></tr>
+<tr><td>\(\arccos x\)</td><td>\(-1\le x\le1\)</td><td>\([0,\pi]\)</td><td>חסרת זוגיות: \(\arccos(-x)=\pi-\arccos x\)</td></tr>
+<tr><td>\(\arctan x\)</td><td>כל x</td><td>\(\left(-\frac\pi2,\frac\pi2\right)\)</td><td>אי-זוגית</td></tr>
+<tr><td>\(\text{arccot}\,x\)</td><td>כל x</td><td>\((0,\pi)\)</td><td>חסרת זוגיות</td></tr>
+</tbody></table></div>
+<p>למשל \(\arcsin\left(-\frac12\right)=-\frac\pi6\) (לא \(\frac{7\pi}6\) – הוא מחוץ לטווח), \(\arccos\left(-\frac12\right)=\frac{2\pi}3\). (<a href="guide.html#r-arc">מתכון 2.4</a>)</p>
+</section>
+
+<section class="topic" id="m-exp">
+<h3><span class="n">3</span>מעריכים ולוגריתמים</h3>
+<div class="fgrid">
+<div class="fcard"><span class="fname">ערכים שחייבים לדעת</span>
+<div class="fx">\[a^0=1\quad a^1=a\]\[\ln1=0\quad\ln e=1\]\[\log_a1=0\quad\log_aa=1\]</div>
+<p class="fnote">\(e\approx2.718\). מכאן: \(\lim\frac{e^x-1}x=\ln e=1\), \(\left(\frac12\right)^0=1\). <a href="basics.html#b5">רקע 5</a></p></div>
+<div class="fcard"><span class="fname">ln ו-e מבטלים זה את זה</span>
+<div class="fx">\[e^{\ln x}=x\ (x\gt0)\]\[\ln\left(e^x\right)=x\]</div>
+<p class="fnote">ובאופן כללי \(a^{\log_ax}=x\). שימושי בפתרון משוואות ובפישוט \(3^{\ln(x^2+1)}\).</p></div>
+<div class="fcard"><span class="fname">סימנים ותחום</span>
+<div class="fx">\[a^x\gt0\]\[\ln x:\ x\gt0\]\[\ln x\lt0\iff0\lt x\lt1\]</div>
+<p class="fnote">\(a^x\gt0\) לכל x: חזקה של מספר חיובי תמיד חיובית (לכן \(e^{-\infty}=0\), לא \(-\infty\)). ln מקבל רק חיוביים, ושלילי בין 0 ל-1 – למשל בשאלות "\(\ln(x^2+0.8)\) חיובית?" (<a href="guide.html#r-lnc">מתכון 1.4</a>).</p></div>
+</div>
+</section>
+
+<section class="topic" id="m-alg">
+<h3><span class="n">4</span>משוואות, פירוק ואי-שוויונות</h3>
+<div class="fgrid">
+<div class="fcard"><span class="fname">הדיסקרימיננטה \(\Delta=b^2-4ac\)</span>
+<div class="fx">\[\Delta\gt0:\ x_1\ne x_2\]\[\Delta=0:\ x_1=x_2=-\frac b{2a}\]\[\Delta\lt0:\ \varnothing\]</div>
+<p class="fnote">\(\Delta\gt0\): שני שורשים; \(\Delta=0\): שורש אחד; \(\Delta\lt0\): אין שורשים – ואז \(ax^2+bx+c\) תמיד באותו סימן כמו a (למשל \(x^2-3x+4\gt0\) לכל x). <a href="basics.html#b8">רקע 8</a></p></div>
+<div class="fcard"><span class="fname">פירוק טרינום</span>
+<div class="fx">\[ax^2+bx+c=a(x-x_1)(x-x_2)\]\[ x_1+x_2=-\frac ba\quad x_1x_2=\frac ca\]</div>
+<p class="fnote">כש-\(a=1\): מחפשים שני מספרים שמכפלתם c וסכומם \(-b\) (לפי השורשים). בגבול \(\frac00\) הנקודה שאליה x שואף היא כבר שורש אחד (\(x_1\)), והשני הוא \(x_2=\frac{c}{a\cdot x_1}\). <a href="guide.html#r-factor">4.5</a></p></div>
+<div class="fcard"><span class="fname">אי-שוויונות עם ערך מוחלט</span>
+<div class="fx">\[|x|\lt a\iff-a\lt x\lt a\]\[|x|\gt a\iff x\lt-a\ \ \lor\ \ x\gt a\]</div>
+<p class="fnote">(ל-\(a\gt0\)). למשל \(|1-x^2|\le1\iff-1\le1-x^2\le1\) – בדיוק התנאי בתחום של \(\arcsin(1-x^2)\). <a href="basics.html#b3">רקע 3</a> · <a href="guide.html#r-system">מתכון 1.2</a></p></div>
+<div class="fcard"><span class="fname">כפל באי-שוויון</span>
+<div class="fx">\[a\lt b,\ c\lt0\ \Rightarrow\ ac\gt bc\]</div>
+<p class="fnote">כפל/חילוק במספר שלילי <b>הופך</b> את כיוון אי-השוויון. אי-שוויון ריבועי או שבר – בטבלת סימנים, לא "מכפילים במכנה". <a href="basics.html#b9">רקע 9</a></p></div>
+</div>
+</section>
+
+<section class="topic" id="m-domain">
+<h3><span class="n">5</span>כללי תחום הגדרה</h3>
+<div class="tbl"><table>
+<caption>מה בודקים בכל רכיב (<a href="guide.html#r-domain">מתכון 2.5</a>)</caption>
+<thead><tr><th>אם יש בפונקציה…</th><th>התנאי</th></tr></thead>
+<tbody>
+<tr><td>מכנה \(\frac{\dots}{g(x)}\)</td><td>\(g(x)\ne0\)</td></tr>
+<tr><td>שורש זוגי \(\sqrt{g(x)}\), \(\sqrt[4]{g(x)}\)</td><td>\(g(x)\ge0\) (ואם השורש במכנה: \(g(x)\gt0\))</td></tr>
+<tr><td>\(\ln g(x)\), \(\log_ag(x)\)</td><td>\(g(x)\gt0\) (ממש!)</td></tr>
+<tr><td>\(\arcsin g(x)\), \(\arccos g(x)\)</td><td>\(-1\le g(x)\le1\)</td></tr>
+<tr><td>\(\tan g(x)\)</td><td>\(g(x)\ne\frac\pi2+k\pi\)</td></tr>
+<tr><td>\(\cot g(x)\)</td><td>\(g(x)\ne k\pi\)</td></tr>
+<tr><td>שורש אי-זוגי \(\sqrt[3]{\ }\), \(a^x\), \(e^x\), sin, cos, arctan, arccot, פולינום</td><td>אין תנאי – מוגדרות לכל x</td></tr>
+</tbody></table></div>
+<p>כמה רכיבים → כל התנאים יחד ("וגם") → חיתוך על ציר המספרים.</p>
+</section>
+
+<section class="topic" id="m-func">
+<h3><span class="n">6</span>זוגיות והזזות</h3>
+<div class="fgrid">
+<div class="fcard"><span class="fname">חוק הסימנים לזוגיות</span>
+<div class="fx">\[(+)\cdot(+)=(+)\]\[(-)\cdot(-)=(+)\]\[(+)\cdot(-)=(-)\]</div>
+<p class="fnote">כמו חוק הסימנים, כש-"+" = זוגית ו-"−" = אי-זוגית: זוגית × זוגית = זוגית; אי-זוגית × אי-זוגית = <b>זוגית</b>; זוגית × אי-זוגית = אי-זוגית (גם בחילוק). אי-זוגית + קבוע (≠0) = חסרת זוגיות (\(\sin^3x+1\)). תחום לא סימטרי (\(\ln x\)) → חסרת זוגיות. <a href="guide.html#s3-5">3.5</a></p></div>
+<div class="fcard"><span class="fname">הזזות גרפים (c&gt;0)</span>
+<div class="fx">\[f(x)+c\ \uparrow\]\[ f(x)-c\ \downarrow\]\[ f(x-c)\ \rightarrow\]\[ f(x+c)\ \leftarrow\]</div>
+<p class="fnote">\(f(x)+c\) למעלה, \(f(x)-c\) למטה; \(f(x-c)\) <b>ימינה</b>, \(f(x+c)\) <b>שמאלה</b> (הפוך מהסימן); \(-f(x)\) שיקוף בציר x, \(f(-x)\) בציר y. <a href="guide.html#s3-4">3.4</a></p></div>
+</div>
+</section>
+
+<section class="topic" id="m-lim">
+<h3><span class="n">7</span>גבולות – כל מה שלא בדף</h3>
+<div class="fgrid">
+<div class="fcard"><span class="fname">הצבה וגבול חד-צדדי</span>
+<div class="fx">\[\lim_{x\to a}f(x)=L\]\[\Updownarrow\]\[\lim_{x\to a^+}f(x)=\lim_{x\to a^-}f(x)=L\]</div>
+<p class="fnote">הצדדים שונים (או שאחד לא קיים) → הגבול לא קיים. ופונקציה אלמנטרית <b>המוגדרת</b> ב-a: \(\lim_{x\to a}f(x)=f(a)\) – פשוט מציבים. <a href="guide.html#s4-2">4.2</a> · <a href="guide.html#r-first">4.4</a></p></div>
+<div class="fcard"><span class="fname">מה <b>לא</b> בלתי מוגדר</span>
+<div class="fx">\[\frac{0}{\infty}=0\quad\frac{\infty}{0^+}=\infty\]\[0^\infty=0\quad\infty^\infty=\infty\]\[ q^{\infty}=\begin{cases}\infty, &amp; q\gt1\\0, &amp; 0\le q\lt1\end{cases}\]</div>
+<p class="fnote">וגם \(\infty-(-\infty)=\infty\), \(-\infty-\infty=-\infty\), \((-\infty)\cdot(-\infty)=\infty\), \(b\cdot\infty=\infty\) ו-\((-b)\cdot\infty=-\infty\) (ל-\(b\gt0\)), \(\frac{-b}{0^+}=-\infty\) – חוק הסימנים הרגיל. <a href="guide.html#s4-4">4.4</a></p></div>
+<div class="fcard"><span class="fname">חזקה גבוהה באינסוף</span>
+<div class="fx">\[\lim_{x\to\pm\infty}\frac{A}{x^k}=0\ (k\gt0)\]\[\frac{a_nx^n+\dots}{b_mx^m+\dots}\to\begin{cases}0, &amp; n\lt m\\ \frac{a_n}{b_m}, &amp; n=m\\ \pm\infty, &amp; n\gt m\end{cases}\]</div>
+<p class="fnote">ב-\(n\gt m\) – הסימן מהאיבר המוביל \(\frac{a_n}{b_m}x^{n-m}\) (זהירות ב-\(-\infty\)). <a href="guide.html#r-rational-inf">4.7</a></p></div>
+<div class="fcard"><span class="fname">שורש ב-\(-\infty\)</span>
+<div class="fx">\[x\to+\infty:\ x=\sqrt{x^2}\]\[ x\to-\infty:\ x=-\sqrt{x^2}\]</div>
+<p class="fnote">\(\sqrt{x^2+6}=|x|\sqrt{1+\frac6{x^2}}\), וב-\(-\infty\): \(=-x\sqrt{1+\frac6{x^2}}\). <a href="guide.html#r-sqrt-inf">4.8</a></p></div>
+<div class="fcard"><span class="fname">\(\infty-\infty\) עם שורש</span>
+<div class="fx">\[\sqrt A-B=\frac{A-B^2}{\sqrt A+B}\]\[\lim_{x\to+\infty}\left(\sqrt{x^2+bx+c}-x\right)=\frac b2\]</div>
+<p class="fnote">ב-\(-\infty\): \(\sqrt{x^2+\dots}-x=\infty+\infty=\infty\) – בלי צמוד. <a href="guide.html#r-inf-minus">4.9</a></p></div>
+<div class="fcard"><span class="fname">\(e^{1/x}\) ו-\(a^{1/x}\) ליד 0</span>
+<div class="fx">\[e^{\frac1{0^+}}=\infty\quad e^{\frac1{0^-}}=0\]\[0.8^{\frac1{0^+}}=0\quad0.8^{\frac1{0^-}}=\infty\]\[\arctan\tfrac1{0^\pm}=\pm\tfrac\pi2\]</div>
+<p class="fnote">בסיס גדול מ-1 כמו e; בסיס קטן מ-1 – הפוך. <a href="guide.html#r-exp-onesided">4.11</a></p></div>
+<div class="fcard"><span class="fname">סנדוויץ' וחסומה כפול אפס</span>
+<div class="fx">\[h\le f\le g,\ \ h,g\to L\ \Rightarrow\ f\to L\]\[\lim_{x\to\infty}\frac{\sin x}{x}=0\]</div>
+<p class="fnote">שואפת ל-0 כפול חסומה (sin, cos, arctan) שואפת ל-0. החסמים שונים → "אי אפשר לדעת". <a href="guide.html#r-sandwich">4.12</a></p></div>
+<div class="fcard"><span class="fname">מתכון ה-e ל-\(1^\infty\) – לא בדף!</span>
+<div class="fx">\[\alpha\to0,\ \beta\to\infty:\]\[\lim(1+\alpha)^\beta=e^{\lim\alpha\beta}\]\[\lim f^g=e^{\lim(f-1)g}\]</div>
+<p class="fnote">רק כשהבסיס שואף <b>בדיוק</b> ל-1 והמעריך ל-\(\infty\). למשל \(\left(\frac{3x+4}{3x-1}\right)^x\to e^{5/3}\). <a href="guide.html#r-one-inf">5.3</a></p></div>
+<div class="fcard"><span class="fname">הכללה של הגבולות המפורסמים</span>
+<div class="fx">\[\frac{\sin\square}{\square}\to1\quad(1+\square)^{\frac1\square}\to e\]\[\frac{e^\square-1}{\square}\to1\quad\frac{\ln(1+\square)}{\square}\to1\]</div>
+<p class="fnote">כש-\(\square\to0\). ה-\(\square\) חייב להיות אותו ביטוי בדיוק. \(\frac{1-\cos x}{x^2}\to\frac12\) (דרך \(1-\cos^2x=\sin^2x\)). <a href="guide.html#s5-1">5.1</a> · <a href="guide.html#s5-4">5.4</a></p></div>
+</div>
+</section>
+
+<div class="cta"><a href="guide.html#recipes">לכל המתכונים</a><a href="exams.html">לתרגול במבחנים</a></div>
+</div></main>
+</div>
+
+<footer>
+<p>הנוסחאות בכרטיסים הצבעוניים מועתקות מדף "נוסחאות עזר" של המבחן (מספור כמו בדף). מה שבחלק "לזכור בעל פה" לא מופיע בדף. מצאתם טעות? כדאי לבדוק מול הדף המקורי ולספר לנו.</p>
+<p><a href="index.html">דף הבית</a> · <a href="basics.html">רקע מאפס</a> · <a href="guide.html">חומר הקורס</a> · <a href="exams.html">מבחנים</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,568 @@
+<!-- ============================ CHAPTER 2: TRIG FUNCTIONS, INVERSE TRIG, DOMAIN ============================ -->
+<div data-part="trig" id="ch2">
+<div class="part-head">
+  <div class="d">פרק 2</div>
+  <h2>פונקציות טריגונומטריות ותחום הגדרה</h2>
+  <p>מהמשולש ישר הזווית ועד מעגל היחידה, הגרפים של sin, cos, tan, cot והחסימות שלהם, הפונקציות ההפוכות (arcsin, arccos, arctan, arccot) – ולבסוף איך מוצאים תחום הגדרה של כל פונקציה. מעגל היחידה והערכים המיוחדים מוסברים מאפס ב<a href="basics.html#trig">רקע מאפס, חלק ג'</a>.</p>
+  <nav class="toc" aria-label="תוכן פרק 2">
+    <a href="#s2-1">משולש ישר זווית</a><a href="#s2-2">מעגל היחידה וערכים</a><a href="#s2-3">גרפים וחסימות</a><a href="#s2-4">arcsin, arccos, arctan</a><a href="#s2-5">תחום הגדרה</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<!-- ---------------------------------------------------------------- 2.1 -->
+<section class="topic" id="s2-1">
+<h3><span class="n">2.1</span>משולש ישר זווית: פיתגורס, sin, cos, tan, cot</h3>
+<p><b>הרעיון:</b> במשולש ישר זווית, היחס בין שתי צלעות תלוי <b>רק בזווית</b>, לא בגודל המשולש. לכל יחס כזה נתנו שם: sin, cos, tan, cot.</p>
+<figure class="narrow">{{fig:tri_def}}<figcaption>ביחס לזווית \(\alpha\): \(a\) הניצב <b>שמול</b> הזווית, \(b\) הניצב <b>שליד</b> הזווית, \(c\) היתר (מול הזווית הישרה, הצלע הארוכה).</figcaption></figure>
+
+<h4>הגדרות <span class="nosheet">לזכור בעל פה</span></h4>
+<div class="mathbox">\[\sin\alpha=\frac ac\qquad\cos\alpha=\frac bc\qquad\tan\alpha=\frac ab\qquad\cot\alpha=\frac ba\]</div>
+<p>במילים: sin = מול חלקי יתר, cos = ליד חלקי יתר, tan = מול חלקי ליד, cot = ליד חלקי מול. <b>משפט פיתגורס:</b> \(a^2+b^2=c^2\).</p>
+<p>מההגדרות יוצאות הזהויות היסודיות (גם הן <span class="nosheet">לזכור בעל פה</span> – לא בדף):</p>
+<steps>
+\sin^2\alpha+\cos^2\alpha=\frac{a^2}{c^2}+\frac{b^2}{c^2} || מציבים את ההגדרות; \(\sin^2\alpha\) פירושו \((\sin\alpha)^2\)
+=\frac{a^2+b^2}{c^2} || אותו מכנה → מחברים מונים
+=\frac{c^2}{c^2}=1 || פיתגורס: \(a^2+b^2=c^2\)
+\frac{\sin\alpha}{\cos\alpha}=\frac{a/c}{b/c}=\frac ab=\tan\alpha || ה-\(c\) מצטמצם
+\frac{\cos\alpha}{\sin\alpha}=\frac{b/c}{a/c}=\frac ba=\cot\alpha || אותו דבר הפוך; ולכן \(\cot\alpha=\frac1{\tan\alpha}\)
+! \sin^2\alpha+\cos^2\alpha=1,\quad\tan\alpha=\frac{\sin\alpha}{\cos\alpha} || הזהויות שצריך לזכור (יחד עם \(\cot\alpha=\frac{\cos\alpha}{\sin\alpha}\))
+</steps>
+
+<h4>שני המשולשים המיוחדים</h4>
+<figure class="narrow">{{fig:tri_special}}<figcaption>30°-60°-90°: היתר כפול מהניצב הקצר (שמול 30°). 45°-45°-90°: שני הניצבים שווים, והיתר \(\sqrt2\) כפול ניצב. מהם באים כל הערכים בטבלה של הזוויות המיוחדות.</figcaption></figure>
+
+<div class="ex"><header>דוגמה 1 · משולש עם צלעות זוגיות עוקבות</header><div class="body">
+<p class="q">האם יש משולש ישר זווית שאורכי צלעותיו הם שלושה מספרים זוגיים עוקבים? אם כן – מצאו אותו.</p>
+<steps>
+a=x,\quad b=x+2,\quad c=x+4 || מסמנים; הארוכה היא היתר
+x^2+(x+2)^2=(x+4)^2 || פיתגורס
+x^2+x^2+4x+4=x^2+8x+16 || פותחים: \((a+b)^2=a^2+2ab+b^2\) <span class="sheet">בדף הנוסחאות</span>
+x^2-4x-12=0 || מעבירים הכול לשמאל: \(2x^2-x^2=x^2\), \(4x-8x=-4x\), \(4-16=-12\)
+(x-6)(x+2)=0 || מכפלה \(-12\), סכום \(-4\): \(-6\) ו-2
+x=6\quad\text{or}\quad x=-2 || כל גורם שווה 0
+! 6,\ 8,\ 10 || \(-2\) נפסל (אורך חייב להיות חיובי). בדיקה: \(36+64=100\) ✓
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · מ-sin לכל השאר</header><div class="body">
+<p class="q">\(\alpha\) זווית חדה ו-\(\sin\alpha=\frac35\). מצאו \(\cos\alpha\), \(\tan\alpha\), \(\cot\alpha\).</p>
+<steps>
+\cos^2\alpha=1-\sin^2\alpha || מהזהות \(\sin^2+\cos^2=1\)
+=1-\frac9{25}=\frac{16}{25} || \(\left(\frac35\right)^2=\frac9{25}\), ו-\(1=\frac{25}{25}\)
+\cos\alpha=\frac45 || שורש; זווית חדה → cos חיובי
+\tan\alpha=\frac{3/5}{4/5}=\frac34 || sin חלקי cos; החמישיות מצטמצמות
+! \cos\alpha=\frac45,\quad\tan\alpha=\frac34,\quad\cot\alpha=\frac43 || cot = 1 חלקי tan
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 3 · מאיפה \(\sin30^\circ=\frac12\)?</header><div class="body">
+<steps>
+a=1,\quad c=2 || במשולש 30-60-90: הניצב מול 30° הוא 1, היתר 2
+b=\sqrt{2^2-1^2}=\sqrt3 || הניצב השני לפי פיתגורס
+\sin30^\circ=\frac12 || מול (1) חלקי יתר (2)
+! \cos30^\circ=\frac{\sqrt3}2,\quad\tan30^\circ=\frac1{\sqrt3} || ליד חלקי יתר; מול חלקי ליד
+</steps>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \(\sin^2\alpha=\sin(\alpha^2)\) &nbsp; <span class="right">✓</span> \(\sin^2\alpha=(\sin\alpha)^2\).</p>
+<p><span class="wrong">✗</span> \(\tan\alpha=\frac{\cos\alpha}{\sin\alpha}\) &nbsp; <span class="right">✓</span> \(\tan\alpha=\frac{\sin\alpha}{\cos\alpha}\) ("tan = sin למעלה").</p>
+</div>
+
+<check>
+<cq>
+<q>\(\alpha\) חדה ו-\(\cos\alpha=\frac5{13}\). מצאו \(\sin\alpha\) ו-\(\tan\alpha\).</q>
+<p>\(\sin\alpha=\frac{12}{13}\), \(\tan\alpha=\frac{12}5\).</p>
+<steps>
+\sin^2\alpha=1-\frac{25}{169}=\frac{144}{169} || מהזהות
+\sin\alpha=\frac{12}{13} || חדה → חיובי
+! \tan\alpha=\frac{12/13}{5/13}=\frac{12}5 || sin חלקי cos
+</steps>
+</cq>
+<cq>
+<q>במשולש 45°-45°-90° עם ניצבים באורך 1: מה היתר, ומה \(\sin45^\circ\)?</q>
+<p>יתר \(\sqrt2\); \(\sin45^\circ=\frac{\sqrt2}2\).</p>
+<steps>
+c=\sqrt{1^2+1^2}=\sqrt2 || פיתגורס
+! \sin45^\circ=\frac1{\sqrt2}=\frac{\sqrt2}2 || מול חלקי יתר; כופלים מונה ומכנה ב-\(\sqrt2\)
+</steps>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 2.2 -->
+<section class="topic" id="s2-2">
+<h3><span class="n">2.2</span>מעגל היחידה, רדיאנים, וערך של ביטוי טריגונומטרי</h3>
+<p><b>הרעיון:</b> כדי שיהיו sin ו-cos לכל זווית (גם קהה, שלילית, או גדולה מ-360°), מסובבים רדיוס באורך 1 סביב הראשית: הנקודה שמגיעים אליה היא \((\cos\alpha,\sin\alpha)\). זווית שלילית = סיבוב עם כיוון השעון.</p>
+<figure class="narrow">{{fig:uc_neg}}<figcaption>\(-\frac\pi4\) היא השיקוף של \(\frac\pi4\) בציר x: ה-x (cos) נשאר אותו דבר, ה-y (sin) מחליף סימן. זו בדיוק הסיבה ש-\(\cos(-x)=\cos x\) ו-\(\sin(-x)=-\sin x\).</figcaption></figure>
+
+<h4>מה צריך לדעת</h4>
+<ul>
+<li><b>רדיאנים:</b> רדיאן אחד = הזווית שבה הקשת שווה לרדיוס (בערך \(57.3^\circ\)). \(360^\circ=2\pi\). מעבר: \(\beta_{rad}=\alpha^\circ\cdot\frac{\pi}{180^\circ}\) ו-\(\alpha^\circ=\beta_{rad}\cdot\frac{180^\circ}{\pi}\) <span class="nosheet">לזכור בעל פה</span>. פירוט: <a href="basics.html#b10">רקע מאפס, סעיף 10</a>.</li>
+<li><b>סימנים לפי רביע:</b> sin חיובי ברביעים I, II; cos חיובי ב-I, IV; tan ו-cot חיוביים ב-I, III <span class="nosheet">לזכור בעל פה</span>.</li>
+<li><b>זוגיות:</b> \(\sin(-x)=-\sin x\), \(\tan(-x)=-\tan x\), \(\cot(-x)=-\cot x\) ("פולטות את המינוס"); \(\cos(-x)=\cos x\) ("בולעת את המינוס") <span class="sheet">בדף הנוסחאות</span>.</li>
+<li><b>מחזוריות:</b> \(\sin(x+2\pi n)=\sin x\), \(\cos(x+2\pi n)=\cos x\) (מחזור \(2\pi\)); \(\tan(x+\pi n)=\tan x\), \(\cot(x+\pi n)=\cot x\) (מחזור \(\pi\)) <span class="nosheet">לזכור בעל פה</span>.</li>
+</ul>
+<div class="tbl"><table class="c">
+<caption>הערכים המיוחדים <span class="nosheet">לזכור בעל פה – לא בדף</span> (הסבר וטריק לזכירה: <a href="basics.html#b11">רקע מאפס, סעיף 11</a>)</caption>
+<thead><tr><th></th><th>\(0\)</th><th>\(\frac\pi6=30^\circ\)</th><th>\(\frac\pi4=45^\circ\)</th><th>\(\frac\pi3=60^\circ\)</th><th>\(\frac\pi2=90^\circ\)</th><th>\(\pi\)</th><th>\(\frac{3\pi}2\)</th></tr></thead>
+<tbody>
+<tr><th>\(\sin\)</th><td>\(0\)</td><td>\(\frac12\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac{\sqrt3}2\)</td><td>\(1\)</td><td>\(0\)</td><td>\(-1\)</td></tr>
+<tr><th>\(\cos\)</th><td>\(1\)</td><td>\(\frac{\sqrt3}2\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac12\)</td><td>\(0\)</td><td>\(-1\)</td><td>\(0\)</td></tr>
+<tr><th>\(\tan\)</th><td>\(0\)</td><td>\(\frac1{\sqrt3}\)</td><td>\(1\)</td><td>\(\sqrt3\)</td><td>לא קיים</td><td>\(0\)</td><td>לא קיים</td></tr>
+<tr><th>\(\cot\)</th><td>לא קיים</td><td>\(\sqrt3\)</td><td>\(1\)</td><td>\(\frac1{\sqrt3}\)</td><td>\(0\)</td><td>לא קיים</td><td>\(0\)</td></tr>
+</tbody></table></div>
+
+<div class="recipe" id="r-trig-value"><span class="tag">מתכון</span><h5>ערך של ביטוי כמו \(\sin\left(-\frac\pi4\right)+\cos\left(-\frac\pi3\right)\)</h5>
+<ol>
+<li><div><b>מינוס בתוך הסוגריים:</b> מוציאים אותו לפי הזוגיות – sin, tan, cot פולטות (\(\sin(-x)=-\sin x\)), cos בולעת (\(\cos(-x)=\cos x\)).</div></li>
+<li><div><b>זווית גדולה:</b> מורידים מחזורים שלמים (\(2\pi\) ל-sin, cos; \(\pi\) ל-tan, cot).</div></li>
+<li><div><b>זווית מחוץ לרביע הראשון:</b> זווית ייחוס + סימן לפי הרביע (<a href="basics.html#b11">המתכון ברקע מאפס</a>).</div></li>
+<li><div>מציבים ערכים מהטבלה, ומחברים שברים במכנה משותף. משווים לתשובות (לפעמים כתובות בצורה אחרת, למשל \(\frac1{\sqrt2}=\frac{\sqrt2}2\)).</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 1 · זוויות שליליות</header><div class="body">
+<p class="q">חשבו: \(\sin\left(-\frac\pi4\right)+\cos\left(-\frac\pi3\right)\).</p>
+<steps>
+\sin\left(-\frac\pi4\right)=-\sin\frac\pi4 || sin אי-זוגית: המינוס יוצא החוצה
+=-\frac{\sqrt2}2 || מהטבלה
+\cos\left(-\frac\pi3\right)=\cos\frac\pi3 || cos זוגית: המינוס נעלם
+=\frac12 || מהטבלה
+-\frac{\sqrt2}2+\frac12=\frac{1-\sqrt2}2 || אותו מכנה 2
+! \frac{1-\sqrt2}2\approx-0.21 || בדיקת היגיון: מספר שלילי קטן
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · ריבועים (מחוברת התרגילים)</header><div class="body">
+<p class="q">חשבו: \(\sin^2\left(-\frac\pi3\right)+\sin^2\frac\pi6\).</p>
+<steps>
+\sin\left(-\frac\pi3\right)=-\frac{\sqrt3}2 || sin פולטת מינוס
+\left(-\frac{\sqrt3}2\right)^2=\frac34 || ריבוע מעלים את המינוס: \(\frac{(\sqrt3)^2}{2^2}=\frac34\)
+\left(\sin\frac\pi6\right)^2=\left(\frac12\right)^2=\frac14 || \(\sin\frac\pi6=\frac12\) מהטבלה, ומעלים בריבוע
+! \frac34+\frac14=1 || (זה לא מקרה: \(\sin\frac\pi6=\cos\frac\pi3\), אז זה \(\sin^2+\cos^2=1\))
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 3 · מחזוריות ומעלות</header><div class="body">
+<ul class="opts"><li>(א) \(\sin\frac{13\pi}6\)</li><li>(ב) \(\tan\frac{5\pi}4\)</li><li>(ג) המירו \(150^\circ\) לרדיאנים ו-\(\frac{7\pi}4\) למעלות.</li></ul>
+<steps>
+# (א)
+\frac{13\pi}6=2\pi+\frac\pi6 || \(2\pi=\frac{12\pi}6\)
+! \sin\frac{13\pi}6=\sin\frac\pi6=\frac12 || מחזור של sin הוא \(2\pi\)
+# (ב)
+\frac{5\pi}4=\pi+\frac\pi4 || \(\pi=\frac{4\pi}4\)
+! \tan\frac{5\pi}4=\tan\frac\pi4=1 || מחזור של tan הוא \(\pi\)
+# (ג)
+150^\circ\cdot\frac{\pi}{180^\circ}=\frac{15\pi}{18}=\frac{5\pi}6 || כופלים ב-\(\frac\pi{180}\): \(\frac{150\pi}{180}\); מצמצמים ב-10 ואז ב-3
+! \frac{7\pi}4\cdot\frac{180^\circ}{\pi}=7\cdot45^\circ=315^\circ || ה-\(\pi\) מצטמצם; \(\frac{180}4=45\)
+</steps>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \(\cos\left(-\frac\pi3\right)=-\frac12\) &nbsp; <span class="right">✓</span> \(=+\frac12\) – cos בולעת את המינוס.</p>
+<p><span class="wrong">✗</span> \(\sin^2\frac\pi3=\frac{\sqrt3}2\) &nbsp; <span class="right">✓</span> \(=\frac34\) – לא לשכוח להעלות בריבוע.</p>
+</div>
+
+<check>
+<cq>
+<q>חשבו: \(\tan\frac\pi3-\tan\left(-\frac\pi3\right)\).</q>
+<p>\(2\sqrt3\)</p>
+<steps>
+\tan\left(-\frac\pi3\right)=-\sqrt3 || tan פולטת מינוס
+! \sqrt3-(-\sqrt3)=2\sqrt3 || מינוס כפול מינוס = פלוס
+</steps>
+</cq>
+<cq>
+<q>חשבו: \(\cot\frac\pi3-\cos\left(-\frac\pi3\right)\).</q>
+<p>\(\frac{2-\sqrt3}{2\sqrt3}\)</p>
+<steps>
+\cot\frac\pi3=\frac1{\sqrt3},\quad\cos\left(-\frac\pi3\right)=\frac12 || מהטבלה; cos בולעת את המינוס
+\frac1{\sqrt3}-\frac12=\frac{2}{2\sqrt3}-\frac{\sqrt3}{2\sqrt3} || מכנה משותף \(2\sqrt3\)
+! =\frac{2-\sqrt3}{2\sqrt3} || אותו מכנה → מחסרים מונים
+</steps>
+</cq>
+<cq>
+<q>חשבו: \(\cos\frac\pi4-\cos\left(-\frac\pi4\right)\).</q>
+<p>0</p>
+<steps>
+\cos\left(-\frac\pi4\right)=\cos\frac\pi4 || cos זוגית: בולעת את המינוס
+! \cos\frac\pi4-\cos\frac\pi4=0 || מחסרים מספר מעצמו
+</steps>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 2.3 -->
+<section class="topic" id="s2-3">
+<h3><span class="n">2.3</span>הגרפים, חסימות ומחזוריות – ותחום הערכים של \(A\sin(kx)+B\)</h3>
+<p><b>הרעיון:</b> sin ו-cos הם גלים שנעים <b>תמיד</b> בין \(-1\) ל-1. tan ו-cot לעומתם עולים/יורדים לאינסוף ליד האסימפטוטות – הם <b>לא חסומים</b>.</p>
+<figure>{{fig:sincos}}<figcaption>\(\sin x\) ו-\(\cos x\): אותו גל, מוזז ב-\(\frac\pi2\). שניהם כלואים בין הקווים \(y=1\) ו-\(y=-1\). מחזור \(2\pi\).</figcaption></figure>
+<figure>{{fig:g_tan2}}<figcaption>\(\tan x\): מחזור \(\pi\), לא מוגדר ב-\(x=\frac\pi2+\pi n\) (שם \(\cos x=0\)). מקבל כל ערך ממשי.</figcaption></figure>
+<figure>{{fig:g_cot}}<figcaption>\(\cot x=\frac{\cos x}{\sin x}\): מחזור \(\pi\), לא מוגדר ב-\(x=\pi n\) (שם \(\sin x=0\)), יורד בכל ענף. מקבל כל ערך ממשי.</figcaption></figure>
+<p>ארבעת הגרפים <span class="sheet">בדף הנוסחאות</span>. החסימה \(-1\le\sin x\le1\), \(-1\le\cos x\le1\) רואים מהגרף.</p>
+<div class="callout memo"><span class="tag">הנקודה החשובה למבחן</span>
+<p>המספר <b>בתוך</b> הסוגריים (\(\sin4x\), \(\cos\frac x2\)) משנה רק את <b>מהירות</b> הגל (המחזור), <b>לא את הגובה</b>. תמיד \(-1\le\sin(\square)\le1\), מה שלא יהיה בתוך הריבוע. המספר <b>שמחוץ</b> (\(3\sin x\), \(\sin x+1\)) כן משנה את הגובה.</p>
+</div>
+
+<div class="recipe" id="r-trig-range"><span class="tag">מתכון</span><h5>תחום הערכים של \(A\sin(kx)+B\) / איזו טענה נכונה</h5>
+<ol>
+<li><div>כותבים את נקודת ההתחלה: \(-1\le\sin(kx)\le1\) (או cos). ה-\(k\) לא משנה כלום.</div></li>
+<li><div>כופלים את <b>שלושת</b> החלקים ב-\(A\). אם \(A\lt0\) – <b>הופכים</b> את שני הסימנים (ומסדרים מחדש מקטן לגדול).</div></li>
+<li><div>מוסיפים \(B\) לשלושת החלקים.</div></li>
+<li><div>משווים לטענה. טענה "נכונה" = מתקיימת <b>לכל</b> x. מקרים נוספים: \(0\le\sin^2x\le1\), \(0\le|\cos x|\le1\), \(-1\le\sin^3x\le1\) (יכול להיות שלילי!), ו-\(\tan\), \(\cot\) – כל מספר (אין חסם).</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 1 · \(y=3\sin2x+1\)</header><div class="body">
+<steps>
+-1\le\sin2x\le1 || נקודת התחלה; ה-2 שבפנים לא משנה את הגובה
+-3\le3\sin2x\le3 || כופלים ב-3 (חיובי → הסימנים נשארים)
+! -2\le3\sin2x+1\le4 || מוסיפים 1 לשלושת החלקים
+</steps>
+<figure>{{fig:range3s}}<figcaption>הגל נמתח פי 3 (גובה), עולה ב-1, ונדחס פי 2 (מחזור \(\pi\) במקום \(2\pi\)). הוא כלוא בדיוק בין \(-2\) ל-4.</figcaption></figure>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · מקדם שלילי: \(y=1-2\cos x\)</header><div class="body">
+<steps>
+-1\le\cos x\le1 || נקודת התחלה
+2\ge-2\cos x\ge-2 || כופלים ב-\(-2\) → <b>שני</b> הסימנים מתהפכים
+-2\le-2\cos x\le2 || כותבים מחדש מקטן לגדול
+! -1\le1-2\cos x\le3 || מוסיפים 1
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 3 · שאלה אמריקאית</header><div class="body">
+<p class="q">איזו טענה <b>נכונה</b>?</p>
+<ul class="opts"><li>(א) \(-1\le4\cos3x\le1\)</li><li>(ב) \(0\le2+2\sin5x\le4\)</li><li>(ג) \(-2\le1+\tan2x\le4\)</li><li>(ד) \(0\le\cos^3x\le1\)</li></ul>
+<steps>
+# (א)
+-4\le4\cos3x\le4 || כופלים את \(-1\le\cos3x\le1\) ב-4: התחום האמיתי רחב יותר מהטענה
+x=0:\ 4\cos0=4\gt1 || דוגמה נגדית → טענה (א) שגויה
+# (ב)
+-2\le2\sin5x\le2 || כופלים ב-2
+! 0\le2+2\sin5x\le4 || מוסיפים 2 → בדיוק הטענה: נכונה
+# (ג)
+\tan2x\in(-\infty,\infty) || tan לא חסום: יש x שבו למשל \(\tan2x=10\), ואז \(1+10=11\gt4\) → טענה (ג) שגויה
+# (ד)
+x=\pi:\ \cos^3\pi=(-1)^3=-1\lt0 || חזקה אי-זוגית שומרת על המינוס → טענה (ד) שגויה
+</steps>
+<p>התשובה: (ב).</p>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> "\(\sin4x\) נע בין \(-4\) ל-4" &nbsp; <span class="right">✓</span> בין \(-1\) ל-1. המקדם <b>בפנים</b> לא משנה גובה.</p>
+<p><span class="wrong">✗</span> לכפול במספר שלילי בלי להפוך את הסימנים.</p>
+<p><span class="wrong">✗</span> "tan בין \(-1\) ל-1" – tan מקבל כל ערך.</p>
+<p>טענה יכולה להיות נכונה גם אם היא "רחבה מדי": \(-5\le\sin x\le5\) נכונה (כי \(\sin x\) באמת תמיד שם), רק לא מדויקת.</p>
+</div>
+
+<check>
+<cq>
+<q>מה תחום הערכים של \(y=5-3\sin x\)?</q>
+<p>\([2,8]\)</p>
+<steps>
+-1\le\sin x\le1 || נקודת ההתחלה
+3\ge-3\sin x\ge-3 || כופלים ב-\(-3\) (שלילי) → שני הסימנים מתהפכים
+-3\le-3\sin x\le3 || כותבים מחדש מקטן לגדול
+! 2\le5-3\sin x\le8 || מוסיפים 5
+</steps>
+</cq>
+<cq>
+<q>נכון או לא: (1) \(-1\le\sin5x\le1\) &nbsp; (2) \(-1\le5\sin x\le1\) &nbsp; (3) \(-\frac12\le\sin\frac x2\le\frac12\).</q>
+<p>(1) נכון; (2) ו-(3) לא נכונים.</p>
+<steps>
+-1\le\sin5x\le1 || (1) ה-5 בפנים – לא משנה: נכון
+x=\frac\pi2:\ 5\sin\frac\pi2=5\gt1 || (2) לא נכון – ה-5 בחוץ מותח את הגובה עד 5
+x=\pi:\ \sin\frac\pi2=1\gt\frac12 || (3) לא נכון – ה-½ בפנים לא מקטין את הגובה
+</steps>
+</cq>
+<cq>
+<q>לאילו ערכים של \(a\) הישר \(y=ax\) פוגש את \(y=\sin x\) אינסוף פעמים? ואת \(y=\tan x\)?</q>
+<p>את sin – רק ל-\(a=0\). את tan – לכל \(a\).</p>
+<steps>
+|x|\gt\frac1{|a|}\ \Rightarrow\ |ax|\gt1 || אם \(a\ne0\): רחוק מספיק, הישר "בורח" מהפס שבין \(-1\) ל-1, ושם אין מפגשים – לכן יש רק מספר סופי של מפגשים
+a=0:\ \ \sin x=0\ \Rightarrow\ x=\pi n || ציר x חותך את הגל אינסוף פעמים
+! \sin:\ a=0\qquad\tan:\ a\in\mathbb R || כל ענף של tan עובר מ-\(-\infty\) ל-\(\infty\), אז הוא חוצה כל ישר דרך הראשית
+</steps>
+<figure>{{fig:ax_sin}}</figure>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 2.4 -->
+<section class="topic" id="s2-4">
+<h3><span class="n">2.4</span>פונקציות טריגונומטריות הפוכות: arcsin, arccos, arctan, arccot</h3>
+<p><b>הרעיון:</b> \(\arcsin m\) עונה על השאלה "<b>איזו זווית</b> נותנת sin שווה \(m\)?". הבעיה: יש אינסוף זוויות כאלה (הקו \(y=\frac12\) חותך את הסינוס אינסוף פעמים). לכן <b>בוחרים חתיכה אחת</b> של הגרף שבה כל ערך מופיע פעם אחת בדיוק – ובוחרים תמיד את התשובה מתוך החתיכה הזאת.</p>
+<figure>{{fig:sin_restrict}}<figcaption>\(\sin x=\frac12\) בהרבה נקודות, אבל בקטע \(\left[-\frac\pi2,\frac\pi2\right]\) (הקו העבה) רק ב-\(x=\frac\pi6\). לכן \(\arcsin\frac12=\frac\pi6\).</figcaption></figure>
+
+<h4>הגדרות והטווחים <span class="nosheet">לזכור בעל פה – בדף יש רק את הגרפים</span></h4>
+<div class="tbl"><table class="c">
+<thead><tr><th>פונקציה</th><th>מה היא נותנת</th><th>מותר להציב (תחום)</th><th>התשובה תמיד בטווח</th></tr></thead>
+<tbody>
+<tr><td>\(\arcsin m\)</td><td>הזווית ש-sin שלה \(m\)</td><td>\(-1\le m\le1\)</td><td>\(-\frac\pi2\le\alpha\le\frac\pi2\)</td></tr>
+<tr><td>\(\arccos m\)</td><td>הזווית ש-cos שלה \(m\)</td><td>\(-1\le m\le1\)</td><td>\(0\le\alpha\le\pi\)</td></tr>
+<tr><td>\(\arctan m\)</td><td>הזווית ש-tan שלה \(m\)</td><td>כל \(m\)</td><td>\(-\frac\pi2\lt\alpha\lt\frac\pi2\)</td></tr>
+<tr><td>\(\text{arccot}\,m\)</td><td>הזווית ש-cot שלה \(m\)</td><td>כל \(m\)</td><td>\(0\lt\alpha\lt\pi\)</td></tr>
+</tbody></table></div>
+<figure class="pair">
+<div>{{fig:g_arcsin}}<div class="sub">\(y=\arcsin x\)</div></div>
+<div>{{fig:g_arccos}}<div class="sub">\(y=\arccos x\)</div></div>
+<div>{{fig:g_arctan}}<div class="sub">\(y=\arctan x\) – אסימפטוטות \(y=\pm\frac\pi2\)</div></div>
+<div>{{fig:g_arccot}}<div class="sub">\(y=\text{arccot}\,x\) – אסימפטוטות \(y=0,\ y=\pi\)</div></div>
+<figcaption>ארבעת הגרפים <span class="sheet">בדף הנוסחאות</span> – מהם אפשר לקרוא את הטווחים אם שכחתם. ב-arctan ו-arccot הקצוות <b>לא</b> מתקבלים (סוגר עגול); בסיכום הקורס הטווח של arctan נכתב בטעות עם \(\le\).</figcaption>
+</figure>
+<p><b>תכונות</b> <span class="nosheet">לזכור בעל פה</span>: \(\arcsin(-x)=-\arcsin x\), \(\arctan(-x)=-\arctan x\) (אי-זוגיות); \(\arccos(-x)=\pi-\arccos x\), \(\text{arccot}(-x)=\pi-\text{arccot}\,x\).</p>
+
+<div class="recipe" id="r-arc"><span class="tag">מתכון</span><h5>ערך של \(\arcsin\), \(\arccos\), \(\arctan\), \(\text{arccot}\)</h5>
+<ol>
+<li><div>ב-arcsin ו-arccos: בודקים שהמספר בין \(-1\) ל-1. אם לא (למשל \(\arcsin\frac\pi3\), כי \(\frac\pi3\approx1.05\)) – <b>לא קיים</b>.</div></li>
+<li><div>מתעלמים רגע מהסימן ושואלים: "באיזו זווית ברביע הראשון sin (או cos, tan) שווה למספר?" – מהטבלה.</div></li>
+<li><div>אם המספר <b>שלילי</b>: ב-arcsin וב-arctan → מינוס הזווית. ב-arccos וב-arccot → \(\pi\) פחות הזווית.</div></li>
+<li><div>בודקים שהתשובה בטווח (arccos ו-arccot אף פעם לא שליליים!), ומחברים בעזרת מכנה משותף.</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 1 · סכום של arcsin ו-arccos</header><div class="body">
+<p class="q">חשבו: \(\arcsin\left(-\frac{\sqrt3}2\right)+\arccos\frac{\sqrt2}2\).</p>
+<steps>
+\sin\frac\pi3=\frac{\sqrt3}2\Rightarrow\arcsin\frac{\sqrt3}2=\frac\pi3 || מהטבלה, ו-\(\frac\pi3\) בטווח של arcsin
+\arcsin\left(-\frac{\sqrt3}2\right)=-\frac\pi3 || arcsin אי-זוגית: מינוס יוצא החוצה
+\arccos\frac{\sqrt2}2=\frac\pi4 || \(\cos\frac\pi4=\frac{\sqrt2}2\), ו-\(\frac\pi4\) בין 0 ל-\(\pi\)
+-\frac\pi3+\frac\pi4=-\frac{4\pi}{12}+\frac{3\pi}{12} || מכנה משותף 12
+! =-\frac{\pi}{12} || \(-4+3=-1\)
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · arccos של מספר שלילי</header><div class="body">
+<p class="q">חשבו: \(\arccos\left(-\frac12\right)\).</p>
+<steps>
+\arccos\frac12=\frac\pi3 || \(\cos\frac\pi3=\frac12\)
+\arccos\left(-\frac12\right)=\pi-\frac\pi3 || הכלל ל-arccos של מספר שלילי
+! =\frac{2\pi}3 || בדיקה: \(\cos\frac{2\pi}3=-\frac12\) ✓ ו-\(\frac{2\pi}3\) בין 0 ל-\(\pi\) ✓
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 3 · arctan ו-arccot</header><div class="body">
+<p class="q">חשבו: \(\arctan\sqrt3+\text{arccot}(-1)\), ו-\(\arctan(\cos0)\).</p>
+<steps>
+\arctan\sqrt3=\frac\pi3 || \(\tan\frac\pi3=\sqrt3\)
+\text{arccot}\,1=\frac\pi4 || \(\cot\frac\pi4=1\)
+\text{arccot}(-1)=\pi-\frac\pi4=\frac{3\pi}4 || מספר שלילי ב-arccot → \(\pi\) פחות
+\frac\pi3+\frac{3\pi}4=\frac{4\pi}{12}+\frac{9\pi}{12} || מכנה משותף 12
+! =\frac{13\pi}{12} || \(4+9=13\)
+# הביטוי השני
+\cos0=1 || קודם מחשבים את מה שבפנים
+! \arctan(\cos0)=\arctan1=\frac\pi4 || \(\tan\frac\pi4=1\), ו-\(\frac\pi4\) בטווח של arctan
+</steps>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \(\arccos\left(-\frac12\right)=-\frac\pi3\) &nbsp; <span class="right">✓</span> \(\frac{2\pi}3\). ל-arccos אין תשובות שליליות – הטווח \([0,\pi]\).</p>
+<p><span class="wrong">✗</span> \(\arcsin\frac12=30\) &nbsp; <span class="right">✓</span> \(\frac\pi6\). התשובות במבחן ברדיאנים.</p>
+<p><span class="wrong">✗</span> \(\arcsin\left(\sin\frac{5\pi}6\right)=\frac{5\pi}6\) &nbsp; <span class="right">✓</span> \(=\arcsin\frac12=\frac\pi6\) – התשובה חייבת להיות בטווח של arcsin.</p>
+</div>
+
+<check>
+<cq>
+<q>חשבו: \(\text{arccot}\sqrt3-\text{arccot}\left(-\frac1{\sqrt3}\right)\).</q>
+<p>\(-\frac\pi2\)</p>
+<steps>
+\text{arccot}\sqrt3=\frac\pi6 || \(\cot\frac\pi6=\sqrt3\)
+\text{arccot}\frac1{\sqrt3}=\frac\pi3 || \(\cot\frac\pi3=\frac1{\sqrt3}\)
+\text{arccot}\left(-\frac1{\sqrt3}\right)=\pi-\frac\pi3=\frac{2\pi}3 || מספר שלילי ב-arccot
+\frac\pi6-\frac{2\pi}3=\frac\pi6-\frac{4\pi}6 || מכנה משותף 6
+! =-\frac{3\pi}6=-\frac\pi2 || \(1-4=-3\), ומצמצמים ב-3
+</steps>
+<p>שימו לב: בדף התשובות של חוברת התרגילים מופיע \(-\frac\pi3\) – החישוב כאן מראה שהתשובה הנכונה היא \(-\frac\pi2\).</p>
+</cq>
+<cq>
+<q>\(h(x)=\arcsin(1-x^2)\). חשבו \(h\left(-\frac{\sqrt6}2\right)\).</q>
+<p>\(-\frac\pi6\)</p>
+<steps>
+\left(-\frac{\sqrt6}2\right)^2=\frac64=\frac32 || ריבוע מעלים את המינוס
+1-\frac32=-\frac12 || מה שבתוך ה-arcsin
+! \arcsin\left(-\frac12\right)=-\frac\pi6 || arcsin אי-זוגית, ו-\(\arcsin\frac12=\frac\pi6\)
+</steps>
+</cq>
+<cq>
+<q>חשבו: \(\arccos\left(-\frac{\sqrt2}2\right)\).</q>
+<p>\(\frac{3\pi}4\)</p>
+<steps>
+! \pi-\arccos\frac{\sqrt2}2=\pi-\frac\pi4=\frac{3\pi}4 || הכלל ל-arccos של שלילי
+</steps>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 2.5 -->
+<section class="topic" id="s2-5">
+<h3><span class="n">2.5</span>תחום הגדרה</h3>
+<p><b>הרעיון:</b> תחום ההגדרה = <b>כל ה-x שאפשר להציב</b> בנוסחה ולקבל מספר. במקום לחפש אותם ישירות, מחפשים "מקומות מסוכנים" בנוסחה (מכנה, שורש, לוגריתם…) ודורשים שבכל אחד מהם לא תהיה בעיה.</p>
+<figure class="narrow">{{fig:dom_ln}}<figcaption>\(y=\log(x^2-4)\) קיימת רק איפה ש-\(x^2-4\gt0\) (הפרבולה המקווקוות מעל ציר x): \(x\lt-2\) או \(x\gt2\). בין \(-2\) ל-2 אין גרף בכלל.</figcaption></figure>
+
+<div class="tbl"><table>
+<caption>החוקים <span class="nosheet">לזכור בעל פה – לא בדף</span></caption>
+<thead><tr><th>מה מופיע בנוסחה</th><th>התנאי</th></tr></thead>
+<tbody>
+<tr><td>פולינום, \(a^x\), \(e^x\), \(\sin\), \(\cos\), \(\arctan\), \(\text{arccot}\), \(\sqrt[3]{\ }\)</td><td>אין תנאי – כל x</td></tr>
+<tr><td>שבר \(\frac{f(x)}{g(x)}\)</td><td>\(g(x)\ne0\)</td></tr>
+<tr><td>שורש זוגי \(\sqrt{u}\), \(\sqrt[4]{u}\)</td><td>\(u\ge0\)</td></tr>
+<tr><td>שורש זוגי <b>במכנה</b> \(\frac{\dots}{\sqrt u}\)</td><td>\(u\gt0\) (חזק!)</td></tr>
+<tr><td>\(\ln u\), \(\log u\), \(\log_a u\)</td><td>\(u\gt0\)</td></tr>
+<tr><td>בסיס משתנה \(\log_{g(x)}u\)</td><td>\(u\gt0\), \(g(x)\gt0\), \(g(x)\ne1\)</td></tr>
+<tr><td>\(\arcsin u\), \(\arccos u\)</td><td>\(-1\le u\le1\)</td></tr>
+<tr><td>\(\tan u\)</td><td>\(u\ne\frac\pi2+\pi n\)</td></tr>
+<tr><td>\(\cot u\)</td><td>\(u\ne\pi n\)</td></tr>
+</tbody></table></div>
+
+<div class="recipe" id="r-domain"><span class="tag">מתכון</span><h5>מציאת תחום הגדרה</h5>
+<ol>
+<li><div>עוברים על הנוסחה ומסמנים כל "מקום מסוכן": מכנה, שורש זוגי, לוגריתם (גם הבסיס!), tan/cot, arcsin/arccos.</div></li>
+<li><div>כותבים תנאי לכל אחד לפי הטבלה. שורש במכנה → \(\gt0\) חזק.</div></li>
+<li><div>פותרים כל תנאי לבד. ריבועי: שורשים + צורת הפרבולה; אם הדיסקרימיננטה שלילית והפרבולה צוחקת – חיובי תמיד. שבר: טבלת סימנים.</div></li>
+<li><div>משרטטים את כל הפתרונות בשורות מעל ציר מספרים ולוקחים את ה<b>חיתוך</b> (כל התנאים יחד).</div></li>
+<li><div>כותבים כקטעים ובודקים קצה אחד בהצבה.</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 1 · שורש במונה ושורש במכנה</header><div class="body">
+<p class="q">מצאו את תחום ההגדרה של \(f(x)=\dfrac{\sqrt{x+4}}{\sqrt{5-x}}\).</p>
+<steps>
+x+4\ge0 || שורש במונה: לא שלילי
+x\ge-4 || מחסרים 4
+5-x\gt0 || שורש במכנה: חיובי <b>ממש</b> (גם לא 0, כי מכנה)
+-x\gt-5\Rightarrow x\lt5 || מחסרים 5, ומחלקים ב-\(-1\) (הסימן מתהפך)
+! D=[-4,5) || חיתוך: \(-4\) כלול, 5 לא
+</steps>
+<figure>{{fig:dom1}}</figure>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · שורש ולוגריתם</header><div class="body">
+<p class="q">מצאו את תחום ההגדרה של \(f(x)=\sqrt{9-x^2}+\ln(x+1)\).</p>
+<steps>
+9-x^2\ge0 || שורש: לא שלילי
+x^2\le9 || מעבירים \(x^2\) לצד השני
+-3\le x\le3 || \(x^2\le9\) פירושו \(|x|\le3\) (פרבולה \(x^2-9\) שלילית בין השורשים)
+x+1\gt0\Rightarrow x\gt-1 || בתוך ln: חיובי ממש
+! D=(-1,3] || חיתוך: מעל \(-1\) (לא כולל) ועד 3 (כולל)
+</steps>
+<figure>{{fig:dom2}}</figure>
+</div></div>
+
+<div class="ex"><header>דוגמה 3 · פרבולה בלי שורשים</header><div class="body">
+<p class="q">מצאו את תחום ההגדרה של \(f(x)=\sqrt{x^2+2x+5}+\ln(9-x^2)\).</p>
+<steps>
+x^2+2x+5\ge0 || תנאי השורש
+\Delta=b^2-4ac=4-20=-16\lt0 || אין שורשים: הפרבולה לא חותכת את ציר x
+a=1\gt0\Rightarrow x^2+2x+5\gt0\ \ \forall x || צוחקת ולא חותכת → כולה מעל הציר: התנאי מתקיים תמיד
+9-x^2\gt0\Rightarrow x^2\lt9 || תנאי ה-ln
+-3\lt x\lt3 || בלי הקצוות (חזק)
+! D=(-3,3) || התנאי הראשון לא מגביל כלום
+</steps>
+<figure class="narrow">{{fig:dom_disc}}<figcaption>הקודקוד \((-1,4)\) מעל ציר x והפרבולה צוחקת – אז היא חיובית לכל x.</figcaption></figure>
+</div></div>
+
+<div class="ex"><header>דוגמה 4 · arccos של ביטוי ריבועי</header><div class="body">
+<p class="q">מצאו את תחום ההגדרה של \(f(x)=\arccos(x^2-3)\).</p>
+<steps>
+-1\le x^2-3\le1 || בתוך arccos: בין \(-1\) ל-1
+2\le x^2\le4 || מוסיפים 3 לשלושת החלקים
+x^2\ge2\Rightarrow x\le-\sqrt2\ \text{or}\ x\ge\sqrt2 || החלק השמאלי: מחוץ לשורשים \(\pm\sqrt2\)
+x^2\le4\Rightarrow-2\le x\le2 || החלק הימני: בין \(\pm2\)
+! D=[-2,-\sqrt2]\cup[\sqrt2,2] || חיתוך: שני קטעים סגורים
+</steps>
+<figure>{{fig:dom_arccos}}</figure>
+<figure class="narrow">{{fig:dom_arccos_g}}<figcaption>הגרף של \(\arccos(x^2-3)\) – קיים רק בשני הקטעים שמצאנו.</figcaption></figure>
+</div></div>
+
+<div class="ex"><header>דוגמה 5 · arcsin של שבר (מחוברת התרגילים)</header><div class="body">
+<p class="q">מצאו את תחום ההגדרה של \(k(x)=\arcsin\dfrac{2x}{x+1}\).</p>
+<steps>
+-1\le\frac{2x}{x+1}\le1 || בתוך arcsin; מפרקים לשני אי-שוויונות. <b>לא</b> כופלים ב-\(x+1\) – לא יודעים את הסימן שלו
+# החלק הימני
+\frac{2x}{x+1}-1\le0 || מעבירים את 1 לשמאל
+\frac{2x-(x+1)}{x+1}\le0 || מכנה משותף \(x+1\)
+\frac{x-1}{x+1}\le0 || מכנסים: \(2x-x-1=x-1\)
+-1\lt x\le1 || טבלת סימנים (למטה): שלילי בין \(-1\) ל-1; \(-1\) אסור (מכנה), 1 מותר (המונה 0)
+# החלק השמאלי
+\frac{2x}{x+1}+1\ge0 || מעבירים את \(-1\) לשמאל
+\frac{2x+x+1}{x+1}\ge0 || מכנה משותף
+\frac{3x+1}{x+1}\ge0 || מכנסים
+x\lt-1\ \ \text{or}\ \ x\ge-\frac13 || טבלת סימנים: חיובי מחוץ ל-\(-1\) ו-\(-\frac13\)
+! D=\left[-\frac13,1\right] || חיתוך: \(-1\lt x\le1\) וגם (\(x\lt-1\) או \(x\ge-\frac13\))
+</steps>
+<figure class="pair">
+<div>{{fig:dom_frac_a}}<div class="sub">\(\frac{x-1}{x+1}\le0\)</div></div>
+<div>{{fig:dom_frac_b}}<div class="sub">\(\frac{3x+1}{x+1}\ge0\)</div></div>
+</figure>
+</div></div>
+
+<div class="ex"><header>דוגמה 6 · חמישה תנאים (מסיכום הקורס)</header><div class="body">
+<p class="q">מצאו את תחום ההגדרה של</p>
+<div class="mathbox">\[f(x)=\log_{x-2}(-x^2+x+6)+\sqrt{4-x}-\frac{x^2+e^x}{\sqrt{x^2-2x}}\]</div>
+<steps>
+x-2\gt0\Rightarrow x\gt2 || בסיס של לוג: חיובי
+x-2\ne1\Rightarrow x\ne3 || בסיס של לוג: לא 1
+-x^2+x+6\gt0\Rightarrow x^2-x-6\lt0 || בתוך הלוג חיובי; כופלים ב-\(-1\) והופכים סימן
+(x-3)(x+2)\lt0\Rightarrow-2\lt x\lt3 || בין השורשים
+4-x\ge0\Rightarrow x\le4 || שורש
+x^2-2x\gt0\Rightarrow x(x-2)\gt0 || שורש במכנה: חיובי ממש
+x\lt0\ \ \text{or}\ \ x\gt2 || מחוץ לשורשים 0 ו-2
+! D=(2,3) || חיתוך של כל השורות; 3 ממילא לא נכלל
+</steps>
+<figure>{{fig:dom_log}}</figure>
+</div></div>
+
+<div class="ex"><header>דוגמה 7 · תחום ריק, ו-tan</header><div class="body">
+<ul class="opts"><li>(א) \(f(x)=\sqrt{x^2-1}+\ln\sqrt{1-4x^2}\)</li><li>(ב) \(g(x)=\tan2x\)</li></ul>
+<steps>
+# (א)
+x^2-1\ge0\Rightarrow x\le-1\ \text{or}\ x\ge1 || השורש הראשון
+1-4x^2\gt0 || \(\ln\sqrt{u}\): צריך \(\sqrt u\gt0\), כלומר \(u\gt0\)
+x^2\lt\frac14\Rightarrow-\frac12\lt x\lt\frac12 || מחלקים ב-4
+! D=\varnothing || אין x שמקיים את שניהם: הפונקציה לא מוגדרת בשום מקום
+# (ב)
+2x\ne\frac\pi2+\pi n || מה <b>שבתוך</b> ה-tan לא יכול להיות \(\frac\pi2+\pi n\)
+! x\ne\frac\pi4+\frac{\pi n}2 || מחלקים כל איבר ב-2
+</steps>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><b>\(\frac{\sqrt u}{\sqrt v}\) ו-\(\sqrt{\frac uv}\) הן לא אותה פונקציה!</b> למשל \(\frac{\sqrt{x-1}}{\sqrt{x-3}}\): צריך \(x\ge1\) וגם \(x\gt3\) → \(x\gt3\). אבל \(\sqrt{\frac{x-1}{x-3}}\): צריך רק שהשבר יהיה \(\ge0\) → \(x\le1\) או \(x\gt3\) (שני שליליים נותנים חיובי).</p>
+<p><span class="wrong">✗</span> שורש במכנה עם \(\ge0\) &nbsp; <span class="right">✓</span> \(\gt0\).</p>
+<p><span class="wrong">✗</span> לשכוח את התנאים על <b>הבסיס</b> של לוג (\(\gt0\) וגם \(\ne1\)).</p>
+<p><span class="wrong">✗</span> לכפול אי-שוויון בביטוי עם x (כמו \(x+1\)) – הסימן שלו לא ידוע. מעבירים אגף ועושים טבלת סימנים.</p>
+</div>
+
+<check>
+<cq>
+<q>מצאו את תחום ההגדרה של \(\dfrac{\sqrt{2x-6}}{x-5}\).</q>
+<p>\([3,5)\cup(5,\infty)\)</p>
+<steps>
+2x-6\ge0\Rightarrow x\ge3 || שורש: מוסיפים 6 ומחלקים ב-2
+x-5\ne0\Rightarrow x\ne5 || מכנה (בלי שורש) – רק \(\ne0\)
+! [3,5)\cup(5,\infty) || מ-3 והלאה, בלי 5
+</steps>
+</cq>
+<cq>
+<q>מצאו את תחום ההגדרה של \(\ln(x^2-5x+6)\).</q>
+<p>\(x\lt2\) או \(x\gt3\).</p>
+<steps>
+x^2-5x+6\gt0 || בתוך ln: חיובי
+(x-2)(x-3)\gt0 || מכפלה 6, סכום \(-5\)
+! x\lt2\ \text{or}\ x\gt3 || צוחקת → חיובית מחוץ לשורשים
+</steps>
+</cq>
+<cq>
+<q>מצאו את תחום ההגדרה של \(\arcsin(x-2)+\sqrt x\).</q>
+<p>\([1,3]\)</p>
+<steps>
+-1\le x-2\le1\Rightarrow1\le x\le3 || מוסיפים 2 לשלושת החלקים
+x\ge0 || שורש
+! [1,3] || החיתוך – התנאי השני כבר מתקיים
+</steps>
+</cq>
+</check>
+</section>
+
+</div></main>
+</div>
+

@@ -1,0 +1,342 @@
+/* Calculus 1 midterm site – shared styles (adapted from the chemistry site).
+   Tokens first, then layout, then components. See ../README.md for the component catalogue. */
+:root{
+  --paper:#f6f4ee; --card:#ffffff; --ink:#1b1d22; --ink-2:#4a4f59; --ink-3:#7b808a; --rule:#dfdbd0;
+  --grid:rgba(27,29,34,.045);
+  /* part colours: basics = רקע מאפס, t1..t5 = guide chapters, exam = exams */
+  --basics:#5b3fa0; --basics-soft:#ece6f7;
+  --sets:#1f5fae;   --sets-soft:#e1ecfa;     /* t1 number sets, intervals, basic functions */
+  --trig:#0d6b74;   --trig-soft:#dff0ef;     /* t2 trig functions & domain */
+  --func:#a2365d;   --func-soft:#f8e3ea;     /* t3 elementary / piecewise / composite / parity */
+  --lim:#b3530b;    --lim-soft:#fbeadb;      /* t4 limits */
+  --famous:#7a5c00; --famous-soft:#f6edcf;   /* t5 famous limits */
+  --exam:#2f6b3a;   --exam-soft:#e2f0e3;
+  --accent:var(--basics); --accent-soft:var(--basics-soft);
+  /* plot curve colours (tools/plot.py uses var(--c1)…var(--c4)) */
+  --c1:#1f5fae; --c2:#c0262d; --c3:#2f7d32; --c4:#7a3fb0;
+  --hl:#ffe45c; --hl-ink:#1f1a00;
+  --trap:#c0262d; --trap-bg:#fde8e7;
+  --ok:#1d7a4f; --ok-bg:#e2f3ea;
+  --serif:"Frank Ruhl Libre",Georgia,serif; --sans:"Assistant","Segoe UI",system-ui,sans-serif;
+  --col:46rem; --wide:64rem; --r:12px;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#121417; --card:#1b1e23; --ink:#ebe8e1; --ink-2:#b4b0a7; --ink-3:#8a867e; --rule:#2f333a; --grid:rgba(255,255,255,.035);
+  --basics:#b8a1f2; --basics-soft:#261d3a; --sets:#8ab8f5; --sets-soft:#152740; --trig:#5cc6c9; --trig-soft:#15302f;
+  --func:#f19bbb; --func-soft:#3a1826; --lim:#f0a35a; --lim-soft:#36240f; --famous:#e3c45c; --famous-soft:#2f2810;
+  --exam:#8fd39b; --exam-soft:#16301b;
+  --c1:#8ab8f5; --c2:#ff7a73; --c3:#7fd38a; --c4:#c9a6f5;
+  --hl:#f2d33a; --hl-ink:#1b1600; --trap:#ff7a73; --trap-bg:#3a1a19; --ok:#62d29a; --ok-bg:#14301f; color-scheme:dark;}}
+:root[data-theme="dark"]{
+  --paper:#121417; --card:#1b1e23; --ink:#ebe8e1; --ink-2:#b4b0a7; --ink-3:#8a867e; --rule:#2f333a; --grid:rgba(255,255,255,.035);
+  --basics:#b8a1f2; --basics-soft:#261d3a; --sets:#8ab8f5; --sets-soft:#152740; --trig:#5cc6c9; --trig-soft:#15302f;
+  --func:#f19bbb; --func-soft:#3a1826; --lim:#f0a35a; --lim-soft:#36240f; --famous:#e3c45c; --famous-soft:#2f2810;
+  --exam:#8fd39b; --exam-soft:#16301b;
+  --c1:#8ab8f5; --c2:#ff7a73; --c3:#7fd38a; --c4:#c9a6f5;
+  --hl:#f2d33a; --hl-ink:#1b1600; --trap:#ff7a73; --trap-bg:#3a1a19; --ok:#62d29a; --ok-bg:#14301f; color-scheme:dark;}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.2rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:1.08rem;line-height:1.75;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;
+  -webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+[data-part="basics"]{--accent:var(--basics);--accent-soft:var(--basics-soft)}
+[data-part="sets"]{--accent:var(--sets);--accent-soft:var(--sets-soft)}
+[data-part="trig"]{--accent:var(--trig);--accent-soft:var(--trig-soft)}
+[data-part="func"]{--accent:var(--func);--accent-soft:var(--func-soft)}
+[data-part="lim"]{--accent:var(--lim);--accent-soft:var(--lim-soft)}
+[data-part="famous"]{--accent:var(--famous);--accent-soft:var(--famous-soft)}
+[data-part="exam"]{--accent:var(--exam);--accent-soft:var(--exam-soft)}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+sub,sup{font-size:.72em;line-height:0}
+.page{padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.flow{max-width:var(--col);margin-inline:auto}
+.flow>*+*{margin-block-start:1em}
+.flow>.wide{--bw:min(var(--wide),calc(100vw - 32px));width:var(--bw);max-width:none;margin-inline:calc((100% - var(--bw))/2)}
+
+/* ---------- KaTeX: math is always LTR, never overflows the page ---------- */
+.katex{direction:ltr;unicode-bidi:isolate;font-size:1.08em;white-space:nowrap}
+.katex-display{direction:ltr;overflow-x:auto;overflow-y:hidden;max-width:100%;margin:.6em 0;padding:4px 2px;-webkit-overflow-scrolling:touch}
+.katex-display>.katex{white-space:nowrap}
+/* optional framed display block: <div class="mathbox">\[ … \]</div> */
+.mathbox{direction:ltr;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:6px 14px;overflow-x:auto}
+.mathbox .katex-display{margin:.3em 0}
+
+/* ---------- top bar ---------- */
+.topbar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.topbar .in{max-width:var(--wide);margin:auto;display:flex;align-items:center;gap:10px;padding:8px 16px;overflow-x:auto;scrollbar-width:none}
+.topbar .in::-webkit-scrollbar{display:none}
+.topbar b{font-family:var(--serif);font-weight:900;white-space:nowrap;margin-inline-end:6px}
+.pill{white-space:nowrap;text-decoration:none;font-weight:700;font-size:.88rem;padding:5px 12px;border-radius:99px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink-2)}
+.pill[data-part]{border-color:var(--accent);color:var(--accent)}
+.pill.go{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pill.btn{cursor:pointer;font-family:inherit}
+
+/* ---------- hero ---------- */
+.hero{max-width:var(--wide);margin:auto;padding:34px 16px 10px}
+.kicker{font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--ink-3)}
+h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;margin:.2em 0 .25em}
+.lede{font-size:1.15rem;color:var(--ink-2);max-width:40rem;margin:0}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:14px;margin-top:22px}
+.day{background:var(--card);border:1px solid var(--rule);border-top:6px solid var(--accent);border-radius:var(--r);padding:16px 18px;text-decoration:none;display:block}
+.day .d{font-size:.8rem;font-weight:800;letter-spacing:.08em;color:var(--accent)}
+.day h2{font-family:var(--serif);font-size:1.6rem;margin:.1em 0 .2em;line-height:1.2}
+.day p{margin:0;color:var(--ink-2);font-size:.95rem;line-height:1.55}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:18px;font-size:.88rem;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+
+/* ---------- part header ---------- */
+.part-head{max-width:var(--wide);margin:56px auto 8px;padding:26px 16px 8px;border-top:3px solid var(--accent)}
+.part-head .d{font-weight:800;letter-spacing:.1em;font-size:.82rem;color:var(--accent)}
+.part-head h2{font-family:var(--serif);font-weight:900;font-size:clamp(2rem,5vw,3rem);margin:.1em 0 .3em;line-height:1.1}
+.part-head p{margin:0;color:var(--ink-2);max-width:42rem}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.toc a{font-size:.85rem;font-weight:700;text-decoration:none;padding:4px 10px;border-radius:8px;background:var(--accent-soft);color:var(--accent)}
+
+/* ---------- sections ---------- */
+section.topic{padding-top:8px}
+h3{font-family:var(--serif);font-weight:900;font-size:1.75rem;line-height:1.2;margin:2.2em 0 .2em;display:flex;gap:.5em;align-items:baseline}
+h3 .n{font-family:var(--sans);font-size:.85rem;font-weight:800;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:99px;flex:0 0 auto;transform:translateY(-3px)}
+h4{font-size:1.15rem;font-weight:800;margin:1.6em 0 .2em}
+p,li{text-wrap:pretty}
+ul,ol{padding-inline-start:1.3em}
+li+li{margin-top:.3em}
+.src{font-size:.8rem;color:var(--ink-3);font-weight:600}
+mark{background:linear-gradient(transparent 14%,var(--hl) 14%,var(--hl) 88%,transparent 88%);color:var(--hl-ink);padding-inline:.12em;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.en,.li{direction:ltr;unicode-bidi:isolate}
+
+/* ---------- callouts: .callout + one of .must .memo .trap .tip .note ---------- */
+.callout{border-radius:var(--r);padding:14px 16px}
+.callout>.tag{display:inline-block;font-size:.74rem;font-weight:800;letter-spacing:.08em;padding:2px 10px;border-radius:99px;margin-bottom:6px}
+.callout p{margin:.35em 0}.callout ul,.callout ol{margin:.35em 0}
+.must,.memo{background:var(--hl);color:var(--hl-ink)} .must>.tag,.memo>.tag{background:var(--hl-ink);color:var(--hl)}
+.memo .katex,.must .katex{color:var(--hl-ink)}
+.memo .mathbox{background:color-mix(in srgb,var(--hl) 40%,#fff);border-color:transparent;color:#1b1d22}
+.trap{background:var(--trap-bg);border:2px solid var(--trap)} .trap>.tag{background:var(--trap);color:#fff}
+.tip{background:var(--card);border:1px solid var(--rule);border-inline-start:5px solid var(--accent)} .tip>.tag{background:var(--accent);color:var(--card)}
+.note{border:1px dashed var(--ink-3);font-size:.93rem;color:var(--ink-2)} .note>.tag{background:var(--ink-2);color:var(--paper)}
+.callout.trap .wrong{color:var(--trap);font-weight:800}
+.callout.trap .right{color:var(--ok);font-weight:800}
+
+/* "is it on the formula sheet?" badges – use one on every rule/fact */
+.sheet,.nosheet{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.03em;line-height:1.5;padding:1px 9px;border-radius:99px;vertical-align:.12em;white-space:nowrap;margin-inline:.2em}
+.sheet{background:var(--ok-bg);color:var(--ok);border:1.5px solid var(--ok)}
+.sheet::before{content:"📄 "}
+.nosheet{background:var(--hl);color:var(--hl-ink);border:1.5px solid var(--hl-ink)}
+.nosheet::before{content:"🧠 "}
+
+/* ---------- recipe box (מתכון) ---------- */
+.recipe{background:var(--card);border:2px solid var(--accent);border-radius:var(--r);padding:12px 16px 10px;position:relative}
+.recipe>.tag{display:inline-block;background:var(--accent);color:var(--card);font-size:.76rem;font-weight:800;letter-spacing:.06em;padding:2px 10px;border-radius:99px}
+.recipe>h5{margin:.3em 0 .2em;font-size:1.12rem;font-weight:800}
+.recipe>ol{margin:.3em 0;padding-inline-start:0;list-style:none;counter-reset:r;display:grid;gap:.35rem}
+.recipe>ol>li{counter-increment:r;display:grid;grid-template-columns:1.7rem 1fr;gap:.55rem;margin:0;align-items:start}
+.recipe>ol>li::before{content:counter(r);width:1.7rem;height:1.7rem;border-radius:7px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.85rem;margin-top:.15rem}
+.recipe>ol>li>*{min-width:0}
+
+/* ---------- step-by-step derivation (.steps) ----------
+   <div class="steps">
+     <div class="st"><div class="m">\[ … \]</div><div class="why">למה: …</div></div> …
+   </div>
+   Math sits on the left (LTR), the Hebrew reason on the right. On phones the reason goes under the math. */
+.steps{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:4px 0;counter-reset:st;margin-block:.8em}
+.steps>.st{display:grid;grid-template-columns:minmax(9rem,2fr) minmax(0,3fr);grid-template-areas:"why m";gap:4px 14px;align-items:center;padding:6px 14px;border-bottom:1px dashed var(--rule)}
+.steps>.st:last-child{border-bottom:0}
+.steps>.st>.why:not(:empty){counter-increment:st}
+.steps>.st.res>.why,.steps>.st.bad>.why{counter-increment:none}
+.steps>.st>.m{grid-area:m;direction:ltr;text-align:left;min-width:0;overflow-x:auto;overflow-y:hidden}
+.steps>.st>.m .katex-display{margin:.15em 0;padding:2px 0;overflow:visible}
+.steps>.st>.m .katex-display>.katex{text-align:left}
+.steps>.st>.why{grid-area:why;font-size:.93rem;color:var(--ink-2);line-height:1.55;position:relative;padding-inline-start:2rem;min-height:1.45rem}
+.steps>.st>.why::before{content:counter(st);position:absolute;inset-inline-start:0;top:.05rem;width:1.45rem;height:1.45rem;border-radius:50%;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);font-weight:800;font-size:.78rem}
+.steps>.st>.why:empty{min-height:0;padding:0}
+.steps>.st>.why:empty::before{display:none}
+.steps>.st.res{background:var(--ok-bg)}
+.steps>.st.res>.why{color:var(--ok);font-weight:700}
+.steps>.st.res>.why::before{content:"✓";background:var(--ok);color:var(--card)}
+.steps>.st.bad{background:var(--trap-bg)}
+.steps>.st.bad>.why{color:var(--trap);font-weight:700}
+.steps>.st.bad>.why::before{content:"✗";background:var(--trap);color:#fff}
+.steps>.cap{counter-set:st 0;padding:6px 14px 4px;font-weight:800;font-size:.92rem;color:var(--accent);border-bottom:1px dashed var(--rule)}
+@media (max-width:560px){
+  .steps>.st{grid-template-columns:minmax(0,1fr);grid-template-areas:"m" "why";padding:6px 10px}
+  .steps>.st>.why{font-size:.88rem}
+}
+
+/* ---------- worked example ---------- */
+.ex{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);overflow:hidden}
+.ex>header{background:var(--accent-soft);padding:9px 16px;font-weight:800;color:var(--accent);display:flow-root}
+.ex>header small{font-weight:600;color:var(--ink-3);float:left;margin-inline-start:10px}
+.ex>.body{padding:12px 16px}
+.ex>.body>*+*{margin-top:.7em}
+.ex .q{font-weight:700}
+.ex .steps{margin:.5em -6px}
+ol.plan{list-style:none;padding:0;counter-reset:s;display:grid;gap:.5rem}
+ol.plan>li{counter-increment:s;display:grid;grid-template-columns:1.9rem 1fr;gap:.6rem;margin:0;align-items:start}
+ol.plan>li::before{content:counter(s);width:1.9rem;height:1.9rem;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:var(--card);font-weight:800;font-size:.9rem}
+ol.plan>li>*{min-width:0}
+.ans{margin-top:.6em;padding:8px 12px;border-radius:8px;background:var(--ok-bg);color:var(--ok);font-weight:800}
+.ans .katex{color:var(--ok)}
+
+/* ---------- tables ---------- */
+.tbl{position:relative;overflow-x:auto;border:1px solid var(--rule);border-radius:var(--r);background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:.96rem;line-height:1.5;font-variant-numeric:tabular-nums}
+caption{caption-side:top;text-align:start;padding:10px 14px 4px;font-weight:800;font-size:.9rem;color:var(--ink-2)}
+th,td{padding:8px 12px;text-align:start;vertical-align:top;border-bottom:1px solid var(--rule)}
+thead th{background:var(--accent-soft);font-weight:800;white-space:nowrap}
+tbody th{font-weight:700}
+tbody tr:last-child>*{border-bottom:0}
+td.hl{background:var(--hl);color:var(--hl-ink);font-weight:800}
+td.ltr,th.ltr{direction:ltr;text-align:right}
+table.c th,table.c td{text-align:center;vertical-align:middle}
+/* sign table: <table class="signs"> rows = factors, cells + / − / 0 */
+table.signs{direction:ltr}
+table.signs th,table.signs td{text-align:center;vertical-align:middle;padding:6px 8px;border:1px solid var(--rule)}
+table.signs thead th{background:var(--accent-soft)}
+table.signs tbody th{text-align:left;background:color-mix(in srgb,var(--accent-soft) 50%,var(--card))}
+table.signs .p{color:var(--ok);font-weight:800}
+table.signs .n{color:var(--trap);font-weight:800}
+table.signs .z{color:var(--ink-3);font-weight:800}
+table.signs tr.tot td,table.signs tr.tot th{border-top:2.5px solid var(--ink-2);font-size:1.05rem}
+table.signs td.keep{background:var(--ok-bg)}
+
+.compare{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:12px}
+.compare>div{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:12px 14px;min-width:0}
+.compare h5{margin:0 0 .4em;font-size:1.1rem;font-weight:800;border-bottom:3px solid var(--accent);padding-bottom:4px}
+.compare ul{margin:0;font-size:.97rem}
+
+/* ---------- figures & plots (tools/plot.py) ---------- */
+figure{margin:1.6rem 0;background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:14px}
+figure svg{direction:ltr;display:block;width:100%;height:auto;max-width:100%}
+figure.narrow svg{max-width:26rem;margin-inline:auto}
+figure.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:12px}
+figure.pair>figcaption{grid-column:1/-1}
+figure.pair>div{min-width:0}
+figure.pair .sub{text-align:center;font-size:.9rem;font-weight:700;color:var(--ink-2)}
+figcaption{font-size:.9rem;color:var(--ink-2);margin-top:8px;line-height:1.55}
+figcaption b{color:var(--ink)}
+svg text{font-family:var(--sans);fill:var(--ink);font-size:15px}
+svg.plot text{font-size:13px}
+svg.plot .pl-grid{stroke:var(--rule);stroke-width:1}
+svg.plot .pl-axis{stroke:var(--ink-2);stroke-width:1.5;fill:none}
+svg.plot .pl-arrow{fill:var(--ink-2)}
+svg.plot .pl-tick{stroke:var(--ink-2);stroke-width:1.2}
+svg.plot .pl-tl{fill:var(--ink-2);font-size:12.5px;paint-order:stroke;stroke:var(--card);stroke-width:3.5px;stroke-linejoin:round}
+svg.plot .pl-al{fill:var(--ink-2);font-style:italic;font-family:KaTeX_Math,"Times New Roman",serif;font-size:15px}
+svg.plot .pl-curve{fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+svg.plot .pl-asym{stroke:var(--ink-3);stroke-width:1.5;stroke-dasharray:6 5;fill:none}
+svg.plot .pl-guide{stroke:var(--ink-3);stroke-width:1.1;stroke-dasharray:3 4;fill:none}
+svg.plot .pl-lab,svg.plot .pl-heb{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+svg.plot .pl-lab{font-family:KaTeX_Main,"Times New Roman",serif;font-size:15px;font-weight:600}
+svg.plot .pl-heb{font-family:var(--sans);font-size:13px;font-weight:700}
+svg.plot .pl-open{fill:var(--card);stroke-width:2.2}
+svg.plot .pl-closed{stroke-width:2.2}
+svg.plot .pl-shade{opacity:.16}
+svg.plot .pl-band{stroke-width:5;stroke-linecap:butt;fill:none}
+svg.plot .pl-sign{font-size:17px;font-weight:800}
+svg .ln{stroke:var(--ink);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+svg .ln-d{stroke:var(--ink-3);stroke-width:1.5;fill:none;stroke-dasharray:5 5}
+svg .fa{fill:var(--accent)} svg .fs{fill:var(--accent-soft)} svg .fi{fill:var(--ink)} svg .ft{fill:var(--trap)}
+svg .sm{font-size:13px;fill:var(--ink-2)} svg .b{font-weight:800} svg .ac{fill:var(--accent);font-weight:800}
+
+details.sol{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:0}
+details.sol>summary{cursor:pointer;padding:12px 16px;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:8px}
+details.sol>summary::-webkit-details-marker{display:none}
+details.sol>summary::after{content:"＋";color:var(--accent);font-weight:900}
+details.sol[open]>summary::after{content:"－"}
+details.sol>.body{padding:0 16px 14px;border-top:1px dashed var(--rule)}
+details.sol h5{font-size:1rem;margin:1em 0 .2em;color:var(--accent)}
+details.sol p{margin:.3em 0}
+
+.recap{background:var(--card);border:1px solid var(--rule);border-top:6px solid var(--accent);border-radius:var(--r);padding:14px 18px}
+.recap>.tag{display:inline-block;background:var(--ink);color:var(--paper);font-size:.74rem;font-weight:800;letter-spacing:.08em;padding:2px 10px;border-radius:99px}
+.recap ol,.recap ul{margin:.5em 0 0}
+
+/* ---------- check questions (same markup as the chemistry site) ---------- */
+.check{background:var(--accent-soft);border:1.5px dashed var(--accent);border-radius:var(--r);padding:12px 16px 6px;margin:1.6em 0 .4em}
+.check>.tag{display:inline-block;background:var(--accent);color:var(--card);font-size:.74rem;font-weight:800;letter-spacing:.08em;padding:2px 10px;border-radius:99px}
+.cq{padding:10px 0;border-bottom:1px dashed color-mix(in srgb,var(--accent) 35%,transparent)}
+.cq:last-child{border-bottom:0}
+.cq .q{margin:0 0 .45em;font-weight:600;display:flex;gap:10px;align-items:baseline}
+.cq .qt{flex:1;min-width:0}
+.cq .qn{flex:0 0 auto;width:1.6rem;height:1.6rem;border-radius:50%;display:inline-grid;place-items:center;background:var(--card);color:var(--accent);border:1.5px solid var(--accent);font-weight:800;font-size:.82rem}
+details.reveal{margin-inline-start:2.2rem}
+details.reveal>summary{display:inline-block;cursor:pointer;list-style:none;font-size:.82rem;font-weight:800;color:var(--accent);background:var(--card);border:1.5px solid var(--accent);border-radius:99px;padding:3px 12px;user-select:none}
+details.reveal>summary::-webkit-details-marker{display:none}
+details.reveal>summary::before{content:"👁 "}
+details.reveal[open]>summary{background:var(--accent);color:var(--card)}
+details.reveal[open]>summary::before{content:"✓ "}
+details.reveal>.a{margin-top:8px;background:var(--card);border-radius:10px;padding:8px 12px;border-inline-start:4px solid var(--accent)}
+details.reveal>.a p{margin:.25em 0}
+details.reveal>.a>p:first-child{font-weight:700}
+details.reveal>.a .steps{margin:.5em 0;border-color:var(--rule)}
+@media (max-width:560px){details.reveal{margin-inline-start:0}}
+
+.cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0}
+.cta a{text-decoration:none;font-weight:800;padding:12px 20px;border-radius:12px;background:var(--accent);color:var(--card)}
+footer{max-width:var(--col);margin:60px auto 40px;padding:0 16px;color:var(--ink-3);font-size:.85rem;text-align:center}
+
+dl.kv{display:grid;grid-template-columns:minmax(6.5rem,max-content) 1fr;gap:.5rem 1.1rem;margin:0}
+dl.kv dt{font-weight:800}
+dl.kv dd{margin:0;min-width:0}
+@media (max-width:520px){dl.kv{grid-template-columns:1fr}dl.kv dd{margin-bottom:.5rem}}
+@media (max-width:560px){body{font-size:1.02rem}h3{font-size:1.45rem}th,td{padding:7px 9px}}
+
+/* ---------- formula cards: click to enlarge (dialog built by site.js) ---------- */
+.fcard{position:relative;margin:1.4rem 0;background:var(--card);border:1.5px solid var(--accent);border-radius:16px;padding:12px 16px 10px;cursor:zoom-in;box-shadow:0 2px 0 var(--accent-soft)}
+.fcard:hover{box-shadow:0 4px 14px color-mix(in srgb,var(--accent) 25%,transparent)}
+.fcard>.fname{display:inline-block;background:var(--accent);color:var(--card);font-size:.76rem;font-weight:800;letter-spacing:.06em;padding:2px 10px;border-radius:99px;margin-bottom:4px}
+.fcard>.zoom{position:absolute;top:8px;left:10px;font-size:.78rem;font-weight:700;color:var(--ink-3)}
+.fcard .fx{direction:ltr;unicode-bidi:isolate;text-align:center;font-size:1.3rem;padding:4px 6px 6px;overflow-x:auto;color:var(--ink)}
+.fcard .fx .katex-display{margin:.3em 0}
+.fvars{display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:4px 14px;margin:4px 0 0;padding-top:8px;border-top:1px dashed var(--rule);font-size:.9rem}
+.fvars>div{display:flex;gap:8px;align-items:baseline}
+.fvars dt{flex:0 0 auto;min-width:2.2rem;text-align:center;font-weight:700;color:var(--accent);direction:ltr;unicode-bidi:isolate}
+.fvars dd{margin:0;color:var(--ink-2)}
+.fnote{margin:6px 0 0;font-size:.88rem;color:var(--ink-2)}
+dialog.fzoom{border:0;border-radius:18px;padding:0;max-width:min(92vw,60rem);width:100%;background:var(--paper);color:var(--ink)}
+dialog.fzoom::backdrop{background:rgba(0,0,0,.55)}
+dialog.fzoom .fcard{margin:0;cursor:default;border-width:2px}
+dialog.fzoom .fcard .fx{font-size:clamp(1.5rem,4.5vw,2.4rem)}
+dialog.fzoom .fvars{font-size:1.05rem}
+dialog.fzoom .close{position:absolute;top:8px;left:10px;z-index:2;border:0;background:var(--accent);color:var(--card);font-weight:800;border-radius:99px;padding:4px 12px;cursor:pointer;font-family:inherit}
+
+@media print{
+  .topbar,.cta{display:none}
+  body{background:#fff}
+  details.reveal>.a{display:block}
+  details.sol,.fcard,.steps,figure,.recipe{break-inside:avoid}
+  .fcard{cursor:default}.fcard>.zoom{display:none}
+}
+/* plots placed outside a <figure> still scale to the column */
+svg.plot{display:block;width:100%;height:auto;max-width:100%;direction:ltr}
+svg.plot.nl,svg.plot.sl{max-width:34rem;margin:.6em auto}
+
+/* ---------- multiple-choice options inside an example ---------- */
+ul.opts{list-style:none;margin:.3em 0 .8em;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+ul.opts>li{margin:0;padding:2px 0;font-weight:600}
+
+/* ---------- formula sheet page (formulas.html) ---------- */
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr));gap:0 16px;align-items:start}
+.fgrid .fcard .fx{font-size:1.15rem}
+.fgrid>.fcard{margin:.8rem 0}
+.fcard.beyond{border-style:dashed;opacity:.8}
+.fcard.beyond>.fname{background:var(--ink-3)}
+.printbtn{margin-inline-start:auto}
+@media print{
+  body.formulas{font-size:11pt}
+  body.formulas .hero .days,.printbtn,body.formulas footer p:last-child{display:none}
+  body.formulas .fcard{margin:.4rem 0;box-shadow:none;padding:6px 10px}
+  body.formulas .fcard .fx{font-size:1.05rem;overflow:visible}
+  body.formulas #f-memo{break-before:page}
+  body.formulas .fgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px;align-items:start}
+  body.formulas .fgrid>.fcard{break-inside:avoid}
+  body.formulas .part-head{margin-top:14px;padding-top:10px}
+  body.formulas .hero{padding-bottom:0}
+  body.formulas .part-head{break-inside:avoid;break-after:avoid}
+  body.formulas .part-head *,body.formulas h3{break-after:avoid}
+  a{color:inherit;text-decoration:none}
+}

@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>חדו"א 1 – רקע מאפס</title>
+<meta name="description" content="כל מה שהקורס מניח שכבר יודעים: קבוצות מספרים, קטעים, ערך מוחלט, חזקות ולוגריתמים, פירוק לגורמים, משוואות ואי-שוויונות, מעגל היחידה ומה זו פונקציה – שלב אחרי שלב">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="site.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<nav class="topbar" aria-label="ניווט">
+  <div class="in">
+    <b>חדו"א 1 · רקע מאפס</b>
+    <a class="pill" data-part="sets" href="#numbers">מספרים וקטעים</a>
+    <a class="pill" data-part="basics" href="#algebra">אלגברה</a>
+    <a class="pill" data-part="trig" href="#trig">טריגונומטריה</a>
+    <a class="pill" data-part="func" href="#functions">פונקציות</a>
+    <a class="pill go" href="guide.html">לחומר הקורס ←</a>
+    <a class="pill" href="formulas.html">דף נוסחאות</a>
+    <a class="pill" href="exams.html">מבחנים</a>
+    <a class="pill" href="index.html">דף הבית</a>
+    <button class="pill btn" id="themeBtn" type="button">מצב תצוגה</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="kicker">חשבון דיפרנציאלי ואינטגרלי 1 · הכנה למבחן אמצע</div>
+  <h1>רקע מאפס</h1>
+  <p class="lede">כל מה שהקורס מניח שאתם כבר יודעים – מההתחלה, בלי לדלג על אף שלב. כל דוגמה פתורה שורה אחרי שורה, וליד כל שורה כתוב <b>למה</b> מותר לעשות אותה. בסוף כל נושא יש שאלות קצרות לבדיקה עצמית.</p>
+  <div class="days">
+    <a class="day" href="#numbers" data-part="sets"><div class="d">חלק א'</div><h2>מספרים, קטעים וערך מוחלט</h2><p>איך קוראים את הסימנים, קבוצות המספרים, קטעים על ציר המספרים, איחוד וחיתוך, ערך מוחלט.</p></a>
+    <a class="day" href="#algebra" data-part="basics"><div class="d">חלק ב'</div><h2>אלגברה</h2><p>חזקות ושורשים, מעריכים ולוגריתמים (מה זה <span class="li">ln</span>), כפל מקוצר ופירוק לגורמים, שברים, משוואות, אי-שוויונות וטבלת סימנים.</p></a>
+    <a class="day" href="#trig" data-part="trig"><div class="d">חלק ג'</div><h2>טריגונומטריה</h2><p>רדיאנים, מעגל היחידה, הערכים של <span class="li">sin, cos, tan</span> בזוויות המיוחדות, והגרפים שלהם.</p></a>
+    <a class="day" href="#functions" data-part="func"><div class="d">חלק ד'</div><h2>מה זו פונקציה</h2><p>הגדרה, תחום הגדרה וטווח, הצבה ב-<span class="li">f(x+1)</span>, פונקציה מפוצלת, והגרפים של פונקציות היסוד.</p></a>
+  </div>
+  <div class="legend">
+    <span><span class="sheet">בדף הנוסחאות</span> מופיע בדף שמקבלים במבחן</span>
+    <span><span class="nosheet">לזכור בעל פה</span> לא מופיע בדף – צריך לזכור</span>
+    <span><i class="sw" style="background:var(--trap)"></i>מלכודת נפוצה</span>
+  </div>
+</header>
+
+<!-- ============================ PART A: NUMBERS ============================ -->
+<div data-part="sets" id="numbers">
+<div class="part-head">
+  <div class="d">חלק א'</div>
+  <h2>מספרים, קטעים וערך מוחלט</h2>
+  <p>השפה שבה כתובות כל השאלות במבחן: איזה מספרים יש, איך כותבים "כל המספרים בין 1 ל-5", ומה זה המרחק <span class="li">|x|</span>.</p>
+  <nav class="toc" aria-label="תוכן חלק א'">
+    <a href="#b0">איך קוראים את הסימנים</a><a href="#b1">קבוצות מספרים</a><a href="#b2">קטעים, איחוד וחיתוך</a><a href="#b3">ערך מוחלט</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<section class="topic" id="b0">
+<h3><span class="n">0</span>איך קוראים את הסימנים</h3>
+<p>במתמטיקה כותבים הרבה במקום מעט מילים. לפני שמתחילים, הנה "מילון" של הסימנים שתפגשו בקורס. אין צורך לשנן אותו – חזרו אליו בכל פעם שסימן נראה לא מוכר.</p>
+<div class="tbl"><table>
+<thead><tr><th>סימן</th><th>איך קוראים</th><th>דוגמה ופירוש</th></tr></thead>
+<tbody>
+<tr><td>\(\in\)</td><td>שייך ל-, נמצא ב-</td><td>\(3\in\mathbb{N}\): "3 הוא מספר טבעי"</td></tr>
+<tr><td>\(\notin\)</td><td>לא שייך ל-</td><td>\(-2\notin\mathbb{N}\): "‎−2 אינו מספר טבעי"</td></tr>
+<tr><td>\(\{x \mid x\gt 3\}\)</td><td>"קבוצת כל ה-x שמקיימים..."</td><td>הקו האנכי <span class="li">|</span> נקרא "כך ש-". כאן: כל המספרים הגדולים מ-3</td></tr>
+<tr><td>\(\cup\)</td><td>איחוד ("או")</td><td>\(A\cup B\): כל מה שנמצא ב-A <b>או</b> ב-B (או בשתיהן)</td></tr>
+<tr><td>\(\cap\)</td><td>חיתוך ("וגם")</td><td>\(A\cap B\): מה שנמצא ב-A <b>וגם</b> ב-B</td></tr>
+<tr><td>\(\Rightarrow\)</td><td>גורר, "ולכן"</td><td>\(x=2\Rightarrow x^2=4\): אם x שווה 2 אז בהכרח \(x^2=4\)</td></tr>
+<tr><td>\(\Leftrightarrow\)</td><td>אם ורק אם, "שקול ל-"</td><td>\(2x=6\Leftrightarrow x=3\): שני המשפטים אומרים בדיוק אותו דבר</td></tr>
+<tr><td>\(\ne\)</td><td>שונה מ-</td><td>\(x\ne 0\): x יכול להיות כל מספר חוץ מ-0</td></tr>
+<tr><td>\(\lt,\ \le\)</td><td>קטן מ-, קטן או שווה</td><td>\(x\le 5\): x קטן מ-5 <b>או</b> שווה ל-5</td></tr>
+<tr><td>\(\pm\)</td><td>פלוס-מינוס</td><td>\(x=\pm 3\): \(x=3\) או \(x=-3\)</td></tr>
+<tr><td>\(\infty\)</td><td>אינסוף</td><td>לא מספר! סימן שאומר "גדל בלי גבול"</td></tr>
+<tr><td>\(\text{or},\ \text{and}\)</td><td>או, וגם</td><td>בתוך נוסחאות באתר נכתוב לפעמים or במקום "או" ו-and במקום "וגם"</td></tr>
+<tr><td>\(\forall,\ \exists\)</td><td>לכל, קיים</td><td>"\(\forall x\)" = לכל x; "\(\exists x\)" = יש לפחות x אחד</td></tr>
+</tbody></table></div>
+<div class="callout note"><span class="tag">מוסכמה</span><p>בסיכומי הקורס כותבים קטעים לפעמים עם פסיק ולפעמים עם נקודה-פסיק: \((-1,2)\) ו-\((-1;2)\) הם <b>אותו</b> קטע. באתר נשתמש בפסיק.</p></div>
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">איך קוראים בקול את \(x\in(-1,2]\)?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>"x שייך לקטע ממינוס 1 עד 2, כולל 2 ולא כולל ‎−1".</p>
+<p>הסוגר העגול ליד ‎−1 אומר ש-‎−1 לא בפנים, והסוגר המרובע ליד 2 אומר ש-2 בפנים (פירוט בסעיף 2).</p>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">מה המשמעות של \(\{x\mid x^2=9\}\)? כתבו את הקבוצה במפורש.</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\{-3,\,3\}\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2=9\]</div><div class="why">מחפשים את כל ה-x שמקיימים את התנאי</div></div>
+<div class="st"><div class="m">\[x=3\ \text{ or }\ x=-3\]</div><div class="why">גם \(3^2=9\) וגם \((-3)^2=9\)</div></div>
+<div class="st res"><div class="m">\[\{x\mid x^2=9\}=\{-3,\,3\}\]</div><div class="why">אלה כל האיברים של הקבוצה</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b1">
+<h3><span class="n">1</span>קבוצות של מספרים</h3>
+<p>כל המספרים שנעבוד איתם נמצאים על <b>ציר המספרים</b> – ישר שבו לכל נקודה מתאים מספר אחד, ולכל מספר נקודה אחת. מחלקים אותם לקבוצות, וכל קבוצה "בולעת" את הקודמת:</p>
+<figure class="narrow"><svg class="plot" viewBox="0 0 420 260" role="img" aria-label="קבוצות המספרים זו בתוך זו: טבעיים בתוך שלמים בתוך רציונליים בתוך ממשיים" xmlns="http://www.w3.org/2000/svg">
+<rect x="4" y="4" width="412" height="252" rx="16" style="fill:var(--sets-soft,#e1ecfa);stroke:var(--sets,#1f5fae);stroke-width:2"/>
+<rect x="128" y="40" width="278" height="206" rx="14" style="fill:var(--card,#fff);stroke:var(--sets,#1f5fae);stroke-width:2"/>
+<rect x="196" y="98" width="200" height="138" rx="12" style="fill:var(--sets-soft,#e1ecfa);stroke:var(--sets,#1f5fae);stroke-width:2"/>
+<rect x="262" y="150" width="124" height="76" rx="10" style="fill:var(--card,#fff);stroke:var(--sets,#1f5fae);stroke-width:2"/>
+<text x="404" y="28" text-anchor="start" direction="rtl" class="pl-heb" style="fill:var(--sets,#1f5fae)">ℝ ממשיים</text>
+<text x="394" y="64" text-anchor="start" direction="rtl" class="pl-heb" style="fill:var(--sets,#1f5fae)">ℚ רציונליים</text>
+<text x="384" y="122" text-anchor="start" direction="rtl" class="pl-heb" style="fill:var(--sets,#1f5fae)">ℤ שלמים</text>
+<text x="374" y="174" text-anchor="start" direction="rtl" class="pl-heb" style="fill:var(--sets,#1f5fae)">ℕ טבעיים</text>
+<text x="324" y="208" text-anchor="middle" class="pl-lab">1, 2, 3, …</text>
+<text x="228" y="170" text-anchor="middle" class="pl-lab">0</text>
+<text x="228" y="206" text-anchor="middle" class="pl-lab">−5</text>
+<text x="162" y="120" text-anchor="middle" class="pl-lab">2/3</text>
+<text x="162" y="170" text-anchor="middle" class="pl-lab">−0.75</text>
+<text x="162" y="216" text-anchor="middle" class="pl-lab">0.333…</text>
+<text x="64" y="96" text-anchor="middle" class="pl-lab">√2</text>
+<text x="64" y="146" text-anchor="middle" class="pl-lab">π</text>
+<text x="64" y="196" text-anchor="middle" class="pl-lab">e</text>
+<text x="64" y="236" text-anchor="middle" direction="rtl" class="pl-heb" style="fill:var(--ink-2,#4a4f59)">אי-רציונליים</text>
+</svg><figcaption>כל קבוצה נמצאת בתוך הבאה: \(\mathbb{N}\subset\mathbb{Z}\subset\mathbb{Q}\subset\mathbb{R}\). האי-רציונליים הם החלק של \(\mathbb{R}\) שמחוץ ל-\(\mathbb{Q}\).</figcaption></figure>
+<dl class="kv">
+<dt>\(\mathbb{N}\) טבעיים</dt><dd>\(\{1,2,3,\dots\}\) – מספרי הספירה. <b>בקורס הזה 0 אינו טבעי</b> (כך בסיכום הקורס).</dd>
+<dt>\(\mathbb{Z}\) שלמים</dt><dd>\(\{0,\pm1,\pm2,\pm3,\dots\}\) – הטבעיים, האפס והנגדיים שלהם.</dd>
+<dt>\(\mathbb{Q}\) רציונליים</dt><dd>כל מספר שאפשר לכתוב כשבר \(\frac{m}{n}\), כש-m שלם ו-n טבעי. למשל \(\frac23,\ -\frac35,\ 0.75=\frac34,\ 6=\frac61\). כעשרוני: נגמר, או חוזר על עצמו (\(0.333\ldots\)).</dd>
+<dt>אי-רציונליים</dt><dd>מספרים שאי אפשר לכתוב כשבר: \(\sqrt2,\ \sqrt[3]{9},\ \pi,\ e\). העשרוני שלהם אינסופי ולא חוזר. (אין לקבוצה הזאת סמל קבוע.)</dd>
+<dt>\(\mathbb{R}\) ממשיים</dt><dd>כל המספרים שעל הציר: רציונליים ואי-רציונליים יחד.</dd>
+</dl>
+<p class="src">ההגדרות אינן בדף הנוסחאות <span class="nosheet">לזכור בעל פה</span></p>
+
+<div class="ex"><header>דוגמה 1.1 · עשרוני חוזר הוא שבר</header><div class="body">
+<p class="q">הראו ש-\(0.333\ldots\) (השלוש חוזרת לנצח) הוא מספר רציונלי.</p>
+<div class="steps">
+<div class="st"><div class="m">\[x=0.333\ldots\]</div><div class="why">נותנים למספר שם</div></div>
+<div class="st"><div class="m">\[10x=3.333\ldots\]</div><div class="why">כופלים ב-10: הנקודה העשרונית זזה מקום אחד ימינה</div></div>
+<div class="st"><div class="m">\[10x-x=3.333\ldots-0.333\ldots\]</div><div class="why">מחסרים את השורה הראשונה מהשנייה – הזנב האינסופי מתבטל</div></div>
+<div class="st"><div class="m">\[9x=3\]</div><div class="why">\(10x-x=9x\), ובצד ימין נשאר 3</div></div>
+<div class="st"><div class="m">\[x=\frac39\]</div><div class="why">מחלקים את שני האגפים ב-9</div></div>
+<div class="st res"><div class="m">\[x=\frac13\]</div><div class="why">מצמצמים ב-3. קיבלנו שבר, ולכן המספר רציונלי</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 1.2 · לאיזו קבוצה שייך?</header><div class="body">
+<p class="q">סווגו: \(\sqrt{9},\ -4,\ 0.75,\ \sqrt5,\ 0\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[\sqrt9=3\in\mathbb{N}\]</div><div class="why">3 הוא מספר ספירה, ולכן גם שלם, רציונלי וממשי</div></div>
+<div class="st"><div class="m">\[-4\in\mathbb{Z},\ -4\notin\mathbb{N}\]</div><div class="why">שלם שלילי – לא טבעי</div></div>
+<div class="st"><div class="m">\[0.75=\tfrac{75}{100}=\tfrac34\in\mathbb{Q}\]</div><div class="why">עשרוני שנגמר הוא תמיד שבר</div></div>
+<div class="st"><div class="m">\[\sqrt5\notin\mathbb{Q}\]</div><div class="why">5 אינו ריבוע של שלם, אז השורש אי-רציונלי: בערך \(2.236\ldots\)</div></div>
+<div class="st"><div class="m">\[0\in\mathbb{Z},\ 0\notin\mathbb{N}\]</div><div class="why">בקורס הזה הטבעיים מתחילים ב-1</div></div>
+</div>
+</div></div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">האם \(\sqrt{16}\) הוא מספר טבעי? והאם \(\sqrt{8}\) רציונלי?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\sqrt{16}=4\) טבעי; \(\sqrt8\) אי-רציונלי.</p>
+<div class="steps">
+<div class="st"><div class="m">\[\sqrt{16}=4\]</div><div class="why">כי \(4^2=16\), ו-4 הוא מספר טבעי</div></div>
+<div class="st"><div class="m">\[\sqrt8=\sqrt{4\cdot2}=2\sqrt2\]</div><div class="why">8 אינו ריבוע של שלם; \(2\sqrt2\) הוא פעמיים מספר אי-רציונלי – ונשאר אי-רציונלי</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">הראו ש-\(0.1212\ldots\) (ה-12 חוזר) הוא רציונלי.</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(0.1212\ldots=\frac{4}{33}\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[x=0.1212\ldots\]</div><div class="why">נותנים שם</div></div>
+<div class="st"><div class="m">\[100x=12.1212\ldots\]</div><div class="why">המחזור באורך 2 ספרות, אז כופלים ב-100</div></div>
+<div class="st"><div class="m">\[99x=12\]</div><div class="why">מחסרים \(100x-x\): הזנב מתבטל</div></div>
+<div class="st"><div class="m">\[x=\frac{12}{99}\]</div><div class="why">מחלקים ב-99</div></div>
+<div class="st res"><div class="m">\[x=\frac{4}{33}\]</div><div class="why">מצמצמים ב-3</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b2">
+<h3><span class="n">2</span>קטעים על ציר המספרים, איחוד וחיתוך</h3>
+<p>במקום לכתוב "כל המספרים בין ‎−1 ל-2" כותבים <b>קטע</b>. הכלל היחיד שצריך לזכור:</p>
+<div class="callout memo"><span class="tag">לזכור בעל פה</span>
+<p><b>סוגר עגול</b> \((\ )\) = הקצה <b>לא</b> בפנים → בציור: עיגול <b>ריק</b>, ובאי-שוויון: \(\lt\).</p>
+<p><b>סוגר מרובע</b> \([\ ]\) = הקצה <b>כן</b> בפנים → בציור: עיגול <b>מלא</b>, ובאי-שוויון: \(\le\).</p>
+<p>ליד \(\infty\) או \(-\infty\) תמיד סוגר <b>עגול</b> – אינסוף אינו מספר, ולכן אי אפשר "להכיל" אותו.</p>
+</div>
+<div class="tbl"><table class="c">
+<caption>כל סוגי הקטעים (a קטן מ-b)</caption>
+<thead><tr><th>כתיבה כקטע</th><th>כאי-שוויון</th><th>שם</th></tr></thead>
+<tbody>
+<tr><td>\((a,b)\)</td><td>\(a\lt x\lt b\)</td><td>קטע פתוח</td></tr>
+<tr><td>\([a,b]\)</td><td>\(a\le x\le b\)</td><td>קטע סגור</td></tr>
+<tr><td>\([a,b)\)</td><td>\(a\le x\lt b\)</td><td>חצי סגור – חצי פתוח</td></tr>
+<tr><td>\((a,b]\)</td><td>\(a\lt x\le b\)</td><td>חצי פתוח – חצי סגור</td></tr>
+<tr><td>\((a,\infty)\)</td><td>\(x\gt a\)</td><td>קרן ימנית פתוחה</td></tr>
+<tr><td>\([a,\infty)\)</td><td>\(x\ge a\)</td><td>קרן ימנית סגורה</td></tr>
+<tr><td>\((-\infty,a)\)</td><td>\(x\lt a\)</td><td>קרן שמאלית פתוחה</td></tr>
+<tr><td>\((-\infty,a]\)</td><td>\(x\le a\)</td><td>קרן שמאלית סגורה</td></tr>
+<tr><td>\((-\infty,\infty)=\mathbb{R}\)</td><td>כל x</td><td>כל הישר</td></tr>
+</tbody></table></div>
+<figure><svg class="plot nl" viewBox="0 0 380 200" role="img" aria-label="חמישה קטעים על ציר המספרים" xmlns="http://www.w3.org/2000/svg"><line class="pl-axis" x1="12" y1="170" x2="366" y2="170"/><path class="pl-arrow" d="M372 170 l-9 -4.5 v9 z"/><line class="pl-tick" x1="22" y1="166" x2="22" y2="174"/><text class="pl-tl" x="22" y="189" text-anchor="middle">−3</text><line class="pl-tick" x1="63.5" y1="166" x2="63.5" y2="174"/><text class="pl-tl" x="63.5" y="189" text-anchor="middle">−2</text><line class="pl-tick" x1="105" y1="166" x2="105" y2="174"/><text class="pl-tl" x="105" y="189" text-anchor="middle">−1</text><line class="pl-tick" x1="146.5" y1="166" x2="146.5" y2="174"/><text class="pl-tl" x="146.5" y="189" text-anchor="middle">0</text><line class="pl-tick" x1="188" y1="166" x2="188" y2="174"/><text class="pl-tl" x="188" y="189" text-anchor="middle">1</text><line class="pl-tick" x1="229.5" y1="166" x2="229.5" y2="174"/><text class="pl-tl" x="229.5" y="189" text-anchor="middle">2</text><line class="pl-tick" x1="271" y1="166" x2="271" y2="174"/><text class="pl-tl" x="271" y="189" text-anchor="middle">3</text><line class="pl-tick" x1="312.5" y1="166" x2="312.5" y2="174"/><text class="pl-tl" x="312.5" y="189" text-anchor="middle">4</text><line class="pl-tick" x1="354" y1="166" x2="354" y2="174"/><text class="pl-tl" x="354" y="189" text-anchor="middle">5</text><line x1="105" y1="158" x2="105" y2="170" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="229.5" y1="158" x2="229.5" y2="170" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="105" y1="158" x2="229.5" y2="158" style="stroke:var(--c1,#1f5fae)"/><circle class="pl-open" cx="105" cy="158" r="5" style="stroke:var(--c1,#1f5fae);fill:var(--card,#fff)"/><circle class="pl-open" cx="229.5" cy="158" r="5" style="stroke:var(--c1,#1f5fae);fill:var(--card,#fff)"/><text class="pl-lab" x="167.25" y="150" text-anchor="middle" style="fill:var(--c1,#1f5fae);font-size:14px">(−1, 2)</text><line x1="105" y1="128" x2="105" y2="170" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="229.5" y1="128" x2="229.5" y2="170" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="105" y1="128" x2="229.5" y2="128" style="stroke:var(--c1,#1f5fae)"/><circle class="pl-closed" cx="105" cy="128" r="5" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><circle class="pl-closed" cx="229.5" cy="128" r="5" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="167.25" y="120" text-anchor="middle" style="fill:var(--c1,#1f5fae);font-size:14px">[−1, 2]</text><line x1="105" y1="98" x2="105" y2="170" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="229.5" y1="98" x2="229.5" y2="170" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="105" y1="98" x2="229.5" y2="98" style="stroke:var(--c1,#1f5fae)"/><circle class="pl-open" cx="105" cy="98" r="5" style="stroke:var(--c1,#1f5fae);fill:var(--card,#fff)"/><circle class="pl-closed" cx="229.5" cy="98" r="5" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="167.25" y="90" text-anchor="middle" style="fill:var(--c1,#1f5fae);font-size:14px">(−1, 2]</text><line x1="229.5" y1="68" x2="229.5" y2="170" style="stroke:var(--c4,#7a3fb0);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="229.5" y1="68" x2="362" y2="68" style="stroke:var(--c4,#7a3fb0)"/><path d="M370 68 l-10 -6 v12 z" style="fill:var(--c4,#7a3fb0)"/><circle class="pl-open" cx="229.5" cy="68" r="5" style="stroke:var(--c4,#7a3fb0);fill:var(--card,#fff)"/><text class="pl-lab" x="291.75" y="60" text-anchor="middle" style="fill:var(--c4,#7a3fb0);font-size:14px">(2, ∞)</text><line x1="229.5" y1="38" x2="229.5" y2="170" style="stroke:var(--c4,#7a3fb0);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="229.5" y1="38" x2="362" y2="38" style="stroke:var(--c4,#7a3fb0)"/><path d="M370 38 l-10 -6 v12 z" style="fill:var(--c4,#7a3fb0)"/><circle class="pl-closed" cx="229.5" cy="38" r="5" style="fill:var(--c4,#7a3fb0);stroke:var(--c4,#7a3fb0)"/><text class="pl-lab" x="291.75" y="30" text-anchor="middle" style="fill:var(--c4,#7a3fb0);font-size:14px">[2, ∞)</text></svg><figcaption>מלמטה למעלה: \((-1,2)\), \([-1,2]\), \((-1,2]\), \((2,\infty)\), \([2,\infty)\) – אותן דוגמאות כמו בסיכום הקורס. עיגול ריק = הקצה לא בפנים; עיגול מלא = בפנים; חץ = ממשיך לאינסוף.</figcaption></figure>
+
+<h4>איחוד \(\cup\) וחיתוך \(\cap\)</h4>
+<p><b>איחוד</b> (\(\cup\), "או") = מחברים את שני הקטעים: כל מספר שנמצא לפחות באחד מהם. <b>חיתוך</b> (\(\cap\), "וגם") = רק החלק המשותף. כשיש שני תנאים, מציירים כל תנאי בשורה משלו מעל הציר, ואז מסתכלים איפה הם חופפים.</p>
+
+<div class="ex"><header>דוגמה 2.1 · מאי-שוויון לקטע</header><div class="body">
+<p class="q">כתבו כקטעים: (א) \(-3\lt x\le 5\) &nbsp; (ב) \(x\le -1\) או \(x\gt 4\).</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[-3\lt x\]</div><div class="why">‎−3 לא כלול (סימן \(\lt\)) → סוגר עגול משמאל</div></div>
+<div class="st"><div class="m">\[x\le 5\]</div><div class="why">5 כלול (סימן \(\le\)) → סוגר מרובע מימין</div></div>
+<div class="st res"><div class="m">\[x\in(-3,\,5]\]</div><div class="why">מחברים את שני הקצוות</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[x\le -1\ \Rightarrow\ (-\infty,-1]\]</div><div class="why">קרן שמאלית; ‎−1 כלול</div></div>
+<div class="st"><div class="m">\[x\gt 4\ \Rightarrow\ (4,\infty)\]</div><div class="why">קרן ימנית; 4 לא כלול</div></div>
+<div class="st res"><div class="m">\[x\in(-\infty,-1]\cup(4,\infty)\]</div><div class="why">המילה "או" הופכת לאיחוד \(\cup\)</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 2.2 · חיתוך של שני קטעים</header><div class="body">
+<p class="q">מצאו את \([-2,5)\cap(1,8]\).</p>
+<figure><svg class="plot nl" viewBox="0 0 380 140" role="img" aria-label="חיתוך הקטעים" xmlns="http://www.w3.org/2000/svg"><line class="pl-axis" x1="12" y1="110" x2="366" y2="110"/><path class="pl-arrow" d="M372 110 l-9 -4.5 v9 z"/><line class="pl-tick" x1="22" y1="106" x2="22" y2="114"/><text class="pl-tl" x="22" y="129" text-anchor="middle">−4</text><line class="pl-tick" x1="45.71" y1="106" x2="45.71" y2="114"/><text class="pl-tl" x="45.71" y="129" text-anchor="middle">−3</text><line class="pl-tick" x1="69.43" y1="106" x2="69.43" y2="114"/><text class="pl-tl" x="69.43" y="129" text-anchor="middle">−2</text><line class="pl-tick" x1="93.14" y1="106" x2="93.14" y2="114"/><text class="pl-tl" x="93.14" y="129" text-anchor="middle">−1</text><line class="pl-tick" x1="116.86" y1="106" x2="116.86" y2="114"/><text class="pl-tl" x="116.86" y="129" text-anchor="middle">0</text><line class="pl-tick" x1="140.57" y1="106" x2="140.57" y2="114"/><text class="pl-tl" x="140.57" y="129" text-anchor="middle">1</text><line class="pl-tick" x1="164.29" y1="106" x2="164.29" y2="114"/><text class="pl-tl" x="164.29" y="129" text-anchor="middle">2</text><line class="pl-tick" x1="188" y1="106" x2="188" y2="114"/><text class="pl-tl" x="188" y="129" text-anchor="middle">3</text><line class="pl-tick" x1="211.71" y1="106" x2="211.71" y2="114"/><text class="pl-tl" x="211.71" y="129" text-anchor="middle">4</text><line class="pl-tick" x1="235.43" y1="106" x2="235.43" y2="114"/><text class="pl-tl" x="235.43" y="129" text-anchor="middle">5</text><line class="pl-tick" x1="259.14" y1="106" x2="259.14" y2="114"/><text class="pl-tl" x="259.14" y="129" text-anchor="middle">6</text><line class="pl-tick" x1="282.86" y1="106" x2="282.86" y2="114"/><text class="pl-tl" x="282.86" y="129" text-anchor="middle">7</text><line class="pl-tick" x1="306.57" y1="106" x2="306.57" y2="114"/><text class="pl-tl" x="306.57" y="129" text-anchor="middle">8</text><line class="pl-tick" x1="330.29" y1="106" x2="330.29" y2="114"/><text class="pl-tl" x="330.29" y="129" text-anchor="middle">9</text><line class="pl-tick" x1="354" y1="106" x2="354" y2="114"/><text class="pl-tl" x="354" y="129" text-anchor="middle">10</text><line x1="69.43" y1="38" x2="69.43" y2="110" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="235.43" y1="38" x2="235.43" y2="110" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="69.43" y1="38" x2="235.43" y2="38" style="stroke:var(--c1,#1f5fae)"/><circle class="pl-closed" cx="69.43" cy="38" r="5" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><circle class="pl-open" cx="235.43" cy="38" r="5" style="stroke:var(--c1,#1f5fae);fill:var(--card,#fff)"/><text class="pl-lab" x="152.43" y="30" text-anchor="middle" style="fill:var(--c1,#1f5fae);font-size:14px">[−2, 5)</text><line x1="140.57" y1="68" x2="140.57" y2="110" style="stroke:var(--c2,#c0262d);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="306.57" y1="68" x2="306.57" y2="110" style="stroke:var(--c2,#c0262d);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="140.57" y1="68" x2="306.57" y2="68" style="stroke:var(--c2,#c0262d)"/><circle class="pl-open" cx="140.57" cy="68" r="5" style="stroke:var(--c2,#c0262d);fill:var(--card,#fff)"/><circle class="pl-closed" cx="306.57" cy="68" r="5" style="fill:var(--c2,#c0262d);stroke:var(--c2,#c0262d)"/><text class="pl-lab" x="223.57" y="60" text-anchor="middle" style="fill:var(--c2,#c0262d);font-size:14px">(1, 8]</text><line x1="140.57" y1="98" x2="140.57" y2="110" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="235.43" y1="98" x2="235.43" y2="110" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="140.57" y1="98" x2="235.43" y2="98" style="stroke:var(--c3,#2f7d32)"/><circle class="pl-open" cx="140.57" cy="98" r="5" style="stroke:var(--c3,#2f7d32);fill:var(--card,#fff)"/><circle class="pl-open" cx="235.43" cy="98" r="5" style="stroke:var(--c3,#2f7d32);fill:var(--card,#fff)"/><text class="pl-lab" x="188" y="90" text-anchor="middle" style="fill:var(--c3,#2f7d32);font-size:14px">(1, 5)</text></svg><figcaption>שורה עליונה: \([-2,5)\). שורה אמצעית: \((1,8]\). השורה התחתונה (ירוקה) היא החלק שמכוסה בשתי השורות.</figcaption></figure>
+<div class="steps">
+<div class="st"><div class="m">\[[-2,5):\ -2\le x\lt 5\]</div><div class="why">מתרגמים כל קטע לאי-שוויון</div></div>
+<div class="st"><div class="m">\[(1,8]:\ 1\lt x\le 8\]</div><div class="why">אותו דבר לקטע השני: סוגר עגול → \(\lt\), מרובע → \(\le\)</div></div>
+<div class="st"><div class="m">\[x\gt 1\ \text{and}\ x\ge -2\ \Rightarrow\ x\gt 1\]</div><div class="why">קצה שמאלי: לוקחים את הגדול מבין השניים (התנאי המחמיר)</div></div>
+<div class="st"><div class="m">\[x\lt 5\ \text{and}\ x\le 8\ \Rightarrow\ x\lt 5\]</div><div class="why">קצה ימני: לוקחים את הקטן מבין השניים</div></div>
+<div class="st res"><div class="m">\[[-2,5)\cap(1,8]=(1,5)\]</div><div class="why">שני הקצוות לא כלולים</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 2.3 · מערכת של שני תנאים (מהסיכום של הקורס)</header><div class="body">
+<p class="q">פתרו: \(3x-6\lt 0\) <b>וגם</b> \(x^2-49\gt 0\).</p>
+<div class="steps">
+<div class="cap">תנאי 1</div>
+<div class="st"><div class="m">\[3x-6\lt 0\]</div><div class="why">התנאי הראשון כמו שהוא</div></div>
+<div class="st"><div class="m">\[3x\lt 6\]</div><div class="why">מעבירים את ‎−6 לצד ימין (מוסיפים 6 לשני האגפים)</div></div>
+<div class="st"><div class="m">\[x\lt 2\]</div><div class="why">מחלקים ב-3; זה מספר חיובי, אז סימן אי-השוויון לא מתהפך</div></div>
+<div class="cap">תנאי 2</div>
+<div class="st"><div class="m">\[x^2-49\gt 0\]</div><div class="why">התנאי השני כמו שהוא</div></div>
+<div class="st"><div class="m">\[x^2=49\Rightarrow x=\pm 7\]</div><div class="why">מוצאים איפה הביטוי מתאפס</div></div>
+<div class="st"><div class="m">\[x\lt -7\ \text{ or }\ x\gt 7\]</div><div class="why">פרבולה "צוחקת": חיובית מחוץ לשורשים (הסבר מלא בסעיף 9)</div></div>
+<div class="cap">חיתוך</div>
+<div class="st res"><div class="m">\[x\lt -7\]</div><div class="why">מה שנמצא בשתי השורות: רק החלק שמשמאל ל-‎−7</div></div>
+</div>
+<figure><svg class="plot nl" viewBox="0 0 380 140" role="img" aria-label="פתרון מערכת של שני אי-שוויונות" xmlns="http://www.w3.org/2000/svg"><line class="pl-axis" x1="12" y1="110" x2="366" y2="110"/><path class="pl-arrow" d="M372 110 l-9 -4.5 v9 z"/><line class="pl-tick" x1="71.8" y1="106" x2="71.8" y2="114"/><text class="pl-tl" x="71.8" y="129" text-anchor="middle">−7</text><line class="pl-tick" x1="188" y1="106" x2="188" y2="114"/><text class="pl-tl" x="188" y="129" text-anchor="middle">0</text><line class="pl-tick" x1="221.2" y1="106" x2="221.2" y2="114"/><text class="pl-tl" x="221.2" y="129" text-anchor="middle">2</text><line class="pl-tick" x1="304.2" y1="106" x2="304.2" y2="114"/><text class="pl-tl" x="304.2" y="129" text-anchor="middle">7</text><line x1="221.2" y1="38" x2="221.2" y2="110" style="stroke:var(--c2,#c0262d);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="14" y1="38" x2="221.2" y2="38" style="stroke:var(--c2,#c0262d)"/><path d="M6 38 l10 -6 v12 z" style="fill:var(--c2,#c0262d)"/><circle class="pl-open" cx="221.2" cy="38" r="5" style="stroke:var(--c2,#c0262d);fill:var(--card,#fff)"/><text class="pl-lab" x="121.6" y="30" text-anchor="middle" style="fill:var(--c2,#c0262d);font-size:14px">x &lt; 2</text><line x1="71.8" y1="68" x2="71.8" y2="110" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="14" y1="68" x2="71.8" y2="68" style="stroke:var(--c1,#1f5fae)"/><path d="M6 68 l10 -6 v12 z" style="fill:var(--c1,#1f5fae)"/><circle class="pl-open" cx="71.8" cy="68" r="5" style="stroke:var(--c1,#1f5fae);fill:var(--card,#fff)"/><text class="pl-lab" x="46.9" y="60" text-anchor="middle" style="fill:var(--c1,#1f5fae);font-size:14px">x &lt; −7</text><line x1="304.2" y1="68" x2="304.2" y2="110" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="304.2" y1="68" x2="362" y2="68" style="stroke:var(--c1,#1f5fae)"/><path d="M370 68 l-10 -6 v12 z" style="fill:var(--c1,#1f5fae)"/><circle class="pl-open" cx="304.2" cy="68" r="5" style="stroke:var(--c1,#1f5fae);fill:var(--card,#fff)"/><text class="pl-lab" x="329.1" y="60" text-anchor="middle" style="fill:var(--c1,#1f5fae);font-size:14px">x &gt; 7</text><line x1="71.8" y1="98" x2="71.8" y2="110" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="14" y1="98" x2="71.8" y2="98" style="stroke:var(--c3,#2f7d32)"/><path d="M6 98 l10 -6 v12 z" style="fill:var(--c3,#2f7d32)"/><circle class="pl-open" cx="71.8" cy="98" r="5" style="stroke:var(--c3,#2f7d32);fill:var(--card,#fff)"/><text class="pl-lab" x="46.9" y="90" text-anchor="middle" style="fill:var(--c3,#2f7d32);font-size:14px">x &lt; −7</text></svg><figcaption>שורה עליונה (אדום): \(x\lt 2\). שורה אמצעית (כחול): \(x\lt -7\) או \(x\gt 7\). למטה (ירוק): החיתוך – \(x\lt -7\). החלק \(x\gt 7\) נופל כי הוא לא מקיים \(x\lt 2\).</figcaption></figure>
+</div></div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">כתבו כקטע: \(2\le x\lt 7\). האם 7 בפנים?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\([2,7)\); 7 לא בפנים.</p>
+<p>\(\le\) ליד 2 → סוגר מרובע; \(\lt\) ליד 7 → סוגר עגול, ולכן 7 עצמו לא שייך לקטע.</p>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">מצאו את \((-\infty,3)\cap[0,\infty)\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\([0,3)\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[x\lt 3\ \text{ and }\ x\ge 0\]</div><div class="why">מתרגמים את שני הקטעים לתנאים</div></div>
+<div class="st res"><div class="m">\[0\le x\lt 3\ \Rightarrow\ [0,3)\]</div><div class="why">החלק המשותף: מ-0 (כולל) עד 3 (לא כולל)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">מה ההבדל בין \((1,4)\cup(3,6)\) לבין \((1,4)\cap(3,6)\)?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>האיחוד הוא \((1,6)\); החיתוך הוא \((3,4)\).</p>
+<p>באיחוד מכסים כל מה שמכוסה לפחות פעם אחת: מ-1 עד 6. בחיתוך רק מה שמכוסה פעמיים: מ-3 עד 4.</p>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b3">
+<h3><span class="n">3</span>ערך מוחלט</h3>
+<p><b>ערך מוחלט</b> של מספר = המרחק שלו מ-0 על הציר. מרחק אף פעם לא שלילי, ולכן \(|5|=5\) וגם \(|-5|=5\). ההגדרה הפורמלית מופיעה בדף הנוסחאות <span class="sheet">בדף הנוסחאות</span>:</p>
+\[ |x|=\begin{cases} x, &amp; x\ge 0\\ -x, &amp; x\lt 0\end{cases}\qquad\qquad \sqrt{x^2}=|x| \]
+<p>השורה \(-x\) נראית מפחידה, אבל היא בדיוק "מורידים את המינוס": אם \(x=-5\) אז \(-x=-(-5)=5\).</p>
+<p>באופן כללי \(|a-b|\) הוא <b>המרחק בין a ל-b</b> על הציר. למשל \(|x-2|\le 1\) פירושו "x רחוק מ-2 לכל היותר 1".</p>
+<figure class="narrow"><svg class="plot" viewBox="0 0 380 240" role="img" aria-label="גרף הערך המוחלט" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clipc0b5e4bd"><rect x="30" y="16" width="324" height="204"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="218"/><line class="pl-grid" x1="70.5" y1="18" x2="70.5" y2="218"/><line class="pl-grid" x1="111" y1="18" x2="111" y2="218"/><line class="pl-grid" x1="151.5" y1="18" x2="151.5" y2="218"/><line class="pl-grid" x1="192" y1="18" x2="192" y2="218"/><line class="pl-grid" x1="232.5" y1="18" x2="232.5" y2="218"/><line class="pl-grid" x1="273" y1="18" x2="273" y2="218"/><line class="pl-grid" x1="313.5" y1="18" x2="313.5" y2="218"/><line class="pl-grid" x1="354" y1="18" x2="354" y2="218"/><line class="pl-grid" x1="30" y1="218" x2="354" y2="218"/><line class="pl-grid" x1="30" y1="181.64" x2="354" y2="181.64"/><line class="pl-grid" x1="30" y1="145.27" x2="354" y2="145.27"/><line class="pl-grid" x1="30" y1="108.91" x2="354" y2="108.91"/><line class="pl-grid" x1="30" y1="72.55" x2="354" y2="72.55"/><line class="pl-grid" x1="30" y1="36.18" x2="354" y2="36.18"/></g><g clip-path="url(#clipc0b5e4bd)"><path class="pl-curve" d="M30 36.2 L192 181.6 L354 36.2" style="stroke:var(--c1,#1f5fae)"/></g><line class="pl-axis" x1="24" y1="181.64" x2="362" y2="181.64"/><path class="pl-arrow" d="M368 181.64 l-9 -4.5 v9 z"/><line class="pl-axis" x1="192" y1="224" x2="192" y2="10"/><path class="pl-arrow" d="M192 4 l-4.5 9 h9 z"/><text class="pl-al" x="366" y="199.64" text-anchor="end">x</text><text class="pl-al" x="200" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="177.64" x2="30" y2="185.64"/><text class="pl-tl" x="30" y="198.64" text-anchor="middle">−4</text><line class="pl-tick" x1="70.5" y1="177.64" x2="70.5" y2="185.64"/><text class="pl-tl" x="70.5" y="198.64" text-anchor="middle">−3</text><line class="pl-tick" x1="111" y1="177.64" x2="111" y2="185.64"/><text class="pl-tl" x="111" y="198.64" text-anchor="middle">−2</text><line class="pl-tick" x1="151.5" y1="177.64" x2="151.5" y2="185.64"/><text class="pl-tl" x="151.5" y="198.64" text-anchor="middle">−1</text><line class="pl-tick" x1="192" y1="177.64" x2="192" y2="185.64"/><text class="pl-tl" x="187" y="198.64" text-anchor="middle">0</text><line class="pl-tick" x1="232.5" y1="177.64" x2="232.5" y2="185.64"/><text class="pl-tl" x="232.5" y="198.64" text-anchor="middle">1</text><line class="pl-tick" x1="273" y1="177.64" x2="273" y2="185.64"/><text class="pl-tl" x="273" y="198.64" text-anchor="middle">2</text><line class="pl-tick" x1="313.5" y1="177.64" x2="313.5" y2="185.64"/><text class="pl-tl" x="313.5" y="198.64" text-anchor="middle">3</text><line class="pl-tick" x1="354" y1="177.64" x2="354" y2="185.64"/><text class="pl-tl" x="354" y="198.64" text-anchor="middle">4</text><line class="pl-tick" x1="188" y1="218" x2="196" y2="218"/><text class="pl-tl" x="185" y="222.5" text-anchor="end">−1</text><line class="pl-tick" x1="188" y1="145.27" x2="196" y2="145.27"/><text class="pl-tl" x="185" y="149.77" text-anchor="end">1</text><line class="pl-tick" x1="188" y1="108.91" x2="196" y2="108.91"/><text class="pl-tl" x="185" y="113.41" text-anchor="end">2</text><line class="pl-tick" x1="188" y1="72.55" x2="196" y2="72.55"/><text class="pl-tl" x="185" y="77.05" text-anchor="end">3</text><line class="pl-tick" x1="188" y1="36.18" x2="196" y2="36.18"/><text class="pl-tl" x="185" y="40.68" text-anchor="end">4</text><text class="pl-lab" x="285.15" y="58" text-anchor="end" style="fill:var(--c1,#1f5fae)">y = |x|</text></svg><figcaption>הגרף של \(y=|x|\): צורת V. משמאל ל-0 הוא הישר \(y=-x\), מימין הוא \(y=x\).</figcaption></figure>
+<div class="callout memo"><span class="tag">לזכור בעל פה</span>
+<p>לכל מספר חיובי \(a\):</p>
+<p>\(|x|=a\ \Leftrightarrow\ x=a\) או \(x=-a\)</p>
+<p>\(|x|\lt a\ \Leftrightarrow\ -a\lt x\lt a\) &nbsp;("קרוב ל-0": קטע אחד)</p>
+<p>\(|x|\gt a\ \Leftrightarrow\ x\lt -a\) או \(x\gt a\) &nbsp;("רחוק מ-0": שתי קרניים)</p>
+</div>
+
+<div class="ex"><header>דוגמה 3.1 · אי-שוויון "קטן מ-"</header><div class="body">
+<p class="q">פתרו: \(|x-2|\le 1\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[-1\le x-2\le 1\]</div><div class="why">הכלל \(|t|\le a\Leftrightarrow -a\le t\le a\), כאשר \(t=x-2\)</div></div>
+<div class="st"><div class="m">\[-1+2\le x\le 1+2\]</div><div class="why">מוסיפים 2 לכל שלושת החלקים</div></div>
+<div class="st res"><div class="m">\[1\le x\le 3\ \Rightarrow\ x\in[1,3]\]</div><div class="why">כל המספרים שרחוקים מ-2 לכל היותר 1</div></div>
+</div>
+<svg class="plot nl" viewBox="0 0 380 78" role="img" aria-label="הקטע מ-1 עד 3" xmlns="http://www.w3.org/2000/svg"><line class="pl-axis" x1="12" y1="48" x2="366" y2="48"/><path class="pl-arrow" d="M372 48 l-9 -4.5 v9 z"/><line class="pl-tick" x1="22" y1="44" x2="22" y2="52"/><text class="pl-tl" x="22" y="67" text-anchor="middle">−1</text><line class="pl-tick" x1="77.33" y1="44" x2="77.33" y2="52"/><text class="pl-tl" x="77.33" y="67" text-anchor="middle">0</text><line class="pl-tick" x1="132.67" y1="44" x2="132.67" y2="52"/><text class="pl-tl" x="132.67" y="67" text-anchor="middle">1</text><line class="pl-tick" x1="188" y1="44" x2="188" y2="52"/><text class="pl-tl" x="188" y="67" text-anchor="middle">2</text><line class="pl-tick" x1="243.33" y1="44" x2="243.33" y2="52"/><text class="pl-tl" x="243.33" y="67" text-anchor="middle">3</text><line class="pl-tick" x1="298.67" y1="44" x2="298.67" y2="52"/><text class="pl-tl" x="298.67" y="67" text-anchor="middle">4</text><line class="pl-tick" x1="354" y1="44" x2="354" y2="52"/><text class="pl-tl" x="354" y="67" text-anchor="middle">5</text><line x1="132.67" y1="36" x2="132.67" y2="48" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="243.33" y1="36" x2="243.33" y2="48" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="132.67" y1="36" x2="243.33" y2="36" style="stroke:var(--c3,#2f7d32)"/><circle class="pl-closed" cx="132.67" cy="36" r="5" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/><circle class="pl-closed" cx="243.33" cy="36" r="5" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/><text class="pl-lab" x="188" y="28" text-anchor="middle" style="fill:var(--c3,#2f7d32);font-size:14px">1 ≤ x ≤ 3</text><circle class="pl-closed" cx="188" cy="48" r="5" style="fill:var(--ink-3,#7b808a);stroke:var(--ink-3,#7b808a)"/></svg>
+</div></div>
+
+<div class="ex"><header>דוגמה 3.2 · אי-שוויון "גדול מ-"</header><div class="body">
+<p class="q">פתרו: \(|2x+1|\gt 3\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[2x+1\lt -3\quad\text{or}\quad 2x+1\gt 3\]</div><div class="why">הכלל \(|t|\gt a\Leftrightarrow t\lt -a\) או \(t\gt a\)</div></div>
+<div class="st"><div class="m">\[2x\lt -4\quad\text{or}\quad 2x\gt 2\]</div><div class="why">מחסירים 1 בכל אחד מהשניים</div></div>
+<div class="st"><div class="m">\[x\lt -2\quad\text{or}\quad x\gt 1\]</div><div class="why">מחלקים ב-2 (חיובי – הסימן לא מתהפך)</div></div>
+<div class="st res"><div class="m">\[x\in(-\infty,-2)\cup(1,\infty)\]</div><div class="why">"או" = איחוד</div></div>
+</div>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודת</span>
+<p>\(\sqrt{x^2}\) <b>אינו</b> \(x\) אלא \(|x|\). בדקו עם \(x=-3\): \(\sqrt{(-3)^2}=\sqrt9=3\ne -3\). השורש תמיד מחזיר מספר לא-שלילי.</p>
+<p>ו-\(|x|=-2\) <b>אין פתרון</b>: מרחק לא יכול להיות שלילי.</p>
+</div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">פתרו: \(|x+1|\lt 2\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(-3\lt x\lt 1\), כלומר \(x\in(-3,1)\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[-2\lt x+1\lt 2\]</div><div class="why">\(|t|\lt a\Leftrightarrow -a\lt t\lt a\)</div></div>
+<div class="st res"><div class="m">\[-3\lt x\lt 1\]</div><div class="why">מחסירים 1 מכל שלושת החלקים</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">חשבו: \(\sqrt{(-4)^2}\) ו-\(|3-\pi|\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(4\) ו-\(\pi-3\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[\sqrt{(-4)^2}=\sqrt{16}=4\]</div><div class="why">או ישר: \(\sqrt{x^2}=|x|=|-4|=4\)</div></div>
+<div class="st"><div class="m">\[3-\pi\lt 0\]</div><div class="why">כי \(\pi\approx3.14\gt 3\)</div></div>
+<div class="st res"><div class="m">\[|3-\pi|=-(3-\pi)=\pi-3\]</div><div class="why">לפי ההגדרה: למספר שלילי מוסיפים מינוס</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">פתרו: \(|x|\ge 5\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x\le -5\) או \(x\ge 5\), כלומר \((-\infty,-5]\cup[5,\infty)\).</p>
+<p>"רחוק מ-0 לפחות 5" – שתי קרניים. הסימן \(\ge\) אומר שגם ‎±5 עצמם בפנים, ולכן סוגריים מרובעים.</p>
+</div></details></div>
+</div>
+</section>
+
+</div></main>
+</div>
+
+<!-- ============================ PART B: ALGEBRA ============================ -->
+<div data-part="basics" id="algebra">
+<div class="part-head">
+  <div class="d">חלק ב'</div>
+  <h2>אלגברה</h2>
+  <p>כל הכלים לחישוב: חזקות, שורשים, לוגריתמים, פירוק לגורמים, שברים, משוואות ואי-שוויונות. בגבולות (החלק הגדול של המבחן) משתמשים בכל אלה כל הזמן – בעיקר בפירוק לגורמים ובצמצום שברים.</p>
+  <nav class="toc" aria-label="תוכן חלק ב'">
+    <a href="#b4">חזקות ושורשים</a><a href="#b5">מעריכים ולוגריתמים</a><a href="#b6">כפל מקוצר ופירוק</a><a href="#b7">שברים אלגבריים</a><a href="#b8">משוואות</a><a href="#b9">אי-שוויונות וטבלת סימנים</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<section class="topic" id="b4">
+<h3><span class="n">4</span>חזקות ושורשים</h3>
+<p>\(a^n\) (קוראים: "a בחזקת n") = כפל של a בעצמו n פעמים: \(2^3=2\cdot2\cdot2=8\). המספר a נקרא <b>בסיס</b>, ו-n נקרא <b>מעריך</b>.</p>
+<p>\(\sqrt[n]{a}\) ("שורש n-י של a") הוא המספר שאם מעלים אותו בחזקת n מקבלים a: \(\sqrt[3]{8}=2\) כי \(2^3=8\). כשלא כתוב n, הכוונה לשורש ריבועי: \(\sqrt{a}=\sqrt[2]{a}\).</p>
+
+<h4>חוקי החזקות והשורשים <span class="sheet">בדף הנוסחאות</span></h4>
+<div class="compare">
+<div><h5>חוקי חזקה</h5>
+\[a^n\cdot a^m=a^{n+m}\]
+\[\frac{a^n}{a^m}=a^{n-m}\]
+\[(a^n)^m=a^{nm}\]
+\[(ab)^n=a^nb^n\qquad \left(\frac ab\right)^n=\frac{a^n}{b^n}\]
+</div>
+<div><h5>חוקי שורש</h5>
+\[\sqrt[n]{ab}=\sqrt[n]{a}\cdot\sqrt[n]{b}\]
+\[\sqrt[n]{\frac ab}=\frac{\sqrt[n]{a}}{\sqrt[n]{b}}\]
+\[\left(\sqrt[n]{a}\right)^n=a\]
+</div>
+<div><h5>הגדרות</h5>
+\[a^{-n}=\frac1{a^n}\]
+\[a^{\frac mn}=\sqrt[n]{a^m}\]
+<p>מעריך שלילי = "אחד חלקי"; מעריך שבר = שורש.</p>
+</div>
+</div>
+<div class="callout memo"><span class="tag">לזכור בעל פה – לא בדף</span>
+<p>\(a^0=1\) לכל \(a\ne0\) (למשל \(7^0=1\), \(\pi^0=1\)). &nbsp; \(a^1=a\).</p>
+<p>\(\sqrt{a}\ge 0\) תמיד: \(\sqrt9=3\) ולא ‎−3.</p>
+<p>שורש <b>זוגי</b> (כמו \(\sqrt{\ }\) או \(\sqrt[4]{\ }\)) של מספר שלילי <b>לא מוגדר</b>: \(\sqrt{-4}\) לא קיים. שורש <b>אי-זוגי</b> של שלילי מותר: \(\sqrt[3]{-8}=-2\).</p>
+<p>\(\sqrt{x}=x^{1/2}\), &nbsp; \(\frac1{\sqrt x}=x^{-1/2}\), &nbsp; \(\frac1x=x^{-1}\) – כדאי לזהות אותם מיד.</p>
+</div>
+
+<div class="ex"><header>דוגמה 4.1 · חישוב עם חוקי חזקה</header><div class="body">
+<p class="q">חשבו: \(\dfrac{2^3\cdot2^5}{2^6}\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[2^3\cdot2^5=2^{3+5}=2^8\]</div><div class="why">כפל חזקות עם אותו בסיס: מחברים מעריכים</div></div>
+<div class="st"><div class="m">\[\frac{2^8}{2^6}=2^{8-6}\]</div><div class="why">חילוק חזקות עם אותו בסיס: מחסרים מעריכים</div></div>
+<div class="st res"><div class="m">\[2^2=4\]</div><div class="why">\(2\cdot2=4\)</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 4.2 · מעריך שבר ומעריך שלילי</header><div class="body">
+<p class="q">חשבו: (א) \(8^{2/3}\) &nbsp; (ב) \(27^{-1/3}\).</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[8^{\frac23}=\sqrt[3]{8^2}\]</div><div class="why">ההגדרה \(a^{m/n}=\sqrt[n]{a^m}\)</div></div>
+<div class="st"><div class="m">\[=\left(\sqrt[3]{8}\right)^2\]</div><div class="why">אפשר להוציא שורש קודם ולהעלות בריבוע אחר כך – קל יותר</div></div>
+<div class="st"><div class="m">\[=2^2\]</div><div class="why">\(\sqrt[3]8=2\) כי \(2^3=8\)</div></div>
+<div class="st res"><div class="m">\[=4\]</div><div class="why">\(2\cdot2=4\)</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[27^{-\frac13}=\frac{1}{27^{\frac13}}\]</div><div class="why">מעריך שלילי: \(a^{-n}=\frac1{a^n}\)</div></div>
+<div class="st"><div class="m">\[=\frac1{\sqrt[3]{27}}\]</div><div class="why">מעריך \(\frac13\) = שורש שלישי</div></div>
+<div class="st res"><div class="m">\[=\frac13\]</div><div class="why">\(3^3=27\)</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 4.3 · לכתוב כחזקה אחת (שימושי מאוד בגבולות)</header><div class="body">
+<p class="q">פשטו: (א) \(x\sqrt x\) &nbsp; (ב) \(\dfrac{(x^2)^3}{x^4}\) &nbsp; (ג) \(\sqrt{50}\).</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[x\sqrt x=x^1\cdot x^{\frac12}\]</div><div class="why">כותבים את השורש כחזקה \(\frac12\)</div></div>
+<div class="st res"><div class="m">\[=x^{1+\frac12}=x^{\frac32}\]</div><div class="why">מחברים מעריכים</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[(x^2)^3=x^{2\cdot3}=x^6\]</div><div class="why">חזקה של חזקה: כופלים מעריכים</div></div>
+<div class="st res"><div class="m">\[\frac{x^6}{x^4}=x^{6-4}=x^2\]</div><div class="why">חילוק: מחסרים מעריכים (בתנאי \(x\ne0\))</div></div>
+<div class="cap">(ג)</div>
+<div class="st"><div class="m">\[\sqrt{50}=\sqrt{25\cdot2}\]</div><div class="why">מחפשים בתוך 50 גורם שהוא ריבוע שלם</div></div>
+<div class="st"><div class="m">\[=\sqrt{25}\cdot\sqrt2\]</div><div class="why">\(\sqrt{ab}=\sqrt a\sqrt b\)</div></div>
+<div class="st res"><div class="m">\[=5\sqrt2\]</div><div class="why">\(\sqrt{25}=5\); את \(\sqrt2\) כבר אי אפשר לפשט</div></div>
+</div>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \((a+b)^2=a^2+b^2\). &nbsp; <span class="right">✓</span> \((a+b)^2=a^2+2ab+b^2\) (כפל מקוצר, סעיף 6).</p>
+<p><span class="wrong">✗</span> \(\sqrt{a+b}=\sqrt a+\sqrt b\). בדקו: \(\sqrt{9+16}=\sqrt{25}=5\), אבל \(\sqrt9+\sqrt{16}=7\). השורש מתפרק רק על <b>כפל</b> וחילוק, לא על חיבור.</p>
+<p><span class="wrong">✗</span> \(-2^2=4\). &nbsp; <span class="right">✓</span> \(-2^2=-(2^2)=-4\), ואילו \((-2)^2=4\). החזקה "תופסת" רק את מה שצמוד אליה.</p>
+</div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">חשבו: \(16^{3/4}\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(8\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[16^{\frac34}=\left(\sqrt[4]{16}\right)^3\]</div><div class="why">מעריך שבר: המכנה הוא השורש, המונה הוא החזקה</div></div>
+<div class="st"><div class="m">\[=2^3\]</div><div class="why">\(\sqrt[4]{16}=2\) כי \(2^4=16\)</div></div>
+<div class="st res"><div class="m">\[=8\]</div><div class="why">\(2\cdot2\cdot2=8\)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">כתבו כחזקה אחת של x: \(\dfrac{1}{x^2\sqrt x}\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x^{-5/2}\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2\sqrt x=x^2\cdot x^{\frac12}=x^{\frac52}\]</div><div class="why">מחברים מעריכים \(2+\frac12=\frac52\)</div></div>
+<div class="st res"><div class="m">\[\frac1{x^{5/2}}=x^{-\frac52}\]</div><div class="why">"אחד חלקי" = מעריך שלילי</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">האם \(\sqrt{x^2+9}=x+3\)?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>לא.</p>
+<p>שורש לא מתפרק על חיבור. למשל ב-\(x=4\): \(\sqrt{16+9}=5\), אבל \(4+3=7\).</p>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b5">
+<h3><span class="n">5</span>מעריכים ולוגריתמים – ומה זה <span class="li">ln</span></h3>
+<p><b>לוגריתם עונה על השאלה: "באיזו חזקה?"</b>. \(\log_2 8\) שואל: "2 בחזקת כמה נותן 8?" – התשובה 3. זו ההגדרה, והיא בדף הנוסחאות <span class="sheet">בדף הנוסחאות</span>:</p>
+\[\log_a b=x\quad\Longleftrightarrow\quad a^x=b\qquad (a\gt 0,\ a\ne 1,\ b\gt 0)\]
+<p>המספר \(a\) הוא <b>הבסיס</b>. שני בסיסים מקבלים שם משלהם:</p>
+<dl class="kv">
+<dt>\(\log b\) או \(\lg b\)</dt><dd>לוגריתם עשרוני, בסיס 10: \(\log 1000=3\).</dd>
+<dt>\(\ln b\)</dt><dd><b>לוגריתם טבעי</b>, בסיס \(e\): \(\ln b=\log_e b\). זה הלוגריתם של הקורס הזה. <span class="nosheet">לזכור בעל פה</span></dd>
+<dt>\(e\approx 2.718\)</dt><dd>מספר אי-רציונלי מיוחד (כמו \(\pi\)). בסיכום הקורס הוא מוגדר כגבול: \(\left(1+\frac1n\right)^n\) מתקרב ל-\(e\) כש-n גדל. נפגוש את זה שוב בגבולות המפורסמים.</dd>
+</dl>
+<figure class="pair">
+<div><svg class="plot" viewBox="0 0 300 240" role="img" aria-label="גרפים של 2 בחזקת x ושל חצי בחזקת x" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clipdcf88174"><rect x="30" y="16" width="244" height="204"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="218"/><line class="pl-grid" x1="70.67" y1="18" x2="70.67" y2="218"/><line class="pl-grid" x1="111.33" y1="18" x2="111.33" y2="218"/><line class="pl-grid" x1="152" y1="18" x2="152" y2="218"/><line class="pl-grid" x1="192.67" y1="18" x2="192.67" y2="218"/><line class="pl-grid" x1="233.33" y1="18" x2="233.33" y2="218"/><line class="pl-grid" x1="274" y1="18" x2="274" y2="218"/><line class="pl-grid" x1="30" y1="190.41" x2="274" y2="190.41"/><line class="pl-grid" x1="30" y1="155.93" x2="274" y2="155.93"/><line class="pl-grid" x1="30" y1="121.45" x2="274" y2="121.45"/><line class="pl-grid" x1="30" y1="86.97" x2="274" y2="86.97"/><line class="pl-grid" x1="30" y1="52.48" x2="274" y2="52.48"/><line class="pl-grid" x1="30" y1="18" x2="274" y2="18"/></g><g clip-path="url(#clipdcf88174)"><path class="pl-curve" d="M30 186.1 L59.6 183.3 L84.7 179.5 L107 174.4 L126.6 168.1 L135.6 164.3 L144.3 160.2 L152.7 155.5 L160.7 150.4 L168.4 144.8 L175.7 138.8 L182.7 132.2 L189.3 125.3 L195.9 117.5 L202.5 108.8 L208.8 99.6 L214.7 89.9 L225.9 68.9 L236.7 44.3 L246.8 16.9 L256.2 -13.3 L265.3 -47.4 L274 -85.4" style="stroke:var(--c1,#1f5fae)"/><path class="pl-curve" d="M30 -85.4 L38.7 -47.4 L47.8 -13.3 L57.2 16.9 L67.3 44.3 L78.1 68.9 L89.3 89.9 L95.2 99.6 L101.5 108.8 L108.1 117.5 L114.7 125.3 L121.3 132.2 L128.3 138.8 L135.6 144.8 L143.3 150.4 L151.3 155.5 L159.7 160.2 L168.4 164.3 L177.4 168.1 L197 174.4 L219.3 179.5 L244.4 183.3 L274 186.1" style="stroke:var(--c2,#c0262d)"/></g><line class="pl-axis" x1="24" y1="190.41" x2="282" y2="190.41"/><path class="pl-arrow" d="M288 190.41 l-9 -4.5 v9 z"/><line class="pl-axis" x1="152" y1="224" x2="152" y2="10"/><path class="pl-arrow" d="M152 4 l-4.5 9 h9 z"/><text class="pl-al" x="286" y="208.41" text-anchor="end">x</text><text class="pl-al" x="160" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="186.41" x2="30" y2="194.41"/><text class="pl-tl" x="30" y="207.41" text-anchor="middle">−3</text><line class="pl-tick" x1="70.67" y1="186.41" x2="70.67" y2="194.41"/><text class="pl-tl" x="70.67" y="207.41" text-anchor="middle">−2</text><line class="pl-tick" x1="111.33" y1="186.41" x2="111.33" y2="194.41"/><text class="pl-tl" x="111.33" y="207.41" text-anchor="middle">−1</text><line class="pl-tick" x1="152" y1="186.41" x2="152" y2="194.41"/><text class="pl-tl" x="147" y="207.41" text-anchor="middle">0</text><line class="pl-tick" x1="192.67" y1="186.41" x2="192.67" y2="194.41"/><text class="pl-tl" x="192.67" y="207.41" text-anchor="middle">1</text><line class="pl-tick" x1="233.33" y1="186.41" x2="233.33" y2="194.41"/><text class="pl-tl" x="233.33" y="207.41" text-anchor="middle">2</text><line class="pl-tick" x1="274" y1="186.41" x2="274" y2="194.41"/><text class="pl-tl" x="274" y="207.41" text-anchor="middle">3</text><line class="pl-tick" x1="148" y1="155.93" x2="156" y2="155.93"/><text class="pl-tl" x="145" y="160.43" text-anchor="end">1</text><line class="pl-tick" x1="148" y1="121.45" x2="156" y2="121.45"/><text class="pl-tl" x="145" y="125.95" text-anchor="end">2</text><line class="pl-tick" x1="148" y1="86.97" x2="156" y2="86.97"/><text class="pl-tl" x="145" y="91.47" text-anchor="end">3</text><line class="pl-tick" x1="148" y1="52.48" x2="156" y2="52.48"/><text class="pl-tl" x="145" y="56.98" text-anchor="end">4</text><line class="pl-tick" x1="148" y1="18" x2="156" y2="18"/><text class="pl-tl" x="145" y="22.5" text-anchor="end">5</text><text class="pl-lab" x="221.13" y="38.69" text-anchor="end" style="fill:var(--c1,#1f5fae)">y = 2ˣ</text><text class="pl-lab" x="82.87" y="38.69" text-anchor="start" style="fill:var(--c2,#c0262d)">y = (½)ˣ</text><circle class="pl-closed" cx="152" cy="155.93" r="4.6" style="fill:var(--ink,#1b1d22);stroke:var(--ink,#1b1d22)"/></svg><div class="sub">\(a^x\): \(a\gt1\) עולה, \(0\lt a\lt1\) יורדת</div></div>
+<div><svg class="plot" viewBox="0 0 300 240" role="img" aria-label="גרפים של e בחזקת x ושל ln x" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clipf964250c"><rect x="30" y="16" width="244" height="204"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="218"/><line class="pl-grid" x1="60.5" y1="18" x2="60.5" y2="218"/><line class="pl-grid" x1="91" y1="18" x2="91" y2="218"/><line class="pl-grid" x1="121.5" y1="18" x2="121.5" y2="218"/><line class="pl-grid" x1="152" y1="18" x2="152" y2="218"/><line class="pl-grid" x1="182.5" y1="18" x2="182.5" y2="218"/><line class="pl-grid" x1="213" y1="18" x2="213" y2="218"/><line class="pl-grid" x1="243.5" y1="18" x2="243.5" y2="218"/><line class="pl-grid" x1="274" y1="18" x2="274" y2="218"/><line class="pl-grid" x1="30" y1="218" x2="274" y2="218"/><line class="pl-grid" x1="30" y1="193" x2="274" y2="193"/><line class="pl-grid" x1="30" y1="168" x2="274" y2="168"/><line class="pl-grid" x1="30" y1="143" x2="274" y2="143"/><line class="pl-grid" x1="30" y1="118" x2="274" y2="118"/><line class="pl-grid" x1="30" y1="93" x2="274" y2="93"/><line class="pl-grid" x1="30" y1="68" x2="274" y2="68"/><line class="pl-grid" x1="30" y1="43" x2="274" y2="43"/><line class="pl-grid" x1="30" y1="18" x2="274" y2="18"/></g><g clip-path="url(#clipf964250c)"><path class="pl-curve" d="M30 218 L274 18" style="stroke:var(--ink-3,#7b808a);stroke-width:1.5;stroke-dasharray:7 6"/><path class="pl-curve" d="M30 141.8 L52 140.4 L69.7 138.4 L84.4 135.6 L97.3 131.7 L108.8 126.5 L118.9 120.1 L127.9 112.1 L136.3 102.4 L141.9 94.2 L147.1 85.1 L152 75 L156.5 64.2 L161.1 51.5 L165.2 38.1 L169.4 22.7 L173.3 6.5 L180.6 -30.5 L187.6 -75 L193.8 -124.8 L199.8 -182 L274 -182" style="stroke:var(--c1,#1f5fae)"/><path class="pl-curve" d="M121.7 275.5 L122 245.7 L122.7 223.9 L124.1 204.6 L125.8 191.8 L128.6 179.4 L132.5 168.6 L137.3 159.4 L143.6 151 L152 143 L162.1 135.9 L174.3 129.3 L188.9 123.2 L206 117.5 L225.9 112.2 L248.6 107.3 L274 102.8" style="stroke:var(--c2,#c0262d)"/></g><line class="pl-axis" x1="24" y1="143" x2="282" y2="143"/><path class="pl-arrow" d="M288 143 l-9 -4.5 v9 z"/><line class="pl-axis" x1="121.5" y1="224" x2="121.5" y2="10"/><path class="pl-arrow" d="M121.5 4 l-4.5 9 h9 z"/><text class="pl-al" x="286" y="161" text-anchor="end">x</text><text class="pl-al" x="129.5" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="139" x2="30" y2="147"/><text class="pl-tl" x="30" y="160" text-anchor="middle">−3</text><line class="pl-tick" x1="60.5" y1="139" x2="60.5" y2="147"/><text class="pl-tl" x="60.5" y="160" text-anchor="middle">−2</text><line class="pl-tick" x1="91" y1="139" x2="91" y2="147"/><text class="pl-tl" x="91" y="160" text-anchor="middle">−1</text><line class="pl-tick" x1="121.5" y1="139" x2="121.5" y2="147"/><text class="pl-tl" x="116.5" y="160" text-anchor="middle">0</text><line class="pl-tick" x1="152" y1="139" x2="152" y2="147"/><text class="pl-tl" x="152" y="160" text-anchor="middle">1</text><line class="pl-tick" x1="182.5" y1="139" x2="182.5" y2="147"/><text class="pl-tl" x="182.5" y="160" text-anchor="middle">2</text><line class="pl-tick" x1="213" y1="139" x2="213" y2="147"/><text class="pl-tl" x="213" y="160" text-anchor="middle">3</text><line class="pl-tick" x1="243.5" y1="139" x2="243.5" y2="147"/><text class="pl-tl" x="243.5" y="160" text-anchor="middle">4</text><line class="pl-tick" x1="274" y1="139" x2="274" y2="147"/><text class="pl-tl" x="274" y="160" text-anchor="middle">5</text><line class="pl-tick" x1="117.5" y1="218" x2="125.5" y2="218"/><text class="pl-tl" x="114.5" y="222.5" text-anchor="end">−3</text><line class="pl-tick" x1="117.5" y1="193" x2="125.5" y2="193"/><text class="pl-tl" x="114.5" y="197.5" text-anchor="end">−2</text><line class="pl-tick" x1="117.5" y1="168" x2="125.5" y2="168"/><text class="pl-tl" x="114.5" y="172.5" text-anchor="end">−1</text><line class="pl-tick" x1="117.5" y1="118" x2="125.5" y2="118"/><text class="pl-tl" x="114.5" y="122.5" text-anchor="end">1</text><line class="pl-tick" x1="117.5" y1="93" x2="125.5" y2="93"/><text class="pl-tl" x="114.5" y="97.5" text-anchor="end">2</text><line class="pl-tick" x1="117.5" y1="68" x2="125.5" y2="68"/><text class="pl-tl" x="114.5" y="72.5" text-anchor="end">3</text><line class="pl-tick" x1="117.5" y1="43" x2="125.5" y2="43"/><text class="pl-tl" x="114.5" y="47.5" text-anchor="end">4</text><line class="pl-tick" x1="117.5" y1="18" x2="125.5" y2="18"/><text class="pl-tl" x="114.5" y="22.5" text-anchor="end">5</text><text class="pl-lab" x="231.3" y="33" text-anchor="end" style="fill:var(--ink-3,#7b808a)">y = x</text><text class="pl-lab" x="148.95" y="35.5" text-anchor="end" style="fill:var(--c1,#1f5fae)">y = eˣ</text><text class="pl-lab" x="270.95" y="95.5" text-anchor="end" style="fill:var(--c2,#c0262d)">y = ln x</text><circle class="pl-closed" cx="121.5" cy="118" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><circle class="pl-closed" cx="152" cy="143" r="4.6" style="fill:var(--c2,#c0262d);stroke:var(--c2,#c0262d)"/></svg><div class="sub">\(e^x\) ו-\(\ln x\): תמונת ראי סביב \(y=x\)</div></div>
+<figcaption>שני הגרפים מופיעים גם בדף הנוסחאות. שימו לב: \(a^x\) תמיד <b>חיובית</b> ועוברת ב-\((0,1)\); \(\ln x\) מוגדרת רק ל-\(x\gt0\) ועוברת ב-\((1,0)\).</figcaption>
+</figure>
+
+<h4>חוקי הלוגריתמים <span class="sheet">בדף הנוסחאות</span></h4>
+\[\log_m(ab)=\log_m a+\log_m b\qquad \log_m\frac ab=\log_m a-\log_m b\]
+\[\log_m a^k=k\log_m a\qquad \log_a b=\frac{\log_m b}{\log_m a}\]
+<p>הנוסחה האחרונה נקראת <b>מעבר בסיס</b>: היא מאפשרת לכתוב כל לוגריתם בעזרת בסיס אחר \(m\) שנוח לכם (למשל \(\log_2 5=\frac{\ln5}{\ln2}\)).</p>
+<div class="callout memo"><span class="tag">לזכור בעל פה – לא בדף (אבל נובע מההגדרה)</span>
+<p>\(\log_a 1=0\) &nbsp;(כי \(a^0=1\)) &nbsp;→ &nbsp;\(\ln1=0\)</p>
+<p>\(\log_a a=1\) &nbsp;(כי \(a^1=a\)) &nbsp;→ &nbsp;\(\ln e=1\)</p>
+<p>\(\ln(e^x)=x\) &nbsp;וגם&nbsp; \(e^{\ln x}=x\) (ל-\(x\gt0\)): \(\ln\) ו-\(e^{\square}\) "מבטלים" זה את זה.</p>
+<p>לוגריתם מוגדר <b>רק למספרים חיוביים</b>: \(\ln 0\) ו-\(\ln(-3)\) לא קיימים. ו-\(e^x\gt 0\) תמיד.</p>
+</div>
+
+<div class="ex"><header>דוגמה 5.1 · לחשב לוגריתם לפי ההגדרה</header><div class="body">
+<p class="q">חשבו: (א) \(\log_2 8\) &nbsp; (ב) \(\log_3\frac19\) &nbsp; (ג) \(\ln e^5\).</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[\log_2 8=x\ \Leftrightarrow\ 2^x=8\]</div><div class="why">ההגדרה: "2 בחזקת כמה נותן 8?"</div></div>
+<div class="st"><div class="m">\[2^x=2^3\]</div><div class="why">כותבים את 8 כחזקה של 2</div></div>
+<div class="st res"><div class="m">\[x=3\]</div><div class="why">אותו בסיס – המעריכים שווים</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[3^x=\frac19\]</div><div class="why">ההגדרה</div></div>
+<div class="st"><div class="m">\[3^x=\frac1{3^2}=3^{-2}\]</div><div class="why">\(9=3^2\), ו"אחד חלקי" = מעריך שלילי</div></div>
+<div class="st res"><div class="m">\[x=-2\]</div><div class="why">אותו בסיס → המעריכים שווים</div></div>
+<div class="cap">(ג)</div>
+<div class="st"><div class="m">\[\ln e^5=5\ln e\]</div><div class="why">חוק \(\log_m a^k=k\log_m a\)</div></div>
+<div class="st res"><div class="m">\[=5\cdot1=5\]</div><div class="why">\(\ln e=1\)</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 5.2 · משוואות עם e ו-ln</header><div class="body">
+<p class="q">פתרו: (א) \(e^x=7\) &nbsp; (ב) \(\ln x=2\) &nbsp; (ג) \(2^{x+1}=8\).</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[\ln(e^x)=\ln 7\]</div><div class="why">מפעילים \(\ln\) על שני האגפים (מותר: שניהם חיוביים)</div></div>
+<div class="st res"><div class="m">\[x=\ln7\approx1.95\]</div><div class="why">\(\ln(e^x)=x\)</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[\ln x=2\ \Leftrightarrow\ e^2=x\]</div><div class="why">ההגדרה: \(\log_e x=2 \Leftrightarrow e^2=x\)</div></div>
+<div class="st res"><div class="m">\[x=e^2\approx7.39\]</div><div class="why">חיובי, אז מותר (ln מוגדר רק לחיוביים)</div></div>
+<div class="cap">(ג)</div>
+<div class="st"><div class="m">\[2^{x+1}=2^3\]</div><div class="why">כותבים את 8 כחזקה של 2</div></div>
+<div class="st"><div class="m">\[x+1=3\]</div><div class="why">אותו בסיס → המעריכים שווים</div></div>
+<div class="st res"><div class="m">\[x=2\]</div><div class="why">מחסירים 1 משני האגפים</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 5.3 · לפשט עם חוקי לוגריתם</header><div class="body">
+<p class="q">פשטו: \(\ln12-\ln3+\ln\frac1e\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[\ln12-\ln3=\ln\frac{12}{3}\]</div><div class="why">חיסור לוגים = לוג של מנה</div></div>
+<div class="st"><div class="m">\[=\ln4\]</div><div class="why">\(12:3=4\)</div></div>
+<div class="st"><div class="m">\[\ln\frac1e=\ln e^{-1}=-\ln e=-1\]</div><div class="why">\(\frac1e=e^{-1}\), ואז מוציאים את המעריך קדימה</div></div>
+<div class="st res"><div class="m">\[\ln12-\ln3+\ln\frac1e=\ln4-1\]</div><div class="why">מחברים את שתי התוצאות</div></div>
+</div>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \(\ln(a+b)=\ln a+\ln b\). החוק הוא על <b>כפל</b>: \(\ln(ab)=\ln a+\ln b\). אין חוק לסכום בתוך לוג.</p>
+<p><span class="wrong">✗</span> \(\frac{\ln a}{\ln b}=\ln a-\ln b\). מנה של לוגים זה <b>לא</b> לוג של מנה.</p>
+<p><span class="wrong">✗</span> \((\ln x)^2=2\ln x\). רק \(\ln(x^2)=2\ln x\); החזקה צריכה להיות <b>בתוך</b> הלוג.</p>
+</div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">חשבו: \(\log_5125\) ו-\(\ln\sqrt e\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(3\) ו-\(\frac12\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[5^x=125=5^3\ \Rightarrow\ x=3\]</div><div class="why">"5 בחזקת כמה נותן 125?"</div></div>
+<div class="st"><div class="m">\[\ln\sqrt e=\ln e^{\frac12}\]</div><div class="why">שורש = חזקה \(\frac12\)</div></div>
+<div class="st res"><div class="m">\[=\tfrac12\ln e=\tfrac12\]</div><div class="why">מוציאים את המעריך קדימה, ו-\(\ln e=1\)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">פתרו: \(3^x=\frac1{27}\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x=-3\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac1{27}=\frac1{3^3}=3^{-3}\]</div><div class="why">כותבים את אגף ימין כחזקה של 3</div></div>
+<div class="st res"><div class="m">\[3^x=3^{-3}\Rightarrow x=-3\]</div><div class="why">אותו בסיס → אותו מעריך</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">לאילו x הביטוי \(\ln(x-2)\) מוגדר?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x\gt 2\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[x-2\gt0\]</div><div class="why">מה שבתוך ln חייב להיות חיובי (ממש, לא 0)</div></div>
+<div class="st res"><div class="m">\[x\gt2\ \Rightarrow\ (2,\infty)\]</div><div class="why">מוסיפים 2 לשני האגפים</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b6">
+<h3><span class="n">6</span>כפל מקוצר ופירוק לגורמים</h3>
+<p><b>לפרק לגורמים</b> = לכתוב ביטוי כ<b>מכפלה</b>. למה זה חשוב? כי מכפלה אפשר לצמצם בשבר, ומכפלה שווה 0 רק אם אחד הגורמים שווה 0. בגבולות מהסוג \(\frac00\) כמעט תמיד הצעד הראשון הוא לפרק ולצמצם.</p>
+<h4>נוסחאות הכפל המקוצר <span class="sheet">בדף הנוסחאות</span></h4>
+\[(1)\ a^2-b^2=(a+b)(a-b)\]
+\[(2)\ (a+b)^2=a^2+2ab+b^2\qquad (3)\ (a-b)^2=a^2-2ab+b^2\]
+\[(4)\ (a+b)^3=a^3+3a^2b+3ab^2+b^3\qquad (5)\ (a-b)^3=a^3-3a^2b+3ab^2-b^3\]
+\[(6)\ a^3+b^3=(a+b)(a^2-ab+b^2)\qquad (7)\ a^3-b^3=(a-b)(a^2+ab+b^2)\]
+<p>קוראים אותן משמאל לימין כדי <b>לפתוח</b> סוגריים, ומימין לשמאל כדי <b>לפרק</b>.</p>
+
+<div class="recipe"><span class="tag">מתכון</span><h5>איך מפרקים ביטוי לגורמים</h5>
+<ol>
+<li><div><b>גורם משותף:</b> האם כל האיברים מתחלקים במשהו? \(2x^2-8x=2x(x-4)\).</div></li>
+<li><div><b>הפרש ריבועים</b> (נוסחה 1): שני ריבועים עם מינוס ביניהם. \(x^2-9=(x-3)(x+3)\).</div></li>
+<li><div><b>טרינום</b> \(ax^2+bx+c\): מוצאים את השורשים \(x_1,x_2\) בנוסחת השורשים, ואז \(ax^2+bx+c=a(x-x_1)(x-x_2)\). <span class="nosheet">לזכור בעל פה</span></div></li>
+<li><div><b>סכום/הפרש חזקות שלישיות</b> (נוסחאות 6, 7): \(x^3-8=x^3-2^3\).</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 6.1 · טרינום בעזרת השורשים</header><div class="body">
+<p class="q">פרקו: (א) \(x^2-5x+6\) &nbsp; (ב) \(2x^2+x-1\).</p>
+<div class="steps">
+<div class="cap">(א) \(a=1,\ b=-5,\ c=6\)</div>
+<div class="st"><div class="m">\[x_{1,2}=\frac{5\pm\sqrt{25-24}}{2}\]</div><div class="why">נוסחת השורשים \(\frac{-b\pm\sqrt{b^2-4ac}}{2a}\) (בדף)</div></div>
+<div class="st"><div class="m">\[=\frac{5\pm1}{2}\Rightarrow x_1=3,\ x_2=2\]</div><div class="why">\(\sqrt1=1\); פעם עם פלוס \(\frac62\), פעם עם מינוס \(\frac42\)</div></div>
+<div class="st res"><div class="m">\[x^2-5x+6=(x-3)(x-2)\]</div><div class="why">\(a(x-x_1)(x-x_2)\) עם \(a=1\)</div></div>
+<div class="cap">(ב) \(a=2,\ b=1,\ c=-1\)</div>
+<div class="st"><div class="m">\[x_{1,2}=\frac{-1\pm\sqrt{1+8}}{4}=\frac{-1\pm3}{4}\]</div><div class="why">\(b^2-4ac=1-4\cdot2\cdot(-1)=9\)</div></div>
+<div class="st"><div class="m">\[x_1=\tfrac12,\quad x_2=-1\]</div><div class="why">\(\frac{2}{4}=\frac12\) ו-\(\frac{-4}{4}=-1\)</div></div>
+<div class="st"><div class="m">\[2x^2+x-1=2\left(x-\tfrac12\right)(x+1)\]</div><div class="why">לא לשכוח את \(a=2\) מקדימה!</div></div>
+<div class="st res"><div class="m">\[=(2x-1)(x+1)\]</div><div class="why">מכניסים את ה-2 לסוגריים הראשונים</div></div>
+</div>
+<p>בדיקה – תמיד אפשר לבדוק פירוק על ידי פתיחת הסוגריים:</p>
+<div class="steps">
+<div class="st"><div class="m">\[(2x-1)(x+1)=2x^2+2x-x-1\]</div><div class="why">פותחים סוגריים: כל איבר בראשונים כפול כל איבר בשניים</div></div>
+<div class="st res"><div class="m">\[=2x^2+x-1\]</div><div class="why">מכנסים: \(2x-x=x\) – חזרנו לביטוי המקורי ✓</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 6.2 · הפרש חזקות שלישיות ופתיחת ריבוע</header><div class="body">
+<p class="q">(א) פרקו \(x^3-8\). &nbsp; (ב) פתחו \((x-3)^2\).</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[x^3-8=x^3-2^3\]</div><div class="why">מזהים \(a=x\), \(b=2\)</div></div>
+<div class="st res"><div class="m">\[=(x-2)(x^2+2x+4)\]</div><div class="why">נוסחה 7: \(a^3-b^3=(a-b)(a^2+ab+b^2)\)</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[(x-3)^2=x^2-2\cdot x\cdot3+3^2\]</div><div class="why">נוסחה 3 עם \(a=x\), \(b=3\)</div></div>
+<div class="st res"><div class="m">\[=x^2-6x+9\]</div><div class="why">\(2\cdot x\cdot3=6x\) ו-\(3^2=9\)</div></div>
+</div>
+</div></div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">פרקו: \(x^2+x-12\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\((x+4)(x-3)\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[x_{1,2}=\frac{-1\pm\sqrt{1+48}}{2}=\frac{-1\pm7}{2}\]</div><div class="why">\(b^2-4ac=1-4\cdot1\cdot(-12)=49\)</div></div>
+<div class="st"><div class="m">\[x_1=3,\quad x_2=-4\]</div><div class="why">\(\frac{-1+7}{2}=3\) ו-\(\frac{-1-7}{2}=-4\)</div></div>
+<div class="st res"><div class="m">\[x^2+x-12=(x-3)(x+4)\]</div><div class="why">\(a(x-x_1)(x-x_2)\) עם \(a=1\)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">פרקו: \(4x^2-1\) ו-\(x^3+1\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\((2x-1)(2x+1)\) ו-\((x+1)(x^2-x+1)\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[4x^2-1=(2x)^2-1^2\]</div><div class="why">\(4x^2=(2x)^2\) ו-\(1=1^2\)</div></div>
+<div class="st"><div class="m">\[=(2x-1)(2x+1)\]</div><div class="why">הפרש ריבועים עם \(a=2x\), \(b=1\)</div></div>
+<div class="st"><div class="m">\[x^3+1=x^3+1^3\]</div><div class="why">עכשיו הביטוי השני: \(1=1^3\)</div></div>
+<div class="st res"><div class="m">\[=(x+1)(x^2-x+1)\]</div><div class="why">נוסחה 6 עם \(a=x\), \(b=1\)</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b7">
+<h3><span class="n">7</span>שברים אלגבריים</h3>
+<p>שבר אלגברי = שבר שיש בו x. החוקים בדיוק כמו בשברים רגילים. אף אחד מהם לא כתוב בדף הנוסחאות <span class="nosheet">לזכור בעל פה</span>:</p>
+<dl class="kv">
+<dt>צמצום</dt><dd>מחלקים מונה ומכנה ב<b>גורם</b> משותף: \(\frac{ac}{bc}=\frac ab\) (\(c\ne0\)). לכן קודם מפרקים לגורמים, ורק אז מצמצמים.</dd>
+<dt>חיבור</dt><dd>מכנה משותף: \(\frac ab+\frac cd=\frac{ad+cb}{bd}\).</dd>
+<dt>כפל</dt><dd>מונה כפול מונה, מכנה כפול מכנה: \(\frac ab\cdot\frac cd=\frac{ac}{bd}\).</dd>
+<dt>חילוק</dt><dd>כופלים בהפוך: \(\frac{a/b}{c/d}=\frac ab\cdot\frac dc=\frac{ad}{bc}\).</dd>
+<dt>צמוד</dt><dd>\((\sqrt a-\sqrt b)(\sqrt a+\sqrt b)=a-b\) – הפרש ריבועים. כופלים בצמוד כדי "להיפטר" משורש.</dd>
+</dl>
+
+<div class="ex"><header>דוגמה 7.1 · צמצום (הצעד הכי נפוץ בגבולות)</header><div class="body">
+<p class="q">פשטו: \(\dfrac{x^2-4}{x-2}\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2-4=(x-2)(x+2)\]</div><div class="why">הפרש ריבועים: \(a=x\), \(b=2\)</div></div>
+<div class="st"><div class="m">\[\frac{x^2-4}{x-2}=\frac{(x-2)(x+2)}{x-2}\]</div><div class="why">מציבים את הפירוק במונה</div></div>
+<div class="st res"><div class="m">\[=x+2\qquad(x\ne2)\]</div><div class="why">מצמצמים את הגורם \((x-2)\). ב-\(x=2\) השבר המקורי לא מוגדר</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 7.2 · חיבור עם מכנה משותף ושבר מרובע</header><div class="body">
+<p class="q">(א) \(\dfrac1x+\dfrac1{x+1}\) &nbsp; (ב) \(\dfrac{\frac1x-1}{x-1}\)</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[\frac1x+\frac1{x+1}=\frac{1\cdot(x+1)}{x(x+1)}+\frac{1\cdot x}{x(x+1)}\]</div><div class="why">מכנה משותף \(x(x+1)\): מרחיבים כל שבר במה שחסר לו</div></div>
+<div class="st res"><div class="m">\[=\frac{x+1+x}{x(x+1)}=\frac{2x+1}{x(x+1)}\]</div><div class="why">מחברים מונים</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[\frac1x-1=\frac1x-\frac xx=\frac{1-x}{x}\]</div><div class="why">קודם מסדרים את המונה הגדול לשבר אחד</div></div>
+<div class="st"><div class="m">\[\frac{\frac{1-x}{x}}{x-1}=\frac{1-x}{x(x-1)}\]</div><div class="why">מחלקים ב-\((x-1)\) = מוסיפים אותו למכנה</div></div>
+<div class="st"><div class="m">\[=\frac{-(x-1)}{x(x-1)}\]</div><div class="why">\(1-x=-(x-1)\): מוציאים מינוס כדי לקבל אותו גורם</div></div>
+<div class="st res"><div class="m">\[=-\frac1x\qquad(x\ne1)\]</div><div class="why">מצמצמים את \((x-1)\)</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 7.3 · כפל בצמוד</header><div class="body">
+<p class="q">פשטו: \(\dfrac{\sqrt x-2}{x-4}\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac{\sqrt x-2}{x-4}\cdot\frac{\sqrt x+2}{\sqrt x+2}\]</div><div class="why">כופלים מונה ומכנה בצמוד \(\sqrt x+2\) (כפל ב-1, לא משנה את הערך)</div></div>
+<div class="st"><div class="m">\[(\sqrt x-2)(\sqrt x+2)=(\sqrt x)^2-2^2=x-4\]</div><div class="why">במונה: הפרש ריבועים – השורש נעלם</div></div>
+<div class="st"><div class="m">\[=\frac{x-4}{(x-4)(\sqrt x+2)}\]</div><div class="why">מציבים את המונה החדש; במכנה פשוט כופלים</div></div>
+<div class="st res"><div class="m">\[=\frac1{\sqrt x+2}\qquad(x\ne4)\]</div><div class="why">מצמצמים את \((x-4)\)</div></div>
+</div>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודת: מצמצמים רק גורמים, לא מחוברים</span>
+<div class="steps">
+<div class="st bad"><div class="m">\[\frac{x+3}{x}=\frac{\cancel{x}+3}{\cancel{x}}=3\]</div><div class="why">אסור! x הוא מחובר במונה, לא גורם</div></div>
+<div class="st"><div class="m">\[\frac{x+3}{x}=\frac xx+\frac3x=1+\frac3x\]</div><div class="why">מותר: מפרקים לשני שברים</div></div>
+</div>
+</div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">פשטו: \(\dfrac{x^2-1}{x^2+x}\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\dfrac{x-1}{x}\) (עבור \(x\ne0,\ x\ne-1\)).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2-1=(x-1)(x+1)\]</div><div class="why">הפרש ריבועים</div></div>
+<div class="st"><div class="m">\[x^2+x=x(x+1)\]</div><div class="why">גורם משותף x</div></div>
+<div class="st res"><div class="m">\[\frac{(x-1)(x+1)}{x(x+1)}=\frac{x-1}{x}\]</div><div class="why">מצמצמים \((x+1)\)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">היפטרו מהשורש במכנה: \(\dfrac1{\sqrt3-1}\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\dfrac{\sqrt3+1}{2}\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac1{\sqrt3-1}\cdot\frac{\sqrt3+1}{\sqrt3+1}\]</div><div class="why">כופלים בצמוד</div></div>
+<div class="st"><div class="m">\[=\frac{\sqrt3+1}{(\sqrt3)^2-1^2}\]</div><div class="why">במכנה הפרש ריבועים</div></div>
+<div class="st res"><div class="m">\[=\frac{\sqrt3+1}{3-1}=\frac{\sqrt3+1}{2}\]</div><div class="why">\((\sqrt3)^2=3\)</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b8">
+<h3><span class="n">8</span>משוואות</h3>
+<p>לפתור משוואה = למצוא את כל ה-x שהופכים אותה לנכונה. מותר לעשות לשני האגפים <b>אותה</b> פעולה: להוסיף, לחסר, לכפול או לחלק (לא ב-0).</p>
+<h4>משוואה ריבועית \(ax^2+bx+c=0\) <span class="sheet">בדף הנוסחאות</span></h4>
+\[x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\]
+<div class="callout memo"><span class="tag">לזכור בעל פה</span>
+<p>הביטוי שבתוך השורש, \(\Delta=b^2-4ac\) (דיסקרימיננטה), קובע כמה פתרונות יש:</p>
+<p>\(\Delta\gt0\): שני פתרונות. &nbsp; \(\Delta=0\): פתרון אחד. &nbsp; \(\Delta\lt0\): אין פתרון ממשי.</p>
+<p>מכפלה שווה 0 אם ורק אם אחד הגורמים שווה 0: \(A\cdot B=0\Leftrightarrow A=0\) או \(B=0\).</p>
+</div>
+
+<div class="ex"><header>דוגמה 8.1 · משוואה קווית</header><div class="body">
+<p class="q">פתרו: \(3(x-2)=x+4\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[3x-6=x+4\]</div><div class="why">פותחים סוגריים: כופלים את 3 בכל איבר</div></div>
+<div class="st"><div class="m">\[3x-x=4+6\]</div><div class="why">מעבירים את x שמאלה ואת המספרים ימינה (מחליפים סימן במעבר)</div></div>
+<div class="st"><div class="m">\[2x=10\]</div><div class="why">מכנסים: \(3x-x=2x\) ו-\(4+6=10\)</div></div>
+<div class="st res"><div class="m">\[x=5\]</div><div class="why">מחלקים ב-2</div></div>
+</div>
+<p>בדיקה: \(3(5-2)=9\) וגם \(5+4=9\) ✓.</p>
+</div></div>
+
+<div class="ex"><header>דוגמה 8.2 · משוואה ריבועית</header><div class="body">
+<p class="q">פתרו: \(2x^2-3x-2=0\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[a=2,\ b=-3,\ c=-2\]</div><div class="why">מזהים מקדמים, כולל הסימנים</div></div>
+<div class="st"><div class="m">\[\Delta=(-3)^2-4\cdot2\cdot(-2)=9+16=25\]</div><div class="why">\(b^2-4ac\). זהירות: מינוס כפול מינוס זה פלוס</div></div>
+<div class="st"><div class="m">\[x_{1,2}=\frac{3\pm\sqrt{25}}{2\cdot2}=\frac{3\pm5}{4}\]</div><div class="why">\(-b=-(-3)=3\)</div></div>
+<div class="st res"><div class="m">\[x_1=\frac84=2,\qquad x_2=\frac{-2}{4}=-\frac12\]</div><div class="why">פעם \(3+5=8\), פעם \(3-5=-2\); מחלקים ב-4</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 8.3 · שלוש משוואות עם "טריק"</header><div class="body">
+<p class="q">פתרו: (א) \(x^2=3x\) &nbsp; (ב) \(\dfrac{x+1}{x-1}=3\) &nbsp; (ג) \(e^{2x}-3e^x+2=0\).</p>
+<div class="steps">
+<div class="cap">(א) לא מחלקים ב-\(x\)!</div>
+<div class="st bad"><div class="m">\[x^2=3x\ \Rightarrow\ x=3\]</div><div class="why">חילוק ב-x "מעלים" את הפתרון \(x=0\)</div></div>
+<div class="st"><div class="m">\[x^2-3x=0\]</div><div class="why">מעבירים הכול לאגף אחד</div></div>
+<div class="st"><div class="m">\[x(x-3)=0\]</div><div class="why">גורם משותף x</div></div>
+<div class="st res"><div class="m">\[x=0\quad\text{or}\quad x=3\]</div><div class="why">מכפלה = 0 → אחד הגורמים = 0</div></div>
+<div class="cap">(ב) קודם תנאי: \(x\ne1\)</div>
+<div class="st"><div class="m">\[x+1=3(x-1)\]</div><div class="why">כופלים את שני האגפים במכנה \((x-1)\ne0\)</div></div>
+<div class="st"><div class="m">\[x+1=3x-3\]</div><div class="why">פותחים סוגריים</div></div>
+<div class="st"><div class="m">\[1+3=3x-x\]</div><div class="why">מעבירים את x לצד ימין ואת \(-3\) לצד שמאל (מחליפים סימן במעבר)</div></div>
+<div class="st"><div class="m">\[4=2x\]</div><div class="why">מכנסים: \(1+3=4\) ו-\(3x-x=2x\)</div></div>
+<div class="st res"><div class="m">\[x=2\]</div><div class="why">מחלקים ב-2. הפתרון מותר, כי \(2\ne1\)</div></div>
+<div class="cap">(ג) הצבה \(t=e^x\)</div>
+<div class="st"><div class="m">\[t=e^x,\quad e^{2x}=(e^x)^2=t^2\]</div><div class="why">חוק \((a^n)^m=a^{nm}\) מימין לשמאל</div></div>
+<div class="st"><div class="m">\[t^2-3t+2=0\]</div><div class="why">משוואה ריבועית ב-t</div></div>
+<div class="st"><div class="m">\[(t-1)(t-2)=0\]</div><div class="why">מפרקים: שני מספרים שמכפלתם 2 וסכומם \(-3\) הם \(-1\) ו-\(-2\) (או נוסחת השורשים)</div></div>
+<div class="st"><div class="m">\[t=1\quad\text{or}\quad t=2\]</div><div class="why">מכפלה = 0 → אחד הגורמים = 0</div></div>
+<div class="cap">חוזרים מ-t ל-x</div>
+<div class="st"><div class="m">\[e^x=1\Rightarrow x=0\]</div><div class="why">\(e^0=1\)</div></div>
+<div class="st res"><div class="m">\[e^x=2\Rightarrow x=\ln2\]</div><div class="why">מפעילים ln על שני האגפים</div></div>
+</div>
+</div></div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">פתרו: \(x^2+4=0\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>אין פתרון ממשי.</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2=-4\]</div><div class="why">מעבירים את 4</div></div>
+<div class="st res"><div class="m">\[x^2\ge0\gt-4\]</div><div class="why">אין פתרון ממשי: ריבוע של מספר ממשי אף פעם לא שלילי, אז הוא לא יכול להיות שווה ל-\(-4\) (וגם \(\Delta=0-16\lt0\))</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">פתרו: \(\dfrac1x=\dfrac x4\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x=2\) או \(x=-2\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x\ne0\]</div><div class="why">תנאי: אסור שמכנה יתאפס</div></div>
+<div class="st"><div class="m">\[4=x^2\]</div><div class="why">כופלים בהצלבה: \(1\cdot4=x\cdot x\)</div></div>
+<div class="st res"><div class="m">\[x=\pm2\]</div><div class="why">שניהם שונים מ-0, אז שניהם פתרונות</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">פתרו: \(x^2-6x+9=0\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x=3\) (פתרון יחיד).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2-6x+9=(x-3)^2\]</div><div class="why">נוסחת כפל מקוצר 3 עם \(b=3\)</div></div>
+<div class="st res"><div class="m">\[(x-3)^2=0\Rightarrow x=3\]</div><div class="why">\(\Delta=36-36=0\) → פתרון אחד</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b9">
+<h3><span class="n">9</span>אי-שוויונות וטבלת סימנים</h3>
+<p>פותרים אי-שוויון כמעט כמו משוואה – עם כלל אחד חדש וחשוב מאוד:</p>
+<div class="callout memo"><span class="tag">לזכור בעל פה</span>
+<p>כשכופלים או מחלקים את שני האגפים ב<b>מספר שלילי</b> – <b>הופכים את כיוון הסימן</b>: \(-2x\gt4\ \Rightarrow\ x\lt-2\).</p>
+<p>לכן <b>אסור</b> לכפול אי-שוויון בביטוי עם x (כמו מכנה \(x+2\)) – לא יודעים אם הוא חיובי או שלילי. במקום זה משתמשים בטבלת סימנים.</p>
+</div>
+
+<div class="ex"><header>דוגמה 9.1 · אי-שוויון קווי</header><div class="body">
+<p class="q">פתרו: \(-2x+3\gt7\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[-2x\gt7-3\]</div><div class="why">מעבירים את 3 (מחסרים 3 משני האגפים)</div></div>
+<div class="st"><div class="m">\[-2x\gt4\]</div><div class="why">\(7-3=4\)</div></div>
+<div class="st res"><div class="m">\[x\lt-2\]</div><div class="why">מחלקים ב-‎−2: מספר שלילי → הסימן מתהפך</div></div>
+</div>
+</div></div>
+
+<h4>אי-שוויון ריבועי: מסתכלים על הפרבולה</h4>
+<p>הגרף של \(ax^2+bx+c\) הוא פרבולה. אם \(a\gt0\) היא "צוחקת" (פתוחה למעלה): <b>שלילית בין השורשים</b> ו<b>חיובית מחוצה להם</b>. אם \(a\lt0\) – הפוך.</p>
+<div class="ex"><header>דוגמה 9.2 · אי-שוויון ריבועי</header><div class="body">
+<p class="q">פתרו: \(x^2-x-6\le0\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2-x-6=0\]</div><div class="why">שלב 1: מוצאים איפה הביטוי מתאפס</div></div>
+<div class="st"><div class="m">\[x_{1,2}=\frac{1\pm\sqrt{1+24}}{2}=\frac{1\pm5}{2}\]</div><div class="why">נוסחת השורשים</div></div>
+<div class="st"><div class="m">\[x_1=3,\quad x_2=-2\]</div><div class="why">\(\frac{1+5}{2}=3\) ו-\(\frac{1-5}{2}=-2\)</div></div>
+<div class="st"><div class="m">\[a=1\gt0\]</div><div class="why">שלב 2: הפרבולה צוחקת → שלילית בין השורשים</div></div>
+<div class="st res"><div class="m">\[-2\le x\le3\ \Rightarrow\ x\in[-2,3]\]</div><div class="why">\(\le\): גם השורשים עצמם (שם הביטוי = 0) בפנים</div></div>
+</div>
+<figure><svg class="plot" viewBox="0 0 420 300" role="img" aria-label="פרבולה, והקטע שבו היא מתחת לציר" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip4d6e8e52"><rect x="30" y="16" width="364" height="264"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="278"/><line class="pl-grid" x1="70.44" y1="18" x2="70.44" y2="278"/><line class="pl-grid" x1="110.89" y1="18" x2="110.89" y2="278"/><line class="pl-grid" x1="151.33" y1="18" x2="151.33" y2="278"/><line class="pl-grid" x1="191.78" y1="18" x2="191.78" y2="278"/><line class="pl-grid" x1="232.22" y1="18" x2="232.22" y2="278"/><line class="pl-grid" x1="272.67" y1="18" x2="272.67" y2="278"/><line class="pl-grid" x1="313.11" y1="18" x2="313.11" y2="278"/><line class="pl-grid" x1="353.56" y1="18" x2="353.56" y2="278"/><line class="pl-grid" x1="394" y1="18" x2="394" y2="278"/><line class="pl-grid" x1="30" y1="278" x2="394" y2="278"/><line class="pl-grid" x1="30" y1="245.5" x2="394" y2="245.5"/><line class="pl-grid" x1="30" y1="213" x2="394" y2="213"/><line class="pl-grid" x1="30" y1="180.5" x2="394" y2="180.5"/><line class="pl-grid" x1="30" y1="148" x2="394" y2="148"/><line class="pl-grid" x1="30" y1="115.5" x2="394" y2="115.5"/><line class="pl-grid" x1="30" y1="83" x2="394" y2="83"/><line class="pl-grid" x1="30" y1="50.5" x2="394" y2="50.5"/><line class="pl-grid" x1="30" y1="18" x2="394" y2="18"/></g><g clip-path="url(#clip4d6e8e52)"><rect class="pl-shade" x="110.89" y="18" width="202.22" height="260" style="fill:var(--c3,#2f7d32)"/><path class="pl-curve" d="M30 -79.5 L40.9 -41.2 L52.4 -3.6 L63.8 31.4 L75.2 63.8 L86.7 93.5 L98.1 120.7 L109.6 145.3 L121 167.3 L132.4 186.7 L143.9 203.5 L155.3 217.6 L166.2 228.8 L172 233.6 L177.7 237.9 L183.4 241.4 L189.1 244.4 L194.8 246.6 L200.6 248.3 L206.3 249.2 L212 249.6 L217.7 249.2 L223.4 248.3 L228.6 246.8 L234.4 244.6 L240.1 241.7 L245.8 238.2 L251.5 234 L257.2 229.2 L268.7 217.6 L280.1 203.5 L291.6 186.7 L303 167.3 L314.4 145.3 L325.9 120.7 L337.3 93.5 L348.8 63.8 L359.7 32.9 L371.1 -2 L382.6 -39.4 L394 -79.5" style="stroke:var(--c1,#1f5fae)"/></g><line class="pl-axis" x1="24" y1="148" x2="402" y2="148"/><path class="pl-arrow" d="M408 148 l-9 -4.5 v9 z"/><line class="pl-axis" x1="191.78" y1="284" x2="191.78" y2="10"/><path class="pl-arrow" d="M191.78 4 l-4.5 9 h9 z"/><text class="pl-al" x="406" y="166" text-anchor="end">x</text><text class="pl-al" x="199.78" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="144" x2="30" y2="152"/><text class="pl-tl" x="30" y="165" text-anchor="middle">−4</text><line class="pl-tick" x1="70.44" y1="144" x2="70.44" y2="152"/><text class="pl-tl" x="70.44" y="165" text-anchor="middle">−3</text><line class="pl-tick" x1="110.89" y1="144" x2="110.89" y2="152"/><text class="pl-tl" x="110.89" y="165" text-anchor="middle">−2</text><line class="pl-tick" x1="151.33" y1="144" x2="151.33" y2="152"/><text class="pl-tl" x="151.33" y="165" text-anchor="middle">−1</text><line class="pl-tick" x1="191.78" y1="144" x2="191.78" y2="152"/><text class="pl-tl" x="186.78" y="165" text-anchor="middle">0</text><line class="pl-tick" x1="232.22" y1="144" x2="232.22" y2="152"/><text class="pl-tl" x="232.22" y="165" text-anchor="middle">1</text><line class="pl-tick" x1="272.67" y1="144" x2="272.67" y2="152"/><text class="pl-tl" x="272.67" y="165" text-anchor="middle">2</text><line class="pl-tick" x1="313.11" y1="144" x2="313.11" y2="152"/><text class="pl-tl" x="313.11" y="165" text-anchor="middle">3</text><line class="pl-tick" x1="353.56" y1="144" x2="353.56" y2="152"/><text class="pl-tl" x="353.56" y="165" text-anchor="middle">4</text><line class="pl-tick" x1="394" y1="144" x2="394" y2="152"/><text class="pl-tl" x="394" y="165" text-anchor="middle">5</text><line class="pl-tick" x1="187.78" y1="278" x2="195.78" y2="278"/><text class="pl-tl" x="184.78" y="282.5" text-anchor="end">−8</text><line class="pl-tick" x1="187.78" y1="245.5" x2="195.78" y2="245.5"/><text class="pl-tl" x="184.78" y="250" text-anchor="end">−6</text><line class="pl-tick" x1="187.78" y1="213" x2="195.78" y2="213"/><text class="pl-tl" x="184.78" y="217.5" text-anchor="end">−4</text><line class="pl-tick" x1="187.78" y1="180.5" x2="195.78" y2="180.5"/><text class="pl-tl" x="184.78" y="185" text-anchor="end">−2</text><line class="pl-tick" x1="187.78" y1="115.5" x2="195.78" y2="115.5"/><text class="pl-tl" x="184.78" y="120" text-anchor="end">2</text><line class="pl-tick" x1="187.78" y1="83" x2="195.78" y2="83"/><text class="pl-tl" x="184.78" y="87.5" text-anchor="end">4</text><line class="pl-tick" x1="187.78" y1="50.5" x2="195.78" y2="50.5"/><text class="pl-tl" x="184.78" y="55" text-anchor="end">6</text><line class="pl-tick" x1="187.78" y1="18" x2="195.78" y2="18"/><text class="pl-tl" x="184.78" y="22.5" text-anchor="end">8</text><line class="pl-band" x1="110.89" y1="148" x2="313.11" y2="148" style="stroke:var(--c3,#2f7d32)"/><circle class="pl-closed" cx="110.89" cy="148" r="5" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/><circle class="pl-closed" cx="313.11" cy="148" r="5" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/><text class="pl-lab" x="212" y="268.25" text-anchor="middle" style="fill:var(--c1,#1f5fae)">y = x² − x − 6</text></svg><figcaption>\(y=x^2-x-6\). החלק של הגרף שנמצא <b>מתחת</b> לציר x (או עליו) הוא בדיוק \([-2,3]\).</figcaption></figure>
+</div></div>
+
+<h4>טבלת סימנים – לשבר או למכפלה</h4>
+<div class="recipe"><span class="tag">מתכון</span><h5>פתרון אי-שוויון של מכפלה או שבר</h5>
+<ol>
+<li><div>מעבירים הכול לאגף אחד, כך שבצד השני יהיה <b>0</b>.</div></li>
+<li><div>מפרקים לגורמים, ומוצאים את האפסים של המונה ושל המכנה.</div></li>
+<li><div>מסמנים אותם על הציר. אפסי <b>מכנה</b> – תמיד עיגול ריק (אסור לחלק ב-0).</div></li>
+<li><div>בכל קטע בודקים את הסימן: מציבים מספר אחד מהקטע, או ממלאים טבלה לכל גורם.</div></li>
+<li><div>בוחרים את הקטעים עם הסימן המבוקש וכותבים כקטעים.</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 9.3 · אי-שוויון שברי</header><div class="body">
+<p class="q">פתרו: \(\dfrac{x-1}{x+2}\ge0\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x-1=0\Rightarrow x=1\]</div><div class="why">אפס של המונה: שם השבר = 0, וזה מותר (\(\ge\)) → עיגול מלא</div></div>
+<div class="st"><div class="m">\[x+2=0\Rightarrow x=-2\]</div><div class="why">אפס של המכנה: השבר לא מוגדר → עיגול ריק</div></div>
+</div>
+<div class="tbl"><table class="signs">
+<thead><tr><th>x</th><th>\(x\lt-2\)</th><th>\(-2\)</th><th>\(-2\lt x\lt1\)</th><th>\(1\)</th><th>\(x\gt1\)</th></tr></thead>
+<tbody>
+<tr><th>\(x-1\)</th><td class="n">−</td><td class="n">−</td><td class="n">−</td><td class="z">0</td><td class="p">+</td></tr>
+<tr><th>\(x+2\)</th><td class="n">−</td><td class="z">0</td><td class="p">+</td><td class="p">+</td><td class="p">+</td></tr>
+<tr class="tot"><th>\(\frac{x-1}{x+2}\)</th><td class="p keep">+</td><td class="z">לא מוגדר</td><td class="n">−</td><td class="z keep">0</td><td class="p keep">+</td></tr>
+</tbody></table></div>
+<p>איך ממלאים: בכל עמודה בודקים כל גורם בנפרד (למשל ב-\(x=-5\): \(x-1=-6\lt0\), \(x+2=-3\lt0\)), ואז מינוס חלקי מינוס = פלוס.</p>
+<svg class="plot sl" viewBox="0 0 380 76" role="img" aria-label="טבלת סימנים של השבר x מינוס 1 חלקי x ועוד 2" xmlns="http://www.w3.org/2000/svg"><line class="pl-band" x1="12" y1="44" x2="131.33" y2="44" style="stroke:var(--ok,#1d7a4f)"/><line class="pl-band" x1="242.67" y1="44" x2="362" y2="44" style="stroke:var(--ok,#1d7a4f)"/><line class="pl-axis" x1="10" y1="44" x2="366" y2="44"/><path class="pl-arrow" d="M372 44 l-9 -4.5 v9 z"/><text class="pl-sign" x="75.67" y="32" text-anchor="middle" style="fill:var(--ok,#1d7a4f)">+</text><text class="pl-sign" x="187" y="32" text-anchor="middle" style="fill:var(--trap,#c0262d)">−</text><text class="pl-sign" x="298.33" y="32" text-anchor="middle" style="fill:var(--ok,#1d7a4f)">+</text><circle class="pl-open" cx="131.33" cy="44" r="5" style="stroke:var(--ink,#1b1d22);fill:var(--card,#fff)"/><text class="pl-tl" x="131.33" y="65" text-anchor="middle">−2</text><circle class="pl-closed" cx="242.67" cy="44" r="5" style="fill:var(--ink,#1b1d22);stroke:var(--ink,#1b1d22)"/><text class="pl-tl" x="242.67" y="65" text-anchor="middle">1</text></svg>
+<div class="steps">
+<div class="st res"><div class="m">\[x\lt-2\quad\text{or}\quad x\ge1\]</div><div class="why">העמודות עם + או 0: \((-\infty,-2)\cup[1,\infty)\)</div></div>
+</div>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודת</span>
+<div class="steps">
+<div class="st bad"><div class="m">\[\frac{x-1}{x+2}\ge0\ \Rightarrow\ x-1\ge0\ \Rightarrow\ x\ge1\]</div><div class="why">כפל במכנה "איבד" את כל הקטע \(x\lt-2\)</div></div>
+</div>
+<p>בדיקה: \(x=-3\) נותן \(\frac{-4}{-1}=4\ge0\) – כן פתרון, אבל הדרך השגויה פספסה אותו.</p>
+</div>
+
+<div class="ex"><header>דוגמה 9.4 · אי-שוויון כפול (מהסיכום של הקורס)</header><div class="body">
+<p class="q">פתרו: \(-6\lt x^2-6x+2\le9\).</p>
+<p>אי-שוויון כפול = שני תנאים <b>וגם</b>. פותרים כל אחד לבד, ואז חותכים.</p>
+<div class="steps">
+<div class="cap">תנאי 1: \(x^2-6x+2\le9\)</div>
+<div class="st"><div class="m">\[x^2-6x-7\le0\]</div><div class="why">מחסירים 9 משני האגפים</div></div>
+<div class="st"><div class="m">\[x^2-6x-7=(x-7)(x+1)\Rightarrow x=7,\ x=-1\]</div><div class="why">שורשים: מכפלתם ‎−7 וסכומם 6 (או נוסחת השורשים)</div></div>
+<div class="st"><div class="m">\[-1\le x\le7\]</div><div class="why">פרבולה צוחקת, \(\le0\) → בין השורשים, כולל אותם</div></div>
+<div class="cap">תנאי 2: \(-6\lt x^2-6x+2\)</div>
+<div class="st"><div class="m">\[x^2-6x+8\gt0\]</div><div class="why">מוסיפים 6 לשני האגפים</div></div>
+<div class="st"><div class="m">\[x^2-6x+8=(x-2)(x-4)\Rightarrow x=2,\ x=4\]</div><div class="why">מפרקים: מכפלת השורשים 8 וסכומם 6</div></div>
+<div class="st"><div class="m">\[x\lt2\quad\text{or}\quad x\gt4\]</div><div class="why">\(\gt0\) → מחוץ לשורשים, בלי השורשים</div></div>
+<div class="cap">חיתוך</div>
+<div class="st res"><div class="m">\[-1\le x\lt2\quad\text{or}\quad 4\lt x\le7\]</div><div class="why">\([-1,2)\cup(4,7]\)</div></div>
+</div>
+<figure><svg class="plot nl" viewBox="0 0 380 140" role="img" aria-label="חיתוך של שני תנאים" xmlns="http://www.w3.org/2000/svg"><line class="pl-axis" x1="12" y1="110" x2="366" y2="110"/><path class="pl-arrow" d="M372 110 l-9 -4.5 v9 z"/><line class="pl-tick" x1="22" y1="106" x2="22" y2="114"/><text class="pl-tl" x="22" y="129" text-anchor="middle">−3</text><line class="pl-tick" x1="49.67" y1="106" x2="49.67" y2="114"/><text class="pl-tl" x="49.67" y="129" text-anchor="middle">−2</text><line class="pl-tick" x1="77.33" y1="106" x2="77.33" y2="114"/><text class="pl-tl" x="77.33" y="129" text-anchor="middle">−1</text><line class="pl-tick" x1="105" y1="106" x2="105" y2="114"/><text class="pl-tl" x="105" y="129" text-anchor="middle">0</text><line class="pl-tick" x1="132.67" y1="106" x2="132.67" y2="114"/><text class="pl-tl" x="132.67" y="129" text-anchor="middle">1</text><line class="pl-tick" x1="160.33" y1="106" x2="160.33" y2="114"/><text class="pl-tl" x="160.33" y="129" text-anchor="middle">2</text><line class="pl-tick" x1="188" y1="106" x2="188" y2="114"/><text class="pl-tl" x="188" y="129" text-anchor="middle">3</text><line class="pl-tick" x1="215.67" y1="106" x2="215.67" y2="114"/><text class="pl-tl" x="215.67" y="129" text-anchor="middle">4</text><line class="pl-tick" x1="243.33" y1="106" x2="243.33" y2="114"/><text class="pl-tl" x="243.33" y="129" text-anchor="middle">5</text><line class="pl-tick" x1="271" y1="106" x2="271" y2="114"/><text class="pl-tl" x="271" y="129" text-anchor="middle">6</text><line class="pl-tick" x1="298.67" y1="106" x2="298.67" y2="114"/><text class="pl-tl" x="298.67" y="129" text-anchor="middle">7</text><line class="pl-tick" x1="326.33" y1="106" x2="326.33" y2="114"/><text class="pl-tl" x="326.33" y="129" text-anchor="middle">8</text><line class="pl-tick" x1="354" y1="106" x2="354" y2="114"/><text class="pl-tl" x="354" y="129" text-anchor="middle">9</text><line x1="77.33" y1="38" x2="77.33" y2="110" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="298.67" y1="38" x2="298.67" y2="110" style="stroke:var(--c1,#1f5fae);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="77.33" y1="38" x2="298.67" y2="38" style="stroke:var(--c1,#1f5fae)"/><circle class="pl-closed" cx="77.33" cy="38" r="5" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><circle class="pl-closed" cx="298.67" cy="38" r="5" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="188" y="30" text-anchor="middle" style="fill:var(--c1,#1f5fae);font-size:14px">−1 ≤ x ≤ 7</text><line x1="160.33" y1="68" x2="160.33" y2="110" style="stroke:var(--c2,#c0262d);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="14" y1="68" x2="160.33" y2="68" style="stroke:var(--c2,#c0262d)"/><path d="M6 68 l10 -6 v12 z" style="fill:var(--c2,#c0262d)"/><circle class="pl-open" cx="160.33" cy="68" r="5" style="stroke:var(--c2,#c0262d);fill:var(--card,#fff)"/><text class="pl-lab" x="91.17" y="60" text-anchor="middle" style="fill:var(--c2,#c0262d);font-size:14px">x &lt; 2</text><line x1="215.67" y1="68" x2="215.67" y2="110" style="stroke:var(--c2,#c0262d);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="215.67" y1="68" x2="362" y2="68" style="stroke:var(--c2,#c0262d)"/><path d="M370 68 l-10 -6 v12 z" style="fill:var(--c2,#c0262d)"/><circle class="pl-open" cx="215.67" cy="68" r="5" style="stroke:var(--c2,#c0262d);fill:var(--card,#fff)"/><text class="pl-lab" x="284.83" y="60" text-anchor="middle" style="fill:var(--c2,#c0262d);font-size:14px">x &gt; 4</text><line x1="77.33" y1="98" x2="77.33" y2="110" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="160.33" y1="98" x2="160.33" y2="110" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="77.33" y1="98" x2="160.33" y2="98" style="stroke:var(--c3,#2f7d32)"/><circle class="pl-closed" cx="77.33" cy="98" r="5" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/><circle class="pl-open" cx="160.33" cy="98" r="5" style="stroke:var(--c3,#2f7d32);fill:var(--card,#fff)"/><line x1="215.67" y1="98" x2="215.67" y2="110" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line x1="298.67" y1="98" x2="298.67" y2="110" style="stroke:var(--c3,#2f7d32);stroke-width:1.4;stroke-dasharray:3 3"/><line class="pl-band" x1="215.67" y1="98" x2="298.67" y2="98" style="stroke:var(--c3,#2f7d32)"/><circle class="pl-open" cx="215.67" cy="98" r="5" style="stroke:var(--c3,#2f7d32);fill:var(--card,#fff)"/><circle class="pl-closed" cx="298.67" cy="98" r="5" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/></svg><figcaption>שורה עליונה: \([-1,7]\). שורה אמצעית: \(x\lt2\) או \(x\gt4\). למטה: החיתוך \([-1,2)\cup(4,7]\).</figcaption></figure>
+</div></div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">פתרו: \(x^2\gt4\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x\lt-2\) או \(x\gt2\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2-4\gt0\]</div><div class="why">מעבירים לאגף אחד</div></div>
+<div class="st"><div class="m">\[(x-2)(x+2)\gt0\]</div><div class="why">הפרש ריבועים</div></div>
+<div class="st"><div class="m">\[x=\pm2\]</div><div class="why">האפסים של הביטוי: כל גורם מתאפס</div></div>
+<div class="st res"><div class="m">\[x\lt-2\ \text{or}\ x\gt2\]</div><div class="why">פרבולה צוחקת, \(\gt0\) → מחוץ לשורשים</div></div>
+</div>
+<p>שימו לב: לא כותבים "\(x\gt\pm2\)" – זה לא אומר כלום.</p>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">פתרו: \(\dfrac{x+3}{x-1}\lt0\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(-3\lt x\lt1\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[x+3=0\Rightarrow x=-3\]</div><div class="why">אפס של המונה; עיגול ריק, כי האי-שוויון חזק (\(\lt\)) ו-0 לא מותר</div></div>
+<div class="st"><div class="m">\[x-1=0\Rightarrow x=1\]</div><div class="why">אפס של המכנה; תמיד עיגול ריק</div></div>
+<div class="st"><div class="m">\[x=-5:\ \frac{-2}{-6}\gt0\]</div><div class="why">נקודת בדיקה משמאל: +</div></div>
+<div class="st"><div class="m">\[x=0:\ \frac{3}{-1}\lt0\]</div><div class="why">נקודת בדיקה באמצע: −</div></div>
+<div class="st"><div class="m">\[x=2:\ \frac{5}{1}\gt0\]</div><div class="why">נקודת בדיקה מימין: +</div></div>
+<div class="st res"><div class="m">\[-3\lt x\lt1\]</div><div class="why">רק הקטע האמצעי שלילי</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">פתרו: \(5-x\le2x-1\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x\ge2\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[5+1\le2x+x\]</div><div class="why">מעבירים x ימינה ומספרים שמאלה</div></div>
+<div class="st"><div class="m">\[6\le3x\]</div><div class="why">מכנסים: \(5+1=6\), \(2x+x=3x\)</div></div>
+<div class="st res"><div class="m">\[2\le x\]</div><div class="why">מחלקים ב-3 (חיובי – הסימן נשאר)</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+</div></main>
+</div>
+
+<!-- ============================ PART C: TRIG ============================ -->
+<div data-part="trig" id="trig">
+<div class="part-head">
+  <div class="d">חלק ג'</div>
+  <h2>טריגונומטריה</h2>
+  <p>בקורס זוויות נמדדות ב<b>רדיאנים</b>, ו-\(\sin,\cos,\tan\) מוגדרים בעזרת <b>מעגל היחידה</b>. הערכים המיוחדים <b>לא</b> מופיעים בדף הנוסחאות – צריך לדעת אותם בעל פה (או לדעת לשחזר אותם מהמעגל).</p>
+  <nav class="toc" aria-label="תוכן חלק ג'">
+    <a href="#b10">רדיאנים ומעגל היחידה</a><a href="#b11">ערכים מיוחדים וגרפים</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<section class="topic" id="b10">
+<h3><span class="n">10</span>רדיאנים ומעגל היחידה</h3>
+<h4>מעלות ↔ רדיאנים</h4>
+<p>סיבוב שלם הוא \(360^\circ\), וברדיאנים הוא \(2\pi\) (ההיקף של מעגל ברדיוס 1). מכאן כל ההמרות: <span class="nosheet">לזכור בעל פה</span></p>
+\[2\pi=360^\circ\qquad\pi=180^\circ\qquad\frac\pi2=90^\circ\]
+\[\frac\pi3=60^\circ\qquad\frac\pi4=45^\circ\qquad\frac\pi6=30^\circ\]
+<p>כדי להמיר מעלות לרדיאנים כופלים ב-\(\frac{\pi}{180}\); מרדיאנים למעלות כופלים ב-\(\frac{180}{\pi}\) (או פשוט מציבים \(\pi=180^\circ\)).</p>
+
+<div class="ex"><header>דוגמה 10.1 · המרות</header><div class="body">
+<p class="q">(א) המירו \(150^\circ\) לרדיאנים. &nbsp; (ב) המירו \(\frac{3\pi}{4}\) למעלות.</p>
+<div class="steps">
+<div class="cap">(א)</div>
+<div class="st"><div class="m">\[150^\circ\cdot\frac{\pi}{180^\circ}=\frac{150\pi}{180}\]</div><div class="why">כופלים ב-\(\frac{\pi}{180}\)</div></div>
+<div class="st res"><div class="m">\[=\frac{5\pi}{6}\]</div><div class="why">מצמצמים ב-30</div></div>
+<div class="cap">(ב)</div>
+<div class="st"><div class="m">\[\frac{3\pi}{4}=\frac{3\cdot180^\circ}{4}\]</div><div class="why">מציבים \(\pi=180^\circ\)</div></div>
+<div class="st res"><div class="m">\[=\frac{540^\circ}{4}=135^\circ\]</div><div class="why">\(3\cdot180=540\), ומחלקים ב-4</div></div>
+</div>
+</div></div>
+
+<h4>מעגל היחידה</h4>
+<p>מעגל היחידה הוא מעגל ברדיוס 1 שמרכזו בראשית. מודדים זווית \(\alpha\) מהחלק החיובי של ציר x, <b>נגד כיוון השעון</b> (זווית שלילית – עם כיוון השעון). הקרן פוגשת את המעגל בנקודה אחת, ו<b>זו ההגדרה</b>:</p>
+<div class="callout memo"><span class="tag">לזכור בעל פה – ההגדרה</span>
+<p>הנקודה על מעגל היחידה בזווית \(\alpha\) היא \((\cos\alpha,\ \sin\alpha)\): <b>הקוסינוס הוא שיעור ה-x, והסינוס הוא שיעור ה-y</b>.</p>
+<p>\(\tan\alpha=\dfrac{\sin\alpha}{\cos\alpha}\), &nbsp; \(\cot\alpha=\dfrac{\cos\alpha}{\sin\alpha}\).</p>
+<p>\(\sin^2\alpha+\cos^2\alpha=1\) – פיתגורס בתוך המעגל (\(x^2+y^2=1\)). לא בדף!</p>
+<p>\(-1\le\sin\alpha\le1\), &nbsp; \(-1\le\cos\alpha\le1\) – כי הנקודה על מעגל ברדיוס 1.</p>
+</div>
+<figure class="narrow"><svg class="plot uc" viewBox="0 0 360 360" role="img" aria-label="מעגל היחידה עם זווית פאי חלקי 3" xmlns="http://www.w3.org/2000/svg"><text class="pl-lab" x="241.2" y="123.8" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">I</text><text class="pl-lab" x="118.8" y="123.8" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">II</text><text class="pl-lab" x="118.8" y="246.2" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">III</text><text class="pl-lab" x="241.2" y="246.2" text-anchor="middle" style="fill:var(--ink-3,#7b808a);font-size:16px">IV</text><line class="pl-axis" x1="8" y1="180" x2="346" y2="180"/><path class="pl-arrow" d="M354 180 l-9 -4.5 v9 z"/><line class="pl-axis" x1="180" y1="352" x2="180" y2="14"/><path class="pl-arrow" d="M180 6 l-4.5 9 h9 z"/><circle cx="180" cy="180" r="122.4" style="fill:none;stroke:var(--ink,#1b1d22);stroke-width:2"/><text class="pl-tl" x="306.4" y="196" text-anchor="start">1</text><text class="pl-tl" x="53.6" y="196" text-anchor="end">−1</text><text class="pl-tl" x="175" y="72.6" text-anchor="end">1</text><text class="pl-tl" x="175" y="296.4" text-anchor="end">−1</text><text class="pl-al" x="352" y="198" text-anchor="end">x</text><text class="pl-al" x="188" y="14" text-anchor="start">y</text><line x1="180" y1="180" x2="241.2" y2="74" style="stroke:var(--c1,#1f5fae);stroke-width:2.4"/><line x1="241.2" y1="180" x2="241.2" y2="74" style="stroke:var(--c2,#c0262d);stroke-width:3"/><line x1="180" y1="180" x2="241.2" y2="180" style="stroke:var(--c3,#2f7d32);stroke-width:3"/><path d="M206.93 180 A26.93 26.93 0 0 0 193.46 156.68" style="fill:none;stroke:var(--accent,#5b3fa0);stroke-width:2"/><text class="pl-lab" x="214.98" y="164.8" text-anchor="middle" style="fill:var(--accent,#5b3fa0)">α</text><text class="pl-lab" x="210.6" y="198" text-anchor="middle" style="fill:var(--c3,#2f7d32)">cos α</text><text class="pl-lab" x="247.2" y="132" text-anchor="start" style="fill:var(--c2,#c0262d)">sin α</text><circle class="pl-closed" cx="241.2" cy="74" r="5" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="249.2" y="64" text-anchor="start" style="fill:var(--c1,#1f5fae);font-size:13px">(cos α, sin α)</text></svg><figcaption>הזווית \(\alpha=\frac\pi3\). הקטע הירוק (על ציר x) הוא \(\cos\alpha=\frac12\); הקטע האדום (גובה) הוא \(\sin\alpha=\frac{\sqrt3}2\).</figcaption></figure>
+
+<h4>הרביעים והסימנים</h4>
+<p>הצירים מחלקים את המעגל לארבעה רביעים, ממוספרים נגד כיוון השעון. הסימן של cos הוא הסימן של x, והסימן של sin הוא הסימן של y: <span class="nosheet">לזכור בעל פה</span></p>
+<div class="tbl"><table class="c">
+<thead><tr><th>רביע</th><th>זוויות</th><th>\(\sin\)</th><th>\(\cos\)</th><th>\(\tan\)</th></tr></thead>
+<tbody>
+<tr><td>I</td><td>\(0\lt\alpha\lt\frac\pi2\)</td><td>+</td><td>+</td><td>+</td></tr>
+<tr><td>II</td><td>\(\frac\pi2\lt\alpha\lt\pi\)</td><td>+</td><td>−</td><td>−</td></tr>
+<tr><td>III</td><td>\(\pi\lt\alpha\lt\frac{3\pi}2\)</td><td>−</td><td>−</td><td>+</td></tr>
+<tr><td>IV</td><td>\(\frac{3\pi}2\lt\alpha\lt2\pi\)</td><td>−</td><td>+</td><td>−</td></tr>
+</tbody></table></div>
+<p>כדי לזכור: ברביע I הכול חיובי; ב-II רק sin; ב-III רק tan; ב-IV רק cos.</p>
+<p><b>מחזוריות:</b> הוספת סיבוב שלם (\(2\pi\)) מחזירה לאותה נקודה, ולכן \(\sin(\alpha+2\pi)=\sin\alpha\) ו-\(\cos(\alpha+2\pi)=\cos\alpha\). ל-tan ול-cot המחזור קצר יותר: \(\pi\). <span class="nosheet">לזכור בעל פה</span></p>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">המירו: \(210^\circ\) לרדיאנים, ו-\(\frac{5\pi}{3}\) למעלות.</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\frac{7\pi}{6}\) ו-\(300^\circ\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[210\cdot\frac{\pi}{180}=\frac{210\pi}{180}=\frac{7\pi}{6}\]</div><div class="why">מצמצמים ב-30</div></div>
+<div class="st res"><div class="m">\[\frac{5\pi}{3}=\frac{5\cdot180^\circ}{3}=300^\circ\]</div><div class="why">מציבים \(\pi=180^\circ\)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">הזווית \(\alpha\) ברביע III. מה הסימנים של \(\sin\alpha\), \(\cos\alpha\) ו-\(\tan\alpha\)?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\sin\alpha\lt0\), \(\cos\alpha\lt0\), \(\tan\alpha\gt0\).</p>
+<p>ברביע III הנקודה משמאל לציר y (x שלילי → cos שלילי) ומתחת לציר x (y שלילי → sin שלילי). tan הוא מנה של שני שליליים, ולכן חיובי.</p>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">ידוע ש-\(\sin\alpha=\frac35\) ו-\(\alpha\) ברביע II. מצאו את \(\cos\alpha\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\cos\alpha=-\frac45\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[\cos^2\alpha=1-\sin^2\alpha\]</div><div class="why">מהזהות \(\sin^2\alpha+\cos^2\alpha=1\)</div></div>
+<div class="st"><div class="m">\[=1-\frac9{25}=\frac{16}{25}\]</div><div class="why">\(\sin^2\alpha=\left(\frac35\right)^2=\frac9{25}\), ו-\(1=\frac{25}{25}\)</div></div>
+<div class="st"><div class="m">\[\cos\alpha=\pm\frac45\]</div><div class="why">שורש: שתי אפשרויות</div></div>
+<div class="st res"><div class="m">\[\cos\alpha=-\frac45\]</div><div class="why">ברביע II הקוסינוס שלילי</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b11">
+<h3><span class="n">11</span>הערכים המיוחדים של sin, cos, tan</h3>
+<div class="callout memo"><span class="tag">לזכור בעל פה – לא בדף הנוסחאות</span>
+<div class="tbl"><table class="c">
+<thead><tr><th>\(\alpha\)</th><th>\(0\)</th><th>\(\frac\pi6\)</th><th>\(\frac\pi4\)</th><th>\(\frac\pi3\)</th><th>\(\frac\pi2\)</th><th>\(\pi\)</th><th>\(\frac{3\pi}2\)</th></tr></thead>
+<tbody>
+<tr><th>מעלות</th><td>\(0^\circ\)</td><td>\(30^\circ\)</td><td>\(45^\circ\)</td><td>\(60^\circ\)</td><td>\(90^\circ\)</td><td>\(180^\circ\)</td><td>\(270^\circ\)</td></tr>
+<tr><th>\(\sin\)</th><td>\(0\)</td><td>\(\frac12\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac{\sqrt3}2\)</td><td>\(1\)</td><td>\(0\)</td><td>\(-1\)</td></tr>
+<tr><th>\(\cos\)</th><td>\(1\)</td><td>\(\frac{\sqrt3}2\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac12\)</td><td>\(0\)</td><td>\(-1\)</td><td>\(0\)</td></tr>
+<tr><th>\(\tan\)</th><td>\(0\)</td><td>\(\frac{\sqrt3}3=\frac1{\sqrt3}\)</td><td>\(1\)</td><td>\(\sqrt3\)</td><td>לא קיים</td><td>\(0\)</td><td>לא קיים</td></tr>
+<tr><th>\(\cot\)</th><td>לא קיים</td><td>\(\sqrt3\)</td><td>\(1\)</td><td>\(\frac1{\sqrt3}\)</td><td>\(0\)</td><td>לא קיים</td><td>\(0\)</td></tr>
+</tbody></table></div>
+<p><b>טריק לשורת ה-sin:</b> \(\frac{\sqrt0}2,\ \frac{\sqrt1}2,\ \frac{\sqrt2}2,\ \frac{\sqrt3}2,\ \frac{\sqrt4}2\) עבור \(0,\frac\pi6,\frac\pi4,\frac\pi3,\frac\pi2\). שורת ה-cos היא אותה שורה בסדר הפוך. tan = sin חלקי cos.</p>
+</div>
+<figure><svg class="plot uc" viewBox="0 0 420 420" role="img" aria-label="מעגל היחידה עם הזוויות המיוחדות" xmlns="http://www.w3.org/2000/svg"><line class="pl-axis" x1="8" y1="210" x2="406" y2="210"/><path class="pl-arrow" d="M414 210 l-9 -4.5 v9 z"/><line class="pl-axis" x1="210" y1="412" x2="210" y2="14"/><path class="pl-arrow" d="M210 6 l-4.5 9 h9 z"/><circle cx="210" cy="210" r="142.8" style="fill:none;stroke:var(--ink,#1b1d22);stroke-width:2"/><text class="pl-tl" x="356.8" y="226" text-anchor="start">1</text><text class="pl-tl" x="63.2" y="226" text-anchor="end">−1</text><text class="pl-tl" x="205" y="82.2" text-anchor="end">1</text><text class="pl-tl" x="205" y="346.8" text-anchor="end">−1</text><text class="pl-al" x="412" y="228" text-anchor="end">x</text><text class="pl-al" x="218" y="14" text-anchor="start">y</text><line x1="210" y1="210" x2="352.8" y2="210" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="352.8" cy="210" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="377.08" y="215" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">0</text><text class="pl-tl" x="377.08" y="229" text-anchor="start" style="font-size:11.5px">(1, 0)</text><line x1="210" y1="210" x2="333.67" y2="138.6" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="333.67" cy="138.6" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="354.69" y="131.46" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">π/6</text><text class="pl-tl" x="354.69" y="145.46" text-anchor="start" style="font-size:11.5px">(√3/2, 1/2)</text><line x1="210" y1="210" x2="310.97" y2="109.03" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="310.97" cy="109.03" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="328.14" y="96.86" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">π/4</text><text class="pl-tl" x="328.14" y="110.86" text-anchor="start" style="font-size:11.5px">(√2/2, √2/2)</text><line x1="210" y1="210" x2="281.4" y2="86.33" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="281.4" cy="86.33" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="293.54" y="70.31" text-anchor="start" style="fill:var(--accent,#5b3fa0);font-size:14px">π/3</text><text class="pl-tl" x="293.54" y="84.31" text-anchor="start" style="font-size:11.5px">(1/2, √3/2)</text><line x1="210" y1="210" x2="210" y2="67.2" style="stroke:var(--accent,#5b3fa0);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="210" cy="67.2" r="4.2" style="fill:var(--accent,#5b3fa0);stroke:var(--accent,#5b3fa0)"/><text class="pl-lab" x="210" y="47.92" text-anchor="middle" style="fill:var(--accent,#5b3fa0);font-size:14px">π/2</text><text class="pl-tl" x="210" y="61.92" text-anchor="middle" style="font-size:11.5px">(0, 1)</text><line x1="210" y1="210" x2="67.2" y2="210" style="stroke:var(--ink-2,#4a4f59);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="67.2" cy="210" r="4.2" style="fill:var(--ink-2,#4a4f59);stroke:var(--ink-2,#4a4f59)"/><text class="pl-lab" x="42.92" y="215" text-anchor="end" style="fill:var(--ink-2,#4a4f59);font-size:14px">π</text><text class="pl-tl" x="42.92" y="229" text-anchor="end" style="font-size:11.5px">(−1, 0)</text><line x1="210" y1="210" x2="210" y2="352.8" style="stroke:var(--ink-2,#4a4f59);stroke-width:1;opacity:.45"/><circle class="pl-closed" cx="210" cy="352.8" r="4.2" style="fill:var(--ink-2,#4a4f59);stroke:var(--ink-2,#4a4f59)"/><text class="pl-lab" x="210" y="382.08" text-anchor="middle" style="fill:var(--ink-2,#4a4f59);font-size:14px">3π/2</text><text class="pl-tl" x="210" y="396.08" text-anchor="middle" style="font-size:11.5px">(0, −1)</text></svg><figcaption>הזוויות המיוחדות ברביע הראשון, והנקודות \((\cos\alpha,\sin\alpha)\) שלהן. שאר הרביעים הם "השתקפויות" של הרביע הראשון.</figcaption></figure>
+
+<h4>זוויות מחוץ לרביע הראשון</h4>
+<div class="recipe"><span class="tag">מתכון</span><h5>לחשב sin / cos / tan של זווית כמו \(\frac{5\pi}6\), \(\frac{4\pi}3\), \(-\frac\pi4\)</h5>
+<ol>
+<li><div>כותבים את הזווית כ-\(\pi-\beta\), \(\pi+\beta\) או \(2\pi-\beta\), כש-\(\beta\) היא \(\frac\pi6,\frac\pi4\) או \(\frac\pi3\) ("זווית הייחוס").</div></li>
+<li><div>הערך המוחלט שווה לערך של \(\beta\) מהטבלה.</div></li>
+<li><div>הסימן נקבע לפי הרביע (טבלת הסימנים בסעיף 10).</div></li>
+<li><div>לזווית שלילית: \(\sin(-x)=-\sin x\), \(\cos(-x)=\cos x\), \(\tan(-x)=-\tan x\) <span class="sheet">בדף הנוסחאות</span></div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 11.1 · ארבע זוויות</header><div class="body">
+<p class="q">חשבו: \(\sin\frac{5\pi}6\), \(\cos\frac{2\pi}3\), \(\cos\frac{7\pi}6\), \(\tan\left(-\frac\pi4\right)\).</p>
+<div class="steps">
+<div class="cap">\(\sin\frac{5\pi}6\)</div>
+<div class="st"><div class="m">\[\frac{5\pi}6=\pi-\frac\pi6\]</div><div class="why">רביע II, זווית ייחוס \(\frac\pi6\)</div></div>
+<div class="st res"><div class="m">\[\sin\frac{5\pi}6=+\sin\frac\pi6=\frac12\]</div><div class="why">ברביע II sin חיובי</div></div>
+<div class="cap">\(\cos\frac{2\pi}3\)</div>
+<div class="st"><div class="m">\[\frac{2\pi}3=\pi-\frac\pi3\]</div><div class="why">רביע II, זווית ייחוס \(\frac\pi3\)</div></div>
+<div class="st res"><div class="m">\[\cos\frac{2\pi}3=-\cos\frac\pi3=-\frac12\]</div><div class="why">ברביע II cos שלילי</div></div>
+<div class="cap">\(\cos\frac{7\pi}6\)</div>
+<div class="st"><div class="m">\[\frac{7\pi}6=\pi+\frac\pi6\]</div><div class="why">רביע III, זווית ייחוס \(\frac\pi6\)</div></div>
+<div class="st res"><div class="m">\[\cos\frac{7\pi}6=-\cos\frac\pi6=-\frac{\sqrt3}2\]</div><div class="why">ברביע III cos שלילי</div></div>
+<div class="cap">\(\tan\left(-\frac\pi4\right)\)</div>
+<div class="st"><div class="m">\[\tan\left(-\frac\pi4\right)=-\tan\frac\pi4\]</div><div class="why">tan אי-זוגית (בדף הנוסחאות)</div></div>
+<div class="st res"><div class="m">\[=-1\]</div><div class="why">\(\tan\frac\pi4=1\)</div></div>
+</div>
+</div></div>
+
+<h4>הגרפים <span class="sheet">בדף הנוסחאות</span></h4>
+<figure><svg class="plot" viewBox="0 0 640 200" role="img" aria-label="גרף הסינוס" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip821b55a5"><rect x="30" y="16" width="584" height="164"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="47.48" y1="18" x2="47.48" y2="178"/><line class="pl-grid" x1="116.11" y1="18" x2="116.11" y2="178"/><line class="pl-grid" x1="184.74" y1="18" x2="184.74" y2="178"/><line class="pl-grid" x1="253.37" y1="18" x2="253.37" y2="178"/><line class="pl-grid" x1="322" y1="18" x2="322" y2="178"/><line class="pl-grid" x1="390.63" y1="18" x2="390.63" y2="178"/><line class="pl-grid" x1="459.26" y1="18" x2="459.26" y2="178"/><line class="pl-grid" x1="527.89" y1="18" x2="527.89" y2="178"/><line class="pl-grid" x1="596.52" y1="18" x2="596.52" y2="178"/><line class="pl-grid" x1="30" y1="148" x2="614" y2="148"/><line class="pl-grid" x1="30" y1="48" x2="614" y2="48"/></g><g clip-path="url(#clip821b55a5)"><path class="pl-curve" d="M30 117.5 L64.2 79.3 L72.5 70.9 L80.9 63.4 L89.2 57.2 L97.6 52.4 L105.9 49.4 L113.4 48.1 L120.9 48.3 L129.3 50.3 L137.6 53.9 L146 59.2 L155.1 66.7 L164.3 75.5 L174.3 86.2 L201 116.2 L209.4 124.7 L216.9 131.6 L226.1 138.5 L234.4 143.4 L242.7 146.5 L251.1 147.9 L259.4 147.5 L267.8 145.3 L276.1 141.4 L284.5 135.9 L292.8 129 L302 120.1 L337 81.2 L344.5 73.3 L352 66.3 L360.4 59.5 L367.9 54.6 L375.4 51 L382.9 48.8 L387.9 48.1 L392.1 48 L396.3 48.4 L401.3 49.5 L410.4 53 L419.6 58.6 L428.8 65.9 L438.8 75.4 L448.8 86.2 L474.7 115.3 L483 123.9 L490.5 130.8 L498.9 137.4 L507.2 142.5 L515.6 146 L523.1 147.7 L528.1 148 L532.2 147.8 L536.4 147.1 L541.4 145.6 L550.6 141.4 L559.8 135.3 L568.1 128.3 L578.1 118.4 L614 78.5" style="stroke:var(--c1,#1f5fae)"/></g><line class="pl-axis" x1="24" y1="98" x2="622" y2="98"/><path class="pl-arrow" d="M628 98 l-9 -4.5 v9 z"/><line class="pl-axis" x1="322" y1="184" x2="322" y2="10"/><path class="pl-arrow" d="M322 4 l-4.5 9 h9 z"/><text class="pl-al" x="626" y="116" text-anchor="end">x</text><text class="pl-al" x="330" y="14" text-anchor="start">y</text><line class="pl-tick" x1="47.48" y1="94" x2="47.48" y2="102"/><text class="pl-tl" x="47.48" y="115" text-anchor="middle">−2π</text><line class="pl-tick" x1="116.11" y1="94" x2="116.11" y2="102"/><text class="pl-tl" x="116.11" y="115" text-anchor="middle">−3π/2</text><line class="pl-tick" x1="184.74" y1="94" x2="184.74" y2="102"/><text class="pl-tl" x="184.74" y="115" text-anchor="middle">−π</text><line class="pl-tick" x1="253.37" y1="94" x2="253.37" y2="102"/><text class="pl-tl" x="253.37" y="115" text-anchor="middle">−π/2</text><line class="pl-tick" x1="322" y1="94" x2="322" y2="102"/><text class="pl-tl" x="317" y="115" text-anchor="middle">0</text><line class="pl-tick" x1="390.63" y1="94" x2="390.63" y2="102"/><text class="pl-tl" x="390.63" y="115" text-anchor="middle">π/2</text><line class="pl-tick" x1="459.26" y1="94" x2="459.26" y2="102"/><text class="pl-tl" x="459.26" y="115" text-anchor="middle">π</text><line class="pl-tick" x1="527.89" y1="94" x2="527.89" y2="102"/><text class="pl-tl" x="527.89" y="115" text-anchor="middle">3π/2</text><line class="pl-tick" x1="596.52" y1="94" x2="596.52" y2="102"/><text class="pl-tl" x="596.52" y="115" text-anchor="middle">2π</text><line class="pl-tick" x1="318" y1="148" x2="326" y2="148"/><text class="pl-tl" x="315" y="152.5" text-anchor="end">−1</text><line class="pl-tick" x1="318" y1="48" x2="326" y2="48"/><text class="pl-tl" x="315" y="52.5" text-anchor="end">1</text><text class="pl-lab" x="397.18" y="33" text-anchor="start" style="fill:var(--c1,#1f5fae)">y = sin x</text></svg><figcaption>\(y=\sin x\): מחזור \(2\pi\), ערכים בין ‎−1 ל-1, מתאפסת ב-\(x=0,\pm\pi,\pm2\pi,\dots\)</figcaption></figure>
+<figure><svg class="plot" viewBox="0 0 640 200" role="img" aria-label="גרף הקוסינוס" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip123b0edb"><rect x="30" y="16" width="584" height="164"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="47.48" y1="18" x2="47.48" y2="178"/><line class="pl-grid" x1="116.11" y1="18" x2="116.11" y2="178"/><line class="pl-grid" x1="184.74" y1="18" x2="184.74" y2="178"/><line class="pl-grid" x1="253.37" y1="18" x2="253.37" y2="178"/><line class="pl-grid" x1="322" y1="18" x2="322" y2="178"/><line class="pl-grid" x1="390.63" y1="18" x2="390.63" y2="178"/><line class="pl-grid" x1="459.26" y1="18" x2="459.26" y2="178"/><line class="pl-grid" x1="527.89" y1="18" x2="527.89" y2="178"/><line class="pl-grid" x1="596.52" y1="18" x2="596.52" y2="178"/><line class="pl-grid" x1="30" y1="148" x2="614" y2="148"/><line class="pl-grid" x1="30" y1="48" x2="614" y2="48"/></g><g clip-path="url(#clip123b0edb)"><path class="pl-curve" d="M30 51.9 L35.8 49.8 L40.8 48.6 L45.9 48 L50.9 48.1 L55.9 48.9 L61.7 50.6 L66.7 52.8 L72.5 56 L82.6 63.3 L93.4 73.2 L104.3 84.6 L132.6 116.4 L141 124.9 L149.3 132.4 L158.5 139.2 L167.7 144.2 L176 147 L184.3 148 L191.9 147.3 L200.2 144.9 L208.5 140.8 L216.9 135.1 L225.2 128 L234.4 119 L268.6 80.9 L282.8 66.8 L291.1 60 L298.6 55 L306.1 51.3 L313.7 48.9 L322 48 L326.2 48.2 L331.2 49.1 L340.4 52.3 L349.5 57.6 L358.7 64.6 L368.7 74 L379.6 85.5 L407.1 116.4 L415.4 124.9 L423.8 132.4 L433 139.2 L442.1 144.2 L450.5 147 L458.8 148 L467.2 147.2 L475.5 144.6 L484.7 139.8 L493.9 133.1 L502.2 125.7 L510.5 117.3 L539.7 84.6 L550.6 73.2 L561.4 63.3 L571.5 56 L577.3 52.8 L582.3 50.6 L588.1 48.9 L593.1 48.1 L598.1 48 L603.2 48.6 L608.2 49.8 L614 51.9" style="stroke:var(--c2,#c0262d)"/></g><line class="pl-axis" x1="24" y1="98" x2="622" y2="98"/><path class="pl-arrow" d="M628 98 l-9 -4.5 v9 z"/><line class="pl-axis" x1="322" y1="184" x2="322" y2="10"/><path class="pl-arrow" d="M322 4 l-4.5 9 h9 z"/><text class="pl-al" x="626" y="116" text-anchor="end">x</text><text class="pl-al" x="330" y="14" text-anchor="start">y</text><line class="pl-tick" x1="47.48" y1="94" x2="47.48" y2="102"/><text class="pl-tl" x="47.48" y="115" text-anchor="middle">−2π</text><line class="pl-tick" x1="116.11" y1="94" x2="116.11" y2="102"/><text class="pl-tl" x="116.11" y="115" text-anchor="middle">−3π/2</text><line class="pl-tick" x1="184.74" y1="94" x2="184.74" y2="102"/><text class="pl-tl" x="184.74" y="115" text-anchor="middle">−π</text><line class="pl-tick" x1="253.37" y1="94" x2="253.37" y2="102"/><text class="pl-tl" x="253.37" y="115" text-anchor="middle">−π/2</text><line class="pl-tick" x1="322" y1="94" x2="322" y2="102"/><text class="pl-tl" x="317" y="115" text-anchor="middle">0</text><line class="pl-tick" x1="390.63" y1="94" x2="390.63" y2="102"/><text class="pl-tl" x="390.63" y="115" text-anchor="middle">π/2</text><line class="pl-tick" x1="459.26" y1="94" x2="459.26" y2="102"/><text class="pl-tl" x="459.26" y="115" text-anchor="middle">π</text><line class="pl-tick" x1="527.89" y1="94" x2="527.89" y2="102"/><text class="pl-tl" x="527.89" y="115" text-anchor="middle">3π/2</text><line class="pl-tick" x1="596.52" y1="94" x2="596.52" y2="102"/><text class="pl-tl" x="596.52" y="115" text-anchor="middle">2π</text><line class="pl-tick" x1="318" y1="148" x2="326" y2="148"/><text class="pl-tl" x="315" y="152.5" text-anchor="end">−1</text><line class="pl-tick" x1="318" y1="48" x2="326" y2="48"/><text class="pl-tl" x="315" y="52.5" text-anchor="end">1</text><text class="pl-lab" x="332.92" y="33" text-anchor="start" style="fill:var(--c2,#c0262d)">y = cos x</text></svg><figcaption>\(y=\cos x\): אותו גל כמו sin, מוזז ב-\(\frac\pi2\). ב-\(x=0\) שווה 1. מתאפסת ב-\(x=\pm\frac\pi2,\pm\frac{3\pi}2,\dots\)</figcaption></figure>
+<figure><svg class="plot" viewBox="0 0 640 280" role="img" aria-label="גרף הטנגנס" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip9118d1b0"><rect x="30" y="16" width="584" height="244"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="47.48" y1="18" x2="47.48" y2="258"/><line class="pl-grid" x1="116.11" y1="18" x2="116.11" y2="258"/><line class="pl-grid" x1="184.74" y1="18" x2="184.74" y2="258"/><line class="pl-grid" x1="253.37" y1="18" x2="253.37" y2="258"/><line class="pl-grid" x1="322" y1="18" x2="322" y2="258"/><line class="pl-grid" x1="390.63" y1="18" x2="390.63" y2="258"/><line class="pl-grid" x1="459.26" y1="18" x2="459.26" y2="258"/><line class="pl-grid" x1="527.89" y1="18" x2="527.89" y2="258"/><line class="pl-grid" x1="596.52" y1="18" x2="596.52" y2="258"/><line class="pl-grid" x1="30" y1="198" x2="614" y2="198"/><line class="pl-grid" x1="30" y1="78" x2="614" y2="78"/></g><g clip-path="url(#clip9118d1b0)"><line class="pl-asym" x1="116.11" y1="18" x2="116.11" y2="258" style="stroke:var(--ink-3,#7b808a)"/><line class="pl-asym" x1="253.37" y1="18" x2="253.37" y2="258" style="stroke:var(--ink-3,#7b808a)"/><line class="pl-asym" x1="390.63" y1="18" x2="390.63" y2="258" style="stroke:var(--ink-3,#7b808a)"/><line class="pl-asym" x1="527.89" y1="18" x2="527.89" y2="258" style="stroke:var(--ink-3,#7b808a)"/><path class="pl-curve" d="M30 150.7 L64.3 125.9 L72.6 118.5 L79.3 111.2 L86 101.6 L91 91.6 L95.2 80.1 L98.6 67.4 L101.1 54.4 L103.6 36.4 L105.2 19.9 L106.9 -2.4 L108.6 -34.5 L110.3 -84.6 L112.8 -222 L116.1 -222" style="stroke:var(--c3,#2f7d32)"/><path class="pl-curve" d="M116.1 498 L119.5 498 L121.1 397.9 L123.6 310.3 L125.3 278.3 L127 256 L129.5 232.8 L132 216.8 L135.4 201.6 L139.5 188.5 L144.6 177.4 L150.4 168 L157.1 160 L165.5 152.1 L174.7 145 L199.8 127.2 L207.3 120.9 L213.2 115.1 L219.9 106.8 L224.9 98.6 L229.1 89.7 L233.3 77.4 L236.6 63.6 L240 43.2 L242.5 20 L244.2 -2.3 L245.8 -34.3 L247.5 -84.4 L250 -222 L253.4 -222" style="stroke:var(--c3,#2f7d32)"/><path class="pl-curve" d="M253.4 498 L256.7 498 L258.4 397.9 L260.9 310.3 L262.6 278.3 L264.2 256 L266.8 232.8 L269.3 216.8 L272.6 201.6 L276.8 188.5 L281.8 177.4 L287.7 168 L294.4 160 L302.7 152.1 L312 145 L337.1 127.2 L344.6 120.9 L350.5 115.1 L357.2 106.8 L362.2 98.6 L366.4 89.7 L370.5 77.4 L373.9 63.6 L377.2 43.2 L379.8 20 L381.4 -2.3 L383.1 -34.3 L384.8 -84.4 L387.3 -222 L390.6 -222" style="stroke:var(--c3,#2f7d32)"/><path class="pl-curve" d="M390.6 498 L394 498 L396.5 360.4 L398.2 310.3 L399.8 278.3 L401.5 256 L404 232.8 L407.4 212.4 L410.7 198.6 L414.9 186.3 L419.1 177.4 L424.1 169.2 L430.8 160.9 L436.7 155.1 L444.2 148.8 L469.3 131 L478.5 123.9 L486.9 116 L493.6 108 L499.4 98.6 L504.5 87.5 L508.6 74.4 L512 59.2 L514.5 43.2 L517 20 L518.7 -2.3 L520.4 -34.3 L522.9 -121.9 L524.5 -222 L527.9 -222" style="stroke:var(--c3,#2f7d32)"/><path class="pl-curve" d="M527.9 498 L531.2 498 L533.7 360.6 L535.4 310.5 L537.1 278.4 L538.8 256.1 L540.4 239.6 L542.9 221.6 L545.4 208.6 L548.8 195.9 L553 184.4 L558 174.4 L564.7 164.8 L571.4 157.5 L579.7 150.1 L614 125.3" style="stroke:var(--c3,#2f7d32)"/></g><line class="pl-axis" x1="24" y1="138" x2="622" y2="138"/><path class="pl-arrow" d="M628 138 l-9 -4.5 v9 z"/><line class="pl-axis" x1="322" y1="264" x2="322" y2="10"/><path class="pl-arrow" d="M322 4 l-4.5 9 h9 z"/><text class="pl-al" x="626" y="156" text-anchor="end">x</text><text class="pl-al" x="330" y="14" text-anchor="start">y</text><line class="pl-tick" x1="47.48" y1="134" x2="47.48" y2="142"/><text class="pl-tl" x="47.48" y="155" text-anchor="middle">−2π</text><line class="pl-tick" x1="116.11" y1="134" x2="116.11" y2="142"/><text class="pl-tl" x="116.11" y="155" text-anchor="middle">−3π/2</text><line class="pl-tick" x1="184.74" y1="134" x2="184.74" y2="142"/><text class="pl-tl" x="184.74" y="155" text-anchor="middle">−π</text><line class="pl-tick" x1="253.37" y1="134" x2="253.37" y2="142"/><text class="pl-tl" x="253.37" y="155" text-anchor="middle">−π/2</text><line class="pl-tick" x1="322" y1="134" x2="322" y2="142"/><text class="pl-tl" x="317" y="155" text-anchor="middle">0</text><line class="pl-tick" x1="390.63" y1="134" x2="390.63" y2="142"/><text class="pl-tl" x="390.63" y="155" text-anchor="middle">π/2</text><line class="pl-tick" x1="459.26" y1="134" x2="459.26" y2="142"/><text class="pl-tl" x="459.26" y="155" text-anchor="middle">π</text><line class="pl-tick" x1="527.89" y1="134" x2="527.89" y2="142"/><text class="pl-tl" x="527.89" y="155" text-anchor="middle">3π/2</text><line class="pl-tick" x1="596.52" y1="134" x2="596.52" y2="142"/><text class="pl-tl" x="596.52" y="155" text-anchor="middle">2π</text><line class="pl-tick" x1="318" y1="198" x2="326" y2="198"/><text class="pl-tl" x="315" y="202.5" text-anchor="end">−2</text><line class="pl-tick" x1="318" y1="78" x2="326" y2="78"/><text class="pl-tl" x="315" y="82.5" text-anchor="end">2</text><text class="pl-lab" x="341.66" y="36" text-anchor="start" style="fill:var(--c3,#2f7d32)">y = tan x</text></svg><figcaption>\(y=\tan x\): מחזור \(\pi\). לא מוגדרת איפה ש-\(\cos x=0\) (\(x=\frac\pi2+\pi k\)) – שם יש אסימפטוטות אנכיות (הקווים המקווקווים).</figcaption></figure>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">חשבו: \(\sin\frac{2\pi}3\) ו-\(\cos\pi\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\frac{\sqrt3}2\) ו-\(-1\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac{2\pi}3=\pi-\frac\pi3\Rightarrow\sin\frac{2\pi}3=\sin\frac\pi3=\frac{\sqrt3}2\]</div><div class="why">רביע II, sin חיובי</div></div>
+<div class="st res"><div class="m">\[\cos\pi=-1\]</div><div class="why">הנקודה בזווית \(\pi\) היא \((-1,0)\), והקוסינוס הוא שיעור ה-x</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">חשבו: \(\sin^2\frac\pi3+\cos^2\frac\pi3\) – פעם מהטבלה ופעם בלי טבלה.</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(1\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[\left(\frac{\sqrt3}2\right)^2+\left(\frac12\right)^2=\frac34+\frac14\]</div><div class="why">מהטבלה</div></div>
+<div class="st"><div class="m">\[=1\]</div><div class="why">\(\frac34+\frac14=\frac44\)</div></div>
+<div class="st res"><div class="m">\[\sin^2\alpha+\cos^2\alpha=1\]</div><div class="why">בלי טבלה: זו הזהות הבסיסית, והיא נכונה לכל זווית \(\alpha\)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">חשבו: \(\tan\frac{3\pi}4\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(-1\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[\frac{3\pi}4=\pi-\frac\pi4\]</div><div class="why">רביע II, זווית ייחוס \(\frac\pi4\)</div></div>
+<div class="st res"><div class="m">\[\tan\frac{3\pi}4=-\tan\frac\pi4=-1\]</div><div class="why">ברביע II tan שלילי</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+</div></main>
+</div>
+
+<!-- ============================ PART D: FUNCTIONS ============================ -->
+<div data-part="func" id="functions">
+<div class="part-head">
+  <div class="d">חלק ד'</div>
+  <h2>מה זו פונקציה</h2>
+  <p>כל הקורס עוסק בפונקציות. כאן ההגדרה, איך מציבים בפונקציה (כולל \(f(x+1)\), שמופיע הרבה במבחן), מה זה תחום הגדרה, ואיך נראים הגרפים של פונקציות היסוד.</p>
+  <nav class="toc" aria-label="תוכן חלק ד'">
+    <a href="#b12">פונקציה, הצבה ותחום</a><a href="#b13">פונקציות היסוד והגרפים שלהן</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<section class="topic" id="b12">
+<h3><span class="n">12</span>פונקציה, הצבה ותחום הגדרה</h3>
+<p><b>פונקציה</b> \(f\) היא חוק שמתאים <b>לכל</b> מספר \(x\) (מתוך תחום מסוים) <b>מספר אחד בלבד</b> \(y\). כותבים \(y=f(x)\) וקוראים "f של x". אפשר לחשוב עליה כמו על מכונה: מכניסים x, יוצא y.</p>
+<figure class="narrow"><svg class="plot" viewBox="0 0 420 130" role="img" aria-label="מכונה: נכנס 3, יוצא 9" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="mArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ink-2,#4a4f59)"/></marker></defs>
+<text x="40" y="58" text-anchor="middle" class="pl-lab" style="font-size:26px;fill:var(--c1,#1f5fae)">3</text>
+<text x="40" y="88" text-anchor="middle" class="pl-heb" direction="rtl" style="fill:var(--ink-2,#4a4f59)">קלט x</text>
+<line x1="62" y1="50" x2="140" y2="50" style="stroke:var(--ink-2,#4a4f59);stroke-width:2" marker-end="url(#mArr)"/>
+<rect x="146" y="14" width="128" height="74" rx="14" style="fill:var(--func-soft,#f8e3ea);stroke:var(--func,#a2365d);stroke-width:2.5"/>
+<text x="210" y="46" text-anchor="middle" class="pl-lab" style="font-size:22px;font-style:italic;fill:var(--func,#a2365d)">f</text>
+<text x="210" y="74" text-anchor="middle" class="pl-lab" style="font-size:16px">x ↦ x²</text>
+<line x1="280" y1="50" x2="358" y2="50" style="stroke:var(--ink-2,#4a4f59);stroke-width:2" marker-end="url(#mArr)"/>
+<text x="384" y="58" text-anchor="middle" class="pl-lab" style="font-size:26px;fill:var(--c2,#c0262d)">9</text>
+<text x="384" y="88" text-anchor="middle" class="pl-heb" direction="rtl" style="fill:var(--ink-2,#4a4f59)">פלט f(x)</text>
+<text x="210" y="118" text-anchor="middle" class="pl-lab" style="font-size:15px">f(3) = 3² = 9</text>
+</svg><figcaption>הפונקציה \(f(x)=x^2\) כמכונה: נכנס 3, יוצא 9. לכל קלט יש פלט <b>אחד</b>.</figcaption></figure>
+<p>דרכים לתאר פונקציה: <b>נוסחה</b> (\(f(x)=x^2\)), <b>כמה נוסחאות לפי מקרים</b> (פונקציה מפוצלת, בהמשך הסעיף), או <b>גרף</b> – כל הנקודות \((x,f(x))\) במערכת צירים.</p>
+<p>בגרף, "לכל x יש y אחד בלבד" פירושו: <b>כל קו אנכי פוגש את הגרף לכל היותר פעם אחת.</b></p>
+<figure class="narrow"><svg class="plot" viewBox="0 0 360 260" role="img" aria-label="פרבולה שוכבת וקו אנכי שחותך אותה פעמיים" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip34893aff"><rect x="30" y="16" width="304" height="224"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="238"/><line class="pl-grid" x1="70.53" y1="18" x2="70.53" y2="238"/><line class="pl-grid" x1="111.07" y1="18" x2="111.07" y2="238"/><line class="pl-grid" x1="151.6" y1="18" x2="151.6" y2="238"/><line class="pl-grid" x1="192.13" y1="18" x2="192.13" y2="238"/><line class="pl-grid" x1="232.67" y1="18" x2="232.67" y2="238"/><line class="pl-grid" x1="273.2" y1="18" x2="273.2" y2="238"/><line class="pl-grid" x1="313.73" y1="18" x2="313.73" y2="238"/><line class="pl-grid" x1="30" y1="222.29" x2="334" y2="222.29"/><line class="pl-grid" x1="30" y1="190.86" x2="334" y2="190.86"/><line class="pl-grid" x1="30" y1="159.43" x2="334" y2="159.43"/><line class="pl-grid" x1="30" y1="128" x2="334" y2="128"/><line class="pl-grid" x1="30" y1="96.57" x2="334" y2="96.57"/><line class="pl-grid" x1="30" y1="65.14" x2="334" y2="65.14"/><line class="pl-grid" x1="30" y1="33.71" x2="334" y2="33.71"/></g><g clip-path="url(#clip34893aff)"><line class="pl-asym" x1="232.67" y1="18" x2="232.67" y2="238" style="stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="236.67" y="32" text-anchor="start" style="fill:var(--c1,#1f5fae)">x = 4</text><path class="pl-curve" d="M70.5 128 L71 124.7 L71.8 122.4 L74.9 117.7 L80.1 112.7 L87.1 107.9 L96.6 102.8 L107.9 97.8 L121.4 92.8 L136.6 87.9 L154 82.9 L173.6 77.9 L218.8 67.9 L272.3 57.9 L334 47.9" style="stroke:var(--c2,#c0262d)"/><path class="pl-curve" d="M70.5 128 L71 131.3 L71.8 133.6 L74.9 138.3 L80.1 143.3 L87.1 148.1 L96.6 153.2 L107.9 158.2 L121.4 163.2 L136.6 168.1 L154 173.1 L173.6 178.1 L218.8 188.1 L272.3 198.1 L334 208.1" style="stroke:var(--c2,#c0262d)"/></g><line class="pl-axis" x1="24" y1="128" x2="342" y2="128"/><path class="pl-arrow" d="M348 128 l-9 -4.5 v9 z"/><line class="pl-axis" x1="70.53" y1="244" x2="70.53" y2="10"/><path class="pl-arrow" d="M70.53 4 l-4.5 9 h9 z"/><text class="pl-al" x="346" y="146" text-anchor="end">x</text><text class="pl-al" x="78.53" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="124" x2="30" y2="132"/><text class="pl-tl" x="30" y="145" text-anchor="middle">−1</text><line class="pl-tick" x1="70.53" y1="124" x2="70.53" y2="132"/><text class="pl-tl" x="65.53" y="145" text-anchor="middle">0</text><line class="pl-tick" x1="111.07" y1="124" x2="111.07" y2="132"/><text class="pl-tl" x="111.07" y="145" text-anchor="middle">1</text><line class="pl-tick" x1="151.6" y1="124" x2="151.6" y2="132"/><text class="pl-tl" x="151.6" y="145" text-anchor="middle">2</text><line class="pl-tick" x1="192.13" y1="124" x2="192.13" y2="132"/><text class="pl-tl" x="192.13" y="145" text-anchor="middle">3</text><line class="pl-tick" x1="232.67" y1="124" x2="232.67" y2="132"/><text class="pl-tl" x="232.67" y="145" text-anchor="middle">4</text><line class="pl-tick" x1="273.2" y1="124" x2="273.2" y2="132"/><text class="pl-tl" x="273.2" y="145" text-anchor="middle">5</text><line class="pl-tick" x1="313.73" y1="124" x2="313.73" y2="132"/><text class="pl-tl" x="313.73" y="145" text-anchor="middle">6</text><line class="pl-tick" x1="66.53" y1="222.29" x2="74.53" y2="222.29"/><text class="pl-tl" x="63.53" y="226.79" text-anchor="end">−3</text><line class="pl-tick" x1="66.53" y1="190.86" x2="74.53" y2="190.86"/><text class="pl-tl" x="63.53" y="195.36" text-anchor="end">−2</text><line class="pl-tick" x1="66.53" y1="159.43" x2="74.53" y2="159.43"/><text class="pl-tl" x="63.53" y="163.93" text-anchor="end">−1</text><line class="pl-tick" x1="66.53" y1="96.57" x2="74.53" y2="96.57"/><text class="pl-tl" x="63.53" y="101.07" text-anchor="end">1</text><line class="pl-tick" x1="66.53" y1="65.14" x2="74.53" y2="65.14"/><text class="pl-tl" x="63.53" y="69.64" text-anchor="end">2</text><line class="pl-tick" x1="66.53" y1="33.71" x2="74.53" y2="33.71"/><text class="pl-tl" x="63.53" y="38.21" text-anchor="end">3</text><text class="pl-lab" x="163.76" y="46.29" text-anchor="end" style="fill:var(--c2,#c0262d)">x = y²</text><circle class="pl-closed" cx="232.67" cy="65.14" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><circle class="pl-closed" cx="232.67" cy="190.86" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/></svg><figcaption>העקומה \(x=y^2\) (פרבולה "שוכבת") <b>אינה</b> גרף של פונקציה: הקו האנכי \(x=4\) פוגש אותה פעמיים, ב-\(y=2\) וב-\(y=-2\).</figcaption></figure>
+
+<h4>הצבה בפונקציה</h4>
+<p>\(f(\square)\) אומר: <b>בכל מקום שכתוב x בנוסחה, כתבו את מה שבתוך הסוגריים</b> – בתוך סוגריים! זה נכון גם כשבתוך הסוגריים יש ביטוי שלם כמו \(x+1\).</p>
+<div class="ex"><header>דוגמה 12.1 · הצבה של מספר ושל ביטוי</header><div class="body">
+<p class="q">נתון \(f(x)=x^2-3x+1\). חשבו את \(f(2)\), \(f(-x)\) ו-\(f(x+1)\).</p>
+<div class="steps">
+<div class="cap">\(f(2)\)</div>
+<div class="st"><div class="m">\[f(2)=2^2-3\cdot2+1\]</div><div class="why">מחליפים כל x ב-2</div></div>
+<div class="st res"><div class="m">\[=4-6+1=-1\]</div><div class="why">\(2^2=4\), \(3\cdot2=6\)</div></div>
+<div class="cap">\(f(-x)\)</div>
+<div class="st"><div class="m">\[f(-x)=(-x)^2-3(-x)+1\]</div><div class="why">מחליפים כל x ב-\((-x)\) – עם סוגריים</div></div>
+<div class="st res"><div class="m">\[=x^2+3x+1\]</div><div class="why">\((-x)^2=x^2\), ו-\(-3\cdot(-x)=+3x\)</div></div>
+<div class="cap">\(f(x+1)\)</div>
+<div class="st"><div class="m">\[f(x+1)=(x+1)^2-3(x+1)+1\]</div><div class="why">מחליפים כל x ב-\((x+1)\)</div></div>
+<div class="st"><div class="m">\[=x^2+2x+1-3x-3+1\]</div><div class="why">פותחים: \((x+1)^2\) לפי כפל מקוצר, ו-\(-3\) כפול כל איבר</div></div>
+<div class="st res"><div class="m">\[=x^2-x-1\]</div><div class="why">מכנסים איברים דומים: \(2x-3x=-x\), \(1-3+1=-1\)</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 12.2 · פונקציה בתוך פונקציה (הרכבה)</header><div class="body">
+<p class="q">נתון \(f(x)=x^2+1\) ו-\(g(x)=2x-3\). חשבו את \(f(g(x))\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[f(g(x))=f(2x-3)\]</div><div class="why">קודם מחשבים את הפנימית: \(g(x)=2x-3\)</div></div>
+<div class="st"><div class="m">\[=(2x-3)^2+1\]</div><div class="why">מציבים \((2x-3)\) במקום x בנוסחה של f</div></div>
+<div class="st"><div class="m">\[=4x^2-12x+9+1\]</div><div class="why">\((a-b)^2\) עם \(a=2x,\ b=3\)</div></div>
+<div class="st res"><div class="m">\[=4x^2-12x+10\]</div><div class="why">\(9+1=10\)</div></div>
+</div>
+</div></div>
+
+<h4>תחום הגדרה וטווח</h4>
+<dl class="kv">
+<dt>תחום הגדרה</dt><dd>כל ה-x שאפשר להציב בנוסחה ולקבל מספר. (נקרא גם "תחום ההגדרה המקסימלי".)</dd>
+<dt>טווח</dt><dd>(נקרא גם "תחום הערכים" או "תמונה") – כל ערכי y שהפונקציה באמת מקבלת.</dd>
+</dl>
+<div class="callout memo"><span class="tag">לזכור בעל פה – שלוש הבעיות הבסיסיות</span>
+<p>1. <b>מכנה</b> ≠ 0. &nbsp; 2. מתחת ל<b>שורש זוגי</b> ≥ 0. &nbsp; 3. בתוך <b>לוגריתם</b> &gt; 0.</p>
+<p>(בחומר הקורס יתווספו: \(\tan\), \(\cot\), \(\arcsin\), \(\arccos\). כל הכללים מסודרים במתכון בדף החומר.)</p>
+</div>
+
+<div class="ex"><header>דוגמה 12.3 · ארבעה תחומי הגדרה</header><div class="body">
+<p class="q">מצאו את תחום ההגדרה: (א) \(\frac1{x-3}\) &nbsp;(ב) \(\sqrt{4-x}\) &nbsp;(ג) \(\ln(x+2)\) &nbsp;(ד) \(\frac{\sqrt x}{x-1}\).</p>
+<div class="steps">
+<div class="cap">(א) מכנה</div>
+<div class="st"><div class="m">\[x-3\ne0\ \Rightarrow\ x\ne3\]</div><div class="why">המכנה לא יכול להיות 0</div></div>
+<div class="st res"><div class="m">\[D=\mathbb{R}\setminus\{3\}=(-\infty,3)\cup(3,\infty)\]</div><div class="why">כל המספרים חוץ מ-3</div></div>
+<div class="cap">(ב) שורש</div>
+<div class="st"><div class="m">\[4-x\ge0\]</div><div class="why">מתחת לשורש: לא שלילי</div></div>
+<div class="st"><div class="m">\[-x\ge-4\]</div><div class="why">מעבירים את 4 (מחסרים 4 משני האגפים)</div></div>
+<div class="st res"><div class="m">\[x\le4\ \Rightarrow\ D=(-\infty,4]\]</div><div class="why">מחלקים ב-‎−1: הסימן מתהפך</div></div>
+<div class="cap">(ג) לוגריתם</div>
+<div class="st"><div class="m">\[x+2\gt0\]</div><div class="why">בתוך ln: חיובי ממש</div></div>
+<div class="st res"><div class="m">\[x\gt-2\ \Rightarrow\ D=(-2,\infty)\]</div><div class="why">מחסרים 2 משני האגפים</div></div>
+<div class="cap">(ד) שני תנאים</div>
+<div class="st"><div class="m">\[x\ge0\quad\text{and}\quad x-1\ne0\]</div><div class="why">שורש במונה וגם מכנה – שני התנאים יחד</div></div>
+<div class="st res"><div class="m">\[D=[0,1)\cup(1,\infty)\]</div><div class="why">מתחילים ב-0 (כולל) ומוציאים את 1</div></div>
+</div>
+</div></div>
+
+<div class="ex"><header>דוגמה 12.4 · טווח</header><div class="body">
+<p class="q">מצאו את הטווח של \(y=x^2+1\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2\ge0\]</div><div class="why">ריבוע אף פעם לא שלילי – זה נכון לכל x</div></div>
+<div class="st"><div class="m">\[x^2+1\ge1\]</div><div class="why">מוסיפים 1 לשני האגפים</div></div>
+<div class="st res"><div class="m">\[y\ge1\ \Rightarrow\ [1,\infty)\]</div><div class="why">וכל ערך כזה מתקבל: למשל \(y=5\) ב-\(x=2\)</div></div>
+</div>
+</div></div>
+
+<h4>פונקציה מפוצלת</h4>
+<p>פונקציה שמוגדרת על ידי כמה נוסחאות, כל אחת בתחום אחר של x. כדי לחשב \(f(a)\) קודם בודקים <b>לאיזה תחום שייך a</b>, ורק אז מציבים בנוסחה המתאימה.</p>
+<div class="ex"><header>דוגמה 12.5 · הצבה בפונקציה מפוצלת (מחוברת התרגילים)</header><div class="body">
+<p class="q">\(i(x)=\begin{cases}e^x, &amp; x\le0\\ -x+2, &amp; x\gt0\end{cases}\). חשבו את \(i(-1)\), \(i(0)\), \(i(2)\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[-1\le0\Rightarrow i(-1)=e^{-1}=\frac1e\]</div><div class="why">‎−1 בתחום העליון</div></div>
+<div class="st"><div class="m">\[0\le0\Rightarrow i(0)=e^0=1\]</div><div class="why">0 שייך לעליון (שם כתוב \(\le\))</div></div>
+<div class="st res"><div class="m">\[2\gt0\Rightarrow i(2)=-2+2=0\]</div><div class="why">2 בתחום התחתון</div></div>
+</div>
+<figure class="narrow"><svg class="plot" viewBox="0 0 360 250" role="img" aria-label="פונקציה מפוצלת עם קפיצה ב-0" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip0175d897"><rect x="30" y="16" width="304" height="214"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="228"/><line class="pl-grid" x1="68" y1="18" x2="68" y2="228"/><line class="pl-grid" x1="106" y1="18" x2="106" y2="228"/><line class="pl-grid" x1="144" y1="18" x2="144" y2="228"/><line class="pl-grid" x1="182" y1="18" x2="182" y2="228"/><line class="pl-grid" x1="220" y1="18" x2="220" y2="228"/><line class="pl-grid" x1="258" y1="18" x2="258" y2="228"/><line class="pl-grid" x1="296" y1="18" x2="296" y2="228"/><line class="pl-grid" x1="334" y1="18" x2="334" y2="228"/><line class="pl-grid" x1="30" y1="219.92" x2="334" y2="219.92"/><line class="pl-grid" x1="30" y1="179.54" x2="334" y2="179.54"/><line class="pl-grid" x1="30" y1="139.15" x2="334" y2="139.15"/><line class="pl-grid" x1="30" y1="98.77" x2="334" y2="98.77"/><line class="pl-grid" x1="30" y1="58.38" x2="334" y2="58.38"/><line class="pl-grid" x1="30" y1="18" x2="334" y2="18"/></g><g clip-path="url(#clip0175d897)"><path class="pl-curve" d="M30 138.4 L63.4 137.4 L89.5 135.6 L110.8 133 L128.6 129.3 L136.8 126.9 L144.7 124 L151.6 121 L158.5 117.4 L164.6 113.6 L170.7 109.2 L176.4 104.3 L182 98.8" style="stroke:var(--c1,#1f5fae)"/><path class="pl-curve" d="M182 58.4 L334 219.9" style="stroke:var(--c4,#7a3fb0)"/></g><line class="pl-axis" x1="24" y1="139.15" x2="342" y2="139.15"/><path class="pl-arrow" d="M348 139.15 l-9 -4.5 v9 z"/><line class="pl-axis" x1="182" y1="234" x2="182" y2="10"/><path class="pl-arrow" d="M182 4 l-4.5 9 h9 z"/><text class="pl-al" x="346" y="157.15" text-anchor="end">x</text><text class="pl-al" x="190" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="135.15" x2="30" y2="143.15"/><text class="pl-tl" x="30" y="156.15" text-anchor="middle">−4</text><line class="pl-tick" x1="68" y1="135.15" x2="68" y2="143.15"/><text class="pl-tl" x="68" y="156.15" text-anchor="middle">−3</text><line class="pl-tick" x1="106" y1="135.15" x2="106" y2="143.15"/><text class="pl-tl" x="106" y="156.15" text-anchor="middle">−2</text><line class="pl-tick" x1="144" y1="135.15" x2="144" y2="143.15"/><text class="pl-tl" x="144" y="156.15" text-anchor="middle">−1</text><line class="pl-tick" x1="182" y1="135.15" x2="182" y2="143.15"/><text class="pl-tl" x="177" y="156.15" text-anchor="middle">0</text><line class="pl-tick" x1="220" y1="135.15" x2="220" y2="143.15"/><text class="pl-tl" x="220" y="156.15" text-anchor="middle">1</text><line class="pl-tick" x1="258" y1="135.15" x2="258" y2="143.15"/><text class="pl-tl" x="258" y="156.15" text-anchor="middle">2</text><line class="pl-tick" x1="296" y1="135.15" x2="296" y2="143.15"/><text class="pl-tl" x="296" y="156.15" text-anchor="middle">3</text><line class="pl-tick" x1="334" y1="135.15" x2="334" y2="143.15"/><text class="pl-tl" x="334" y="156.15" text-anchor="middle">4</text><line class="pl-tick" x1="178" y1="219.92" x2="186" y2="219.92"/><text class="pl-tl" x="175" y="224.42" text-anchor="end">−2</text><line class="pl-tick" x1="178" y1="179.54" x2="186" y2="179.54"/><text class="pl-tl" x="175" y="184.04" text-anchor="end">−1</text><line class="pl-tick" x1="178" y1="98.77" x2="186" y2="98.77"/><text class="pl-tl" x="175" y="103.27" text-anchor="end">1</text><line class="pl-tick" x1="178" y1="58.38" x2="186" y2="58.38"/><text class="pl-tl" x="175" y="62.88" text-anchor="end">2</text><line class="pl-tick" x1="178" y1="18" x2="186" y2="18"/><text class="pl-tl" x="175" y="22.5" text-anchor="end">3</text><text class="pl-lab" x="98.4" y="108.87" text-anchor="middle" style="fill:var(--c1,#1f5fae)">eˣ</text><text class="pl-lab" x="280.8" y="102.81" text-anchor="start" style="fill:var(--c4,#7a3fb0)">−x + 2</text><circle class="pl-closed" cx="182" cy="98.77" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><circle class="pl-open" cx="182" cy="58.38" r="4.6" style="stroke:var(--c4,#7a3fb0);fill:var(--card,#fff)"/></svg><figcaption>ב-\(x=0\): עיגול <b>מלא</b> ב-\((0,1)\) – הנקודה שייכת לגרף; עיגול <b>ריק</b> ב-\((0,2)\) – הישר מתקרב לשם אבל הנקודה לא שייכת אליו.</figcaption></figure>
+</div></div>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">נתון \(f(x)=\dfrac{1-x}{1+x}\). חשבו את \(f(x+2)\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(f(x+2)=-\dfrac{x+1}{x+3}\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[f(x+2)=\frac{1-(x+2)}{1+(x+2)}\]</div><div class="why">מחליפים כל x ב-\((x+2)\), עם סוגריים</div></div>
+<div class="st"><div class="m">\[=\frac{1-x-2}{x+3}\]</div><div class="why">פותחים סוגריים; המינוס הופך את הסימן של כל מה שבתוכם</div></div>
+<div class="st res"><div class="m">\[=\frac{-x-1}{x+3}=-\frac{x+1}{x+3}\]</div><div class="why">מוציאים מינוס משותף מהמונה</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">מצאו את תחום ההגדרה של \(\sqrt{x^2-9}\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(x\le-3\) או \(x\ge3\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x^2-9\ge0\]</div><div class="why">מתחת לשורש: לא שלילי</div></div>
+<div class="st"><div class="m">\[(x-3)(x+3)\ge0\]</div><div class="why">הפרש ריבועים</div></div>
+<div class="st"><div class="m">\[x=\pm3\]</div><div class="why">האפסים של הביטוי: כל גורם מתאפס</div></div>
+<div class="st res"><div class="m">\[x\le-3\ \text{or}\ x\ge3\]</div><div class="why">פרבולה צוחקת → חיובית מחוץ לשורשים (כולל אותם)</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">\(f(x)=\begin{cases}1+x, &amp; x\le0\\ 2^x, &amp; x\gt0\end{cases}\). חשבו \(f(-2)\), \(f(0)\), \(f(2)\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(-1,\ 1,\ 4\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[f(-2)=1+(-2)=-1\]</div><div class="why">‎−2 ≤ 0 → הנוסחה העליונה</div></div>
+<div class="st"><div class="m">\[f(0)=1+0=1\]</div><div class="why">0 ≤ 0 → עדיין העליונה</div></div>
+<div class="st res"><div class="m">\[f(2)=2^2=4\]</div><div class="why">2 > 0 → התחתונה</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<section class="topic" id="b13">
+<h3><span class="n">13</span>פונקציות היסוד והגרפים שלהן</h3>
+<p>אלה ה"אבנים" שמהן בנויות כל הפונקציות בקורס. כדאי לזהות כל גרף במבט אחד ולדעת את תחום ההגדרה שלו.</p>
+
+<h4>פונקציה קווית \(y=mx+n\)</h4>
+<p>\(m\) הוא ה<b>שיפוע</b>: \(m\gt0\) עולה, \(m\lt0\) יורדת, \(m=0\) קבועה (ישר אופקי). \(n\) הוא <b>נקודת החיתוך עם ציר y</b>: הישר עובר ב-\((0,n)\).</p>
+<figure><svg class="plot" viewBox="0 0 420 300" role="img" aria-label="שלושה ישרים" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clipfde773dc"><rect x="30" y="16" width="364" height="264"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="278"/><line class="pl-grid" x1="66.4" y1="18" x2="66.4" y2="278"/><line class="pl-grid" x1="102.8" y1="18" x2="102.8" y2="278"/><line class="pl-grid" x1="139.2" y1="18" x2="139.2" y2="278"/><line class="pl-grid" x1="175.6" y1="18" x2="175.6" y2="278"/><line class="pl-grid" x1="212" y1="18" x2="212" y2="278"/><line class="pl-grid" x1="248.4" y1="18" x2="248.4" y2="278"/><line class="pl-grid" x1="284.8" y1="18" x2="284.8" y2="278"/><line class="pl-grid" x1="321.2" y1="18" x2="321.2" y2="278"/><line class="pl-grid" x1="357.6" y1="18" x2="357.6" y2="278"/><line class="pl-grid" x1="394" y1="18" x2="394" y2="278"/><line class="pl-grid" x1="30" y1="278" x2="394" y2="278"/><line class="pl-grid" x1="30" y1="254.36" x2="394" y2="254.36"/><line class="pl-grid" x1="30" y1="230.73" x2="394" y2="230.73"/><line class="pl-grid" x1="30" y1="207.09" x2="394" y2="207.09"/><line class="pl-grid" x1="30" y1="183.45" x2="394" y2="183.45"/><line class="pl-grid" x1="30" y1="159.82" x2="394" y2="159.82"/><line class="pl-grid" x1="30" y1="136.18" x2="394" y2="136.18"/><line class="pl-grid" x1="30" y1="112.55" x2="394" y2="112.55"/><line class="pl-grid" x1="30" y1="88.91" x2="394" y2="88.91"/><line class="pl-grid" x1="30" y1="65.27" x2="394" y2="65.27"/><line class="pl-grid" x1="30" y1="41.64" x2="394" y2="41.64"/><line class="pl-grid" x1="30" y1="18" x2="394" y2="18"/></g><g clip-path="url(#clipfde773dc)"><path class="pl-curve" d="M30 301.6 L394 -171.1" style="stroke:var(--c2,#c0262d)"/><path class="pl-curve" d="M30 112.5 L394 112.5" style="stroke:var(--c1,#1f5fae)"/><path class="pl-curve" d="M30 65.3 L394 301.6" style="stroke:var(--c3,#2f7d32)"/></g><line class="pl-axis" x1="24" y1="159.82" x2="402" y2="159.82"/><path class="pl-arrow" d="M408 159.82 l-9 -4.5 v9 z"/><line class="pl-axis" x1="212" y1="284" x2="212" y2="10"/><path class="pl-arrow" d="M212 4 l-4.5 9 h9 z"/><text class="pl-al" x="406" y="177.82" text-anchor="end">x</text><text class="pl-al" x="220" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="155.82" x2="30" y2="163.82"/><text class="pl-tl" x="30" y="176.82" text-anchor="middle">−5</text><line class="pl-tick" x1="66.4" y1="155.82" x2="66.4" y2="163.82"/><text class="pl-tl" x="66.4" y="176.82" text-anchor="middle">−4</text><line class="pl-tick" x1="102.8" y1="155.82" x2="102.8" y2="163.82"/><text class="pl-tl" x="102.8" y="176.82" text-anchor="middle">−3</text><line class="pl-tick" x1="139.2" y1="155.82" x2="139.2" y2="163.82"/><text class="pl-tl" x="139.2" y="176.82" text-anchor="middle">−2</text><line class="pl-tick" x1="175.6" y1="155.82" x2="175.6" y2="163.82"/><text class="pl-tl" x="175.6" y="176.82" text-anchor="middle">−1</text><line class="pl-tick" x1="212" y1="155.82" x2="212" y2="163.82"/><text class="pl-tl" x="207" y="176.82" text-anchor="middle">0</text><line class="pl-tick" x1="248.4" y1="155.82" x2="248.4" y2="163.82"/><text class="pl-tl" x="248.4" y="176.82" text-anchor="middle">1</text><line class="pl-tick" x1="284.8" y1="155.82" x2="284.8" y2="163.82"/><text class="pl-tl" x="284.8" y="176.82" text-anchor="middle">2</text><line class="pl-tick" x1="321.2" y1="155.82" x2="321.2" y2="163.82"/><text class="pl-tl" x="321.2" y="176.82" text-anchor="middle">3</text><line class="pl-tick" x1="357.6" y1="155.82" x2="357.6" y2="163.82"/><text class="pl-tl" x="357.6" y="176.82" text-anchor="middle">4</text><line class="pl-tick" x1="394" y1="155.82" x2="394" y2="163.82"/><text class="pl-tl" x="394" y="176.82" text-anchor="middle">5</text><line class="pl-tick" x1="208" y1="278" x2="216" y2="278"/><text class="pl-tl" x="205" y="282.5" text-anchor="end">−5</text><line class="pl-tick" x1="208" y1="254.36" x2="216" y2="254.36"/><text class="pl-tl" x="205" y="258.86" text-anchor="end">−4</text><line class="pl-tick" x1="208" y1="230.73" x2="216" y2="230.73"/><text class="pl-tl" x="205" y="235.23" text-anchor="end">−3</text><line class="pl-tick" x1="208" y1="207.09" x2="216" y2="207.09"/><text class="pl-tl" x="205" y="211.59" text-anchor="end">−2</text><line class="pl-tick" x1="208" y1="183.45" x2="216" y2="183.45"/><text class="pl-tl" x="205" y="187.95" text-anchor="end">−1</text><line class="pl-tick" x1="208" y1="136.18" x2="216" y2="136.18"/><text class="pl-tl" x="205" y="140.68" text-anchor="end">1</text><line class="pl-tick" x1="208" y1="112.55" x2="216" y2="112.55"/><text class="pl-tl" x="205" y="117.05" text-anchor="end">2</text><line class="pl-tick" x1="208" y1="88.91" x2="216" y2="88.91"/><text class="pl-tl" x="205" y="93.41" text-anchor="end">3</text><line class="pl-tick" x1="208" y1="65.27" x2="216" y2="65.27"/><text class="pl-tl" x="205" y="69.77" text-anchor="end">4</text><line class="pl-tick" x1="208" y1="41.64" x2="216" y2="41.64"/><text class="pl-tl" x="205" y="46.14" text-anchor="end">5</text><line class="pl-tick" x1="208" y1="18" x2="216" y2="18"/><text class="pl-tl" x="205" y="22.5" text-anchor="end">6</text><text class="pl-lab" x="221.1" y="36.91" text-anchor="start" style="fill:var(--c2,#c0262d)">y = 2x + 4</text><text class="pl-lab" x="37.28" y="103.09" text-anchor="start" style="fill:var(--c1,#1f5fae)">y = 2</text><text class="pl-lab" x="292.08" y="263.82" text-anchor="start" style="fill:var(--c3,#2f7d32)">y = −x − 1</text><circle class="pl-closed" cx="212" cy="65.27" r="4.6" style="fill:var(--c2,#c0262d);stroke:var(--c2,#c0262d)"/><circle class="pl-closed" cx="139.2" cy="159.82" r="4.6" style="fill:var(--c2,#c0262d);stroke:var(--c2,#c0262d)"/><circle class="pl-closed" cx="212" cy="183.45" r="4.6" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/><circle class="pl-closed" cx="175.6" cy="159.82" r="4.6" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/></svg><figcaption>שלוש הדוגמאות מסיכום הקורס: \(y=2x+4\) (עולה), \(y=2\) (קבועה), \(y=-x-1\) (יורדת).</figcaption></figure>
+<p>בדף הנוסחאות <span class="sheet">בדף הנוסחאות</span>: שיפוע בין שתי נקודות \(m=\frac{y_2-y_1}{x_2-x_1}\); משוואת ישר דרך נקודה \(y-y_0=m(x-x_0)\); ישרים מאונכים \(m_1\cdot m_2=-1\).</p>
+<div class="ex"><header>דוגמה 13.1 · ישר דרך שתי נקודות</header><div class="body">
+<p class="q">מצאו את משוואת הישר שעובר דרך \((1,2)\) ו-\((3,8)\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[m=\frac{8-2}{3-1}=\frac62=3\]</div><div class="why">נוסחת השיפוע</div></div>
+<div class="st"><div class="m">\[y-2=3(x-1)\]</div><div class="why">\(y-y_0=m(x-x_0)\) עם הנקודה \((1,2)\)</div></div>
+<div class="st"><div class="m">\[y-2=3x-3\]</div><div class="why">פותחים סוגריים</div></div>
+<div class="st res"><div class="m">\[y=3x-1\]</div><div class="why">מעבירים את ‎−2 לצד ימין</div></div>
+</div>
+<p>בדיקה עם הנקודה השנייה: \(3\cdot3-1=8\) ✓.</p>
+</div></div>
+
+<h4>פונקציה ריבועית (פרבולה) \(y=ax^2+bx+c\), \(a\ne0\)</h4>
+<ul>
+<li>\(a\gt0\): "צוחקת", יש לה מינימום. \(a\lt0\): "בוכה", יש לה מקסימום.</li>
+<li>חיתוך עם ציר y: \((0,c)\). חיתוכים עם ציר x: הפתרונות של \(ax^2+bx+c=0\) (אם יש).</li>
+<li>הקודקוד ב-\(x=-\frac b{2a}\) <span class="sheet">בדף הנוסחאות</span>, והפרבולה סימטרית סביב הישר הזה.</li>
+</ul>
+<div class="ex"><header>דוגמה 13.2 · סקיצה של פרבולה (מסיכום הקורס)</header><div class="body">
+<p class="q">שרטטו סקיצה של \(y=x^2-2x-8\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[a=1\gt0\]</div><div class="why">צוחקת – פתוחה למעלה</div></div>
+<div class="st"><div class="m">\[x_K=-\frac{b}{2a}=-\frac{-2}{2}=1\]</div><div class="why">שיעור x של הקודקוד</div></div>
+<div class="st"><div class="m">\[y_K=1^2-2\cdot1-8=-9\]</div><div class="why">מציבים \(x=1\) בפונקציה → הקודקוד \((1,-9)\)</div></div>
+<div class="st"><div class="m">\[x=0\Rightarrow y=-8\]</div><div class="why">חיתוך עם ציר y: \((0,-8)\)</div></div>
+<div class="st"><div class="m">\[x^2-2x-8=0\Rightarrow(x-4)(x+2)=0\]</div><div class="why">חיתוכים עם ציר x: מפרקים</div></div>
+<div class="st res"><div class="m">\[x=4,\quad x=-2\]</div><div class="why">הנקודות \((4,0)\) ו-\((-2,0)\)</div></div>
+</div>
+<figure><svg class="plot" viewBox="0 0 420 300" role="img" aria-label="סקיצה של הפרבולה x בריבוע פחות 2x פחות 8" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clipcc7b038e"><rect x="30" y="16" width="364" height="264"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="278"/><line class="pl-grid" x1="66.4" y1="18" x2="66.4" y2="278"/><line class="pl-grid" x1="102.8" y1="18" x2="102.8" y2="278"/><line class="pl-grid" x1="139.2" y1="18" x2="139.2" y2="278"/><line class="pl-grid" x1="175.6" y1="18" x2="175.6" y2="278"/><line class="pl-grid" x1="212" y1="18" x2="212" y2="278"/><line class="pl-grid" x1="248.4" y1="18" x2="248.4" y2="278"/><line class="pl-grid" x1="284.8" y1="18" x2="284.8" y2="278"/><line class="pl-grid" x1="321.2" y1="18" x2="321.2" y2="278"/><line class="pl-grid" x1="357.6" y1="18" x2="357.6" y2="278"/><line class="pl-grid" x1="394" y1="18" x2="394" y2="278"/><line class="pl-grid" x1="30" y1="278" x2="394" y2="278"/><line class="pl-grid" x1="30" y1="249.11" x2="394" y2="249.11"/><line class="pl-grid" x1="30" y1="220.22" x2="394" y2="220.22"/><line class="pl-grid" x1="30" y1="191.33" x2="394" y2="191.33"/><line class="pl-grid" x1="30" y1="162.44" x2="394" y2="162.44"/><line class="pl-grid" x1="30" y1="133.56" x2="394" y2="133.56"/><line class="pl-grid" x1="30" y1="104.67" x2="394" y2="104.67"/><line class="pl-grid" x1="30" y1="75.78" x2="394" y2="75.78"/><line class="pl-grid" x1="30" y1="46.89" x2="394" y2="46.89"/><line class="pl-grid" x1="30" y1="18" x2="394" y2="18"/></g><g clip-path="url(#clipcc7b038e)"><line class="pl-asym" x1="212" y1="18" x2="212" y2="278" style="stroke:var(--ink-3,#7b808a)"/><path class="pl-curve" d="M30 -97.6 L41.4 -53.6 L52.9 -12.5 L64.3 25.8 L75.8 61.2 L86.7 92.3 L98.1 122.2 L109.6 149.2 L121 173.3 L132.4 194.5 L143.9 213 L155.3 228.5 L166.8 241.2 L172.5 246.5 L178.2 251.1 L183.9 255 L189.1 257.8 L194.8 260.3 L200.6 262.1 L206.3 263.2 L212 263.6 L217.7 263.2 L223.4 262.1 L229.2 260.3 L234.9 257.8 L240.1 255 L245.8 251.1 L251.5 246.5 L257.2 241.2 L268.7 228.5 L280.1 213 L291.6 194.5 L303 173.3 L314.4 149.2 L325.9 122.2 L337.3 92.3 L348.8 59.7 L359.7 25.8 L371.1 -12.5 L382.6 -53.6 L394 -97.6" style="stroke:var(--c2,#c0262d)"/></g><line class="pl-axis" x1="24" y1="133.56" x2="402" y2="133.56"/><path class="pl-arrow" d="M408 133.56 l-9 -4.5 v9 z"/><line class="pl-axis" x1="175.6" y1="284" x2="175.6" y2="10"/><path class="pl-arrow" d="M175.6 4 l-4.5 9 h9 z"/><text class="pl-al" x="406" y="151.56" text-anchor="end">x</text><text class="pl-al" x="183.6" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="129.56" x2="30" y2="137.56"/><text class="pl-tl" x="30" y="150.56" text-anchor="middle">−4</text><line class="pl-tick" x1="66.4" y1="129.56" x2="66.4" y2="137.56"/><text class="pl-tl" x="66.4" y="150.56" text-anchor="middle">−3</text><line class="pl-tick" x1="102.8" y1="129.56" x2="102.8" y2="137.56"/><text class="pl-tl" x="102.8" y="150.56" text-anchor="middle">−2</text><line class="pl-tick" x1="139.2" y1="129.56" x2="139.2" y2="137.56"/><text class="pl-tl" x="139.2" y="150.56" text-anchor="middle">−1</text><line class="pl-tick" x1="175.6" y1="129.56" x2="175.6" y2="137.56"/><text class="pl-tl" x="170.6" y="150.56" text-anchor="middle">0</text><line class="pl-tick" x1="212" y1="129.56" x2="212" y2="137.56"/><text class="pl-tl" x="212" y="150.56" text-anchor="middle">1</text><line class="pl-tick" x1="248.4" y1="129.56" x2="248.4" y2="137.56"/><text class="pl-tl" x="248.4" y="150.56" text-anchor="middle">2</text><line class="pl-tick" x1="284.8" y1="129.56" x2="284.8" y2="137.56"/><text class="pl-tl" x="284.8" y="150.56" text-anchor="middle">3</text><line class="pl-tick" x1="321.2" y1="129.56" x2="321.2" y2="137.56"/><text class="pl-tl" x="321.2" y="150.56" text-anchor="middle">4</text><line class="pl-tick" x1="357.6" y1="129.56" x2="357.6" y2="137.56"/><text class="pl-tl" x="357.6" y="150.56" text-anchor="middle">5</text><line class="pl-tick" x1="394" y1="129.56" x2="394" y2="137.56"/><text class="pl-tl" x="394" y="150.56" text-anchor="middle">6</text><line class="pl-tick" x1="171.6" y1="278" x2="179.6" y2="278"/><text class="pl-tl" x="168.6" y="282.5" text-anchor="end">−10</text><line class="pl-tick" x1="171.6" y1="249.11" x2="179.6" y2="249.11"/><text class="pl-tl" x="168.6" y="253.61" text-anchor="end">−8</text><line class="pl-tick" x1="171.6" y1="220.22" x2="179.6" y2="220.22"/><text class="pl-tl" x="168.6" y="224.72" text-anchor="end">−6</text><line class="pl-tick" x1="171.6" y1="191.33" x2="179.6" y2="191.33"/><text class="pl-tl" x="168.6" y="195.83" text-anchor="end">−4</text><line class="pl-tick" x1="171.6" y1="162.44" x2="179.6" y2="162.44"/><text class="pl-tl" x="168.6" y="166.94" text-anchor="end">−2</text><line class="pl-tick" x1="171.6" y1="104.67" x2="179.6" y2="104.67"/><text class="pl-tl" x="168.6" y="109.17" text-anchor="end">2</text><line class="pl-tick" x1="171.6" y1="75.78" x2="179.6" y2="75.78"/><text class="pl-tl" x="168.6" y="80.28" text-anchor="end">4</text><line class="pl-tick" x1="171.6" y1="46.89" x2="179.6" y2="46.89"/><text class="pl-tl" x="168.6" y="51.39" text-anchor="end">6</text><line class="pl-tick" x1="171.6" y1="18" x2="179.6" y2="18"/><text class="pl-tl" x="168.6" y="22.5" text-anchor="end">8</text><text class="pl-lab" x="368.52" y="41.11" text-anchor="end" style="fill:var(--c2,#c0262d)">y = x² − 2x − 8</text><circle class="pl-closed" cx="102.8" cy="133.56" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="96.8" y="123.56" text-anchor="end" style="fill:var(--ink,#1b1d22);font-size:13px">(−2, 0)</text><circle class="pl-closed" cx="321.2" cy="133.56" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="329.2" y="123.56" text-anchor="start" style="fill:var(--ink,#1b1d22);font-size:13px">(4, 0)</text><circle class="pl-closed" cx="175.6" cy="249.11" r="4.6" style="fill:var(--c1,#1f5fae);stroke:var(--c1,#1f5fae)"/><text class="pl-lab" x="167.6" y="253.11" text-anchor="end" style="fill:var(--ink,#1b1d22);font-size:13px">(0, −8)</text><circle class="pl-closed" cx="212" cy="263.56" r="4.6" style="fill:var(--c4,#7a3fb0);stroke:var(--c4,#7a3fb0)"/><text class="pl-lab" x="222" y="267.56" text-anchor="start" style="fill:var(--ink,#1b1d22);font-size:13px">(1, −9)</text></svg><figcaption>הקודקוד \((1,-9)\), החיתוכים \((-2,0)\), \((4,0)\), \((0,-8)\). הקו המקווקו \(x=1\) הוא ציר הסימטריה.</figcaption></figure>
+</div></div>
+
+<h4>חזקות, שורשים ו-\(\frac1x\)</h4>
+<figure class="pair">
+<div><svg class="plot" viewBox="0 0 280 230" role="img" aria-label="x בשלישית" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip1eb69add"><rect x="30" y="16" width="224" height="194"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="208"/><line class="pl-grid" x1="67.33" y1="18" x2="67.33" y2="208"/><line class="pl-grid" x1="104.67" y1="18" x2="104.67" y2="208"/><line class="pl-grid" x1="142" y1="18" x2="142" y2="208"/><line class="pl-grid" x1="179.33" y1="18" x2="179.33" y2="208"/><line class="pl-grid" x1="216.67" y1="18" x2="216.67" y2="208"/><line class="pl-grid" x1="254" y1="18" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="208" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="176.33" x2="254" y2="176.33"/><line class="pl-grid" x1="30" y1="144.67" x2="254" y2="144.67"/><line class="pl-grid" x1="30" y1="113" x2="254" y2="113"/><line class="pl-grid" x1="30" y1="81.33" x2="254" y2="81.33"/><line class="pl-grid" x1="30" y1="49.67" x2="254" y2="49.67"/><line class="pl-grid" x1="30" y1="18" x2="254" y2="18"/></g><g clip-path="url(#clip1eb69add)"><path class="pl-curve" d="M30 398 L64.2 398 L73.2 311.2 L77.4 277.4 L81.8 245.5 L86.6 216.3 L91.4 191.7 L96.2 171.3 L101.4 153.8 L105.8 141.8 L110.3 132.3 L115.1 124.8 L120.2 119.3 L125 116 L130.5 113.9 L135.9 113.1 L150.6 112.6 L155.1 111.6 L159.3 109.9 L163.8 106.7 L168.2 102 L172.4 95.9 L176.2 88.6 L182.3 73.1 L188.4 52.2 L193.8 28.2 L199.3 -1.4 L204.4 -34.9 L209.5 -74.3 L214.3 -117.2 L219.8 -172 L254 -172" style="stroke:var(--c1,#1f5fae)"/></g><line class="pl-axis" x1="24" y1="113" x2="262" y2="113"/><path class="pl-arrow" d="M268 113 l-9 -4.5 v9 z"/><line class="pl-axis" x1="142" y1="214" x2="142" y2="10"/><path class="pl-arrow" d="M142 4 l-4.5 9 h9 z"/><text class="pl-al" x="266" y="131" text-anchor="end">x</text><text class="pl-al" x="150" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="109" x2="30" y2="117"/><text class="pl-tl" x="30" y="130" text-anchor="middle">−3</text><line class="pl-tick" x1="67.33" y1="109" x2="67.33" y2="117"/><text class="pl-tl" x="67.33" y="130" text-anchor="middle">−2</text><line class="pl-tick" x1="104.67" y1="109" x2="104.67" y2="117"/><text class="pl-tl" x="104.67" y="130" text-anchor="middle">−1</text><line class="pl-tick" x1="142" y1="109" x2="142" y2="117"/><text class="pl-tl" x="137" y="130" text-anchor="middle">0</text><line class="pl-tick" x1="179.33" y1="109" x2="179.33" y2="117"/><text class="pl-tl" x="179.33" y="130" text-anchor="middle">1</text><line class="pl-tick" x1="216.67" y1="109" x2="216.67" y2="117"/><text class="pl-tl" x="216.67" y="130" text-anchor="middle">2</text><line class="pl-tick" x1="254" y1="109" x2="254" y2="117"/><text class="pl-tl" x="254" y="130" text-anchor="middle">3</text><line class="pl-tick" x1="138" y1="208" x2="146" y2="208"/><text class="pl-tl" x="135" y="212.5" text-anchor="end">−3</text><line class="pl-tick" x1="138" y1="176.33" x2="146" y2="176.33"/><text class="pl-tl" x="135" y="180.83" text-anchor="end">−2</text><line class="pl-tick" x1="138" y1="144.67" x2="146" y2="144.67"/><text class="pl-tl" x="135" y="149.17" text-anchor="end">−1</text><line class="pl-tick" x1="138" y1="81.33" x2="146" y2="81.33"/><text class="pl-tl" x="135" y="85.83" text-anchor="end">1</text><line class="pl-tick" x1="138" y1="49.67" x2="146" y2="49.67"/><text class="pl-tl" x="135" y="54.17" text-anchor="end">2</text><line class="pl-tick" x1="138" y1="18" x2="146" y2="18"/><text class="pl-tl" x="135" y="22.5" text-anchor="end">3</text></svg><div class="sub">\(y=x^3\) – כל x, עולה</div></div>
+<div><svg class="plot" viewBox="0 0 280 230" role="img" aria-label="אחד חלקי x" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip9f2849f9"><rect x="30" y="16" width="224" height="194"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="208"/><line class="pl-grid" x1="67.33" y1="18" x2="67.33" y2="208"/><line class="pl-grid" x1="104.67" y1="18" x2="104.67" y2="208"/><line class="pl-grid" x1="142" y1="18" x2="142" y2="208"/><line class="pl-grid" x1="179.33" y1="18" x2="179.33" y2="208"/><line class="pl-grid" x1="216.67" y1="18" x2="216.67" y2="208"/><line class="pl-grid" x1="254" y1="18" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="208" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="176.33" x2="254" y2="176.33"/><line class="pl-grid" x1="30" y1="144.67" x2="254" y2="144.67"/><line class="pl-grid" x1="30" y1="113" x2="254" y2="113"/><line class="pl-grid" x1="30" y1="81.33" x2="254" y2="81.33"/><line class="pl-grid" x1="30" y1="49.67" x2="254" y2="49.67"/><line class="pl-grid" x1="30" y1="18" x2="254" y2="18"/></g><g clip-path="url(#clip9f2849f9)"><path class="pl-curve" d="M30 123.6 L50.5 125.9 L67.4 128.9 L81.2 132.4 L92.4 136.8 L101.7 142.3 L109 148.9 L115.1 157 L119.9 166.5 L123.4 176.7 L126.6 190 L129.2 205.4 L131.4 225 L133.7 255.1 L135.3 288.9 L136.6 330.3 L137.8 397.2 L138.2 398 L141.7 398" style="stroke:var(--c4,#7a3fb0)"/><path class="pl-curve" d="M142.3 -172 L145.8 -172 L146.2 -171.2 L147.4 -104.3 L148.7 -62.9 L150.3 -29.1 L152.6 1 L154.8 20.6 L157.4 36 L160.6 49.3 L164.1 59.5 L168.9 69 L175 77.1 L182.3 83.7 L191.6 89.2 L202.8 93.6 L216.6 97.1 L233.5 100.1 L254 102.4" style="stroke:var(--c4,#7a3fb0)"/></g><line class="pl-axis" x1="24" y1="113" x2="262" y2="113"/><path class="pl-arrow" d="M268 113 l-9 -4.5 v9 z"/><line class="pl-axis" x1="142" y1="214" x2="142" y2="10"/><path class="pl-arrow" d="M142 4 l-4.5 9 h9 z"/><text class="pl-al" x="266" y="131" text-anchor="end">x</text><text class="pl-al" x="150" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="109" x2="30" y2="117"/><text class="pl-tl" x="30" y="130" text-anchor="middle">−3</text><line class="pl-tick" x1="67.33" y1="109" x2="67.33" y2="117"/><text class="pl-tl" x="67.33" y="130" text-anchor="middle">−2</text><line class="pl-tick" x1="104.67" y1="109" x2="104.67" y2="117"/><text class="pl-tl" x="104.67" y="130" text-anchor="middle">−1</text><line class="pl-tick" x1="142" y1="109" x2="142" y2="117"/><text class="pl-tl" x="137" y="130" text-anchor="middle">0</text><line class="pl-tick" x1="179.33" y1="109" x2="179.33" y2="117"/><text class="pl-tl" x="179.33" y="130" text-anchor="middle">1</text><line class="pl-tick" x1="216.67" y1="109" x2="216.67" y2="117"/><text class="pl-tl" x="216.67" y="130" text-anchor="middle">2</text><line class="pl-tick" x1="254" y1="109" x2="254" y2="117"/><text class="pl-tl" x="254" y="130" text-anchor="middle">3</text><line class="pl-tick" x1="138" y1="208" x2="146" y2="208"/><text class="pl-tl" x="135" y="212.5" text-anchor="end">−3</text><line class="pl-tick" x1="138" y1="176.33" x2="146" y2="176.33"/><text class="pl-tl" x="135" y="180.83" text-anchor="end">−2</text><line class="pl-tick" x1="138" y1="144.67" x2="146" y2="144.67"/><text class="pl-tl" x="135" y="149.17" text-anchor="end">−1</text><line class="pl-tick" x1="138" y1="81.33" x2="146" y2="81.33"/><text class="pl-tl" x="135" y="85.83" text-anchor="end">1</text><line class="pl-tick" x1="138" y1="49.67" x2="146" y2="49.67"/><text class="pl-tl" x="135" y="54.17" text-anchor="end">2</text><line class="pl-tick" x1="138" y1="18" x2="146" y2="18"/><text class="pl-tl" x="135" y="22.5" text-anchor="end">3</text></svg><div class="sub">\(y=\frac1x\) (היפרבולה) – \(x\ne0\)</div></div>
+<div><svg class="plot" viewBox="0 0 280 230" role="img" aria-label="אחד חלקי x בריבוע" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clipa052611e"><rect x="30" y="16" width="224" height="194"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="208"/><line class="pl-grid" x1="67.33" y1="18" x2="67.33" y2="208"/><line class="pl-grid" x1="104.67" y1="18" x2="104.67" y2="208"/><line class="pl-grid" x1="142" y1="18" x2="142" y2="208"/><line class="pl-grid" x1="179.33" y1="18" x2="179.33" y2="208"/><line class="pl-grid" x1="216.67" y1="18" x2="216.67" y2="208"/><line class="pl-grid" x1="254" y1="18" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="208" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="176.33" x2="254" y2="176.33"/><line class="pl-grid" x1="30" y1="144.67" x2="254" y2="144.67"/><line class="pl-grid" x1="30" y1="113" x2="254" y2="113"/><line class="pl-grid" x1="30" y1="81.33" x2="254" y2="81.33"/><line class="pl-grid" x1="30" y1="49.67" x2="254" y2="49.67"/><line class="pl-grid" x1="30" y1="18" x2="254" y2="18"/></g><g clip-path="url(#clipa052611e)"><path class="pl-curve" d="M30 109.5 L48.9 107.9 L63.6 105.8 L75.4 103 L85 99.4 L93 94.6 L99.4 88.6 L104.9 81 L109.4 71.6 L113.5 58.6 L117 42.2 L119.9 22.5 L122.5 -2.8 L124.7 -34.8 L126.6 -74.1 L129.5 -170.4 L129.8 -172 L141.7 -172" style="stroke:var(--c4,#7a3fb0)"/><path class="pl-curve" d="M142.3 -172 L154.2 -172 L154.5 -170.4 L157.4 -74.1 L159.3 -34.8 L161.5 -2.8 L164.1 22.5 L167 42.2 L170.5 58.6 L174.6 71.6 L179.1 81 L184.6 88.6 L191 94.6 L199 99.4 L208.6 103 L220.4 105.8 L235.1 107.9 L254 109.5" style="stroke:var(--c4,#7a3fb0)"/></g><line class="pl-axis" x1="24" y1="113" x2="262" y2="113"/><path class="pl-arrow" d="M268 113 l-9 -4.5 v9 z"/><line class="pl-axis" x1="142" y1="214" x2="142" y2="10"/><path class="pl-arrow" d="M142 4 l-4.5 9 h9 z"/><text class="pl-al" x="266" y="131" text-anchor="end">x</text><text class="pl-al" x="150" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="109" x2="30" y2="117"/><text class="pl-tl" x="30" y="130" text-anchor="middle">−3</text><line class="pl-tick" x1="67.33" y1="109" x2="67.33" y2="117"/><text class="pl-tl" x="67.33" y="130" text-anchor="middle">−2</text><line class="pl-tick" x1="104.67" y1="109" x2="104.67" y2="117"/><text class="pl-tl" x="104.67" y="130" text-anchor="middle">−1</text><line class="pl-tick" x1="142" y1="109" x2="142" y2="117"/><text class="pl-tl" x="137" y="130" text-anchor="middle">0</text><line class="pl-tick" x1="179.33" y1="109" x2="179.33" y2="117"/><text class="pl-tl" x="179.33" y="130" text-anchor="middle">1</text><line class="pl-tick" x1="216.67" y1="109" x2="216.67" y2="117"/><text class="pl-tl" x="216.67" y="130" text-anchor="middle">2</text><line class="pl-tick" x1="254" y1="109" x2="254" y2="117"/><text class="pl-tl" x="254" y="130" text-anchor="middle">3</text><line class="pl-tick" x1="138" y1="208" x2="146" y2="208"/><text class="pl-tl" x="135" y="212.5" text-anchor="end">−3</text><line class="pl-tick" x1="138" y1="176.33" x2="146" y2="176.33"/><text class="pl-tl" x="135" y="180.83" text-anchor="end">−2</text><line class="pl-tick" x1="138" y1="144.67" x2="146" y2="144.67"/><text class="pl-tl" x="135" y="149.17" text-anchor="end">−1</text><line class="pl-tick" x1="138" y1="81.33" x2="146" y2="81.33"/><text class="pl-tl" x="135" y="85.83" text-anchor="end">1</text><line class="pl-tick" x1="138" y1="49.67" x2="146" y2="49.67"/><text class="pl-tl" x="135" y="54.17" text-anchor="end">2</text><line class="pl-tick" x1="138" y1="18" x2="146" y2="18"/><text class="pl-tl" x="135" y="22.5" text-anchor="end">3</text></svg><div class="sub">\(y=\frac1{x^2}\) – \(x\ne0\), תמיד חיובית</div></div>
+<div><svg class="plot" viewBox="0 0 280 230" role="img" aria-label="שורש x" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip133544e7"><rect x="30" y="16" width="224" height="194"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="208"/><line class="pl-grid" x1="67.33" y1="18" x2="67.33" y2="208"/><line class="pl-grid" x1="104.67" y1="18" x2="104.67" y2="208"/><line class="pl-grid" x1="142" y1="18" x2="142" y2="208"/><line class="pl-grid" x1="179.33" y1="18" x2="179.33" y2="208"/><line class="pl-grid" x1="216.67" y1="18" x2="216.67" y2="208"/><line class="pl-grid" x1="254" y1="18" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="208" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="176.33" x2="254" y2="176.33"/><line class="pl-grid" x1="30" y1="144.67" x2="254" y2="144.67"/><line class="pl-grid" x1="30" y1="113" x2="254" y2="113"/><line class="pl-grid" x1="30" y1="81.33" x2="254" y2="81.33"/><line class="pl-grid" x1="30" y1="49.67" x2="254" y2="49.67"/><line class="pl-grid" x1="30" y1="18" x2="254" y2="18"/></g><g clip-path="url(#clip133544e7)"><path class="pl-curve" d="M142 113 L142.6 108.9 L143.9 105.8 L146.2 102.4 L149 99.2 L153.2 95.7 L158 92.3 L170.2 85.5 L185.8 78.7 L205 71.9 L227.8 65 L254 58.2" style="stroke:var(--c3,#2f7d32)"/></g><line class="pl-axis" x1="24" y1="113" x2="262" y2="113"/><path class="pl-arrow" d="M268 113 l-9 -4.5 v9 z"/><line class="pl-axis" x1="142" y1="214" x2="142" y2="10"/><path class="pl-arrow" d="M142 4 l-4.5 9 h9 z"/><text class="pl-al" x="266" y="131" text-anchor="end">x</text><text class="pl-al" x="150" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="109" x2="30" y2="117"/><text class="pl-tl" x="30" y="130" text-anchor="middle">−3</text><line class="pl-tick" x1="67.33" y1="109" x2="67.33" y2="117"/><text class="pl-tl" x="67.33" y="130" text-anchor="middle">−2</text><line class="pl-tick" x1="104.67" y1="109" x2="104.67" y2="117"/><text class="pl-tl" x="104.67" y="130" text-anchor="middle">−1</text><line class="pl-tick" x1="142" y1="109" x2="142" y2="117"/><text class="pl-tl" x="137" y="130" text-anchor="middle">0</text><line class="pl-tick" x1="179.33" y1="109" x2="179.33" y2="117"/><text class="pl-tl" x="179.33" y="130" text-anchor="middle">1</text><line class="pl-tick" x1="216.67" y1="109" x2="216.67" y2="117"/><text class="pl-tl" x="216.67" y="130" text-anchor="middle">2</text><line class="pl-tick" x1="254" y1="109" x2="254" y2="117"/><text class="pl-tl" x="254" y="130" text-anchor="middle">3</text><line class="pl-tick" x1="138" y1="208" x2="146" y2="208"/><text class="pl-tl" x="135" y="212.5" text-anchor="end">−3</text><line class="pl-tick" x1="138" y1="176.33" x2="146" y2="176.33"/><text class="pl-tl" x="135" y="180.83" text-anchor="end">−2</text><line class="pl-tick" x1="138" y1="144.67" x2="146" y2="144.67"/><text class="pl-tl" x="135" y="149.17" text-anchor="end">−1</text><line class="pl-tick" x1="138" y1="81.33" x2="146" y2="81.33"/><text class="pl-tl" x="135" y="85.83" text-anchor="end">1</text><line class="pl-tick" x1="138" y1="49.67" x2="146" y2="49.67"/><text class="pl-tl" x="135" y="54.17" text-anchor="end">2</text><line class="pl-tick" x1="138" y1="18" x2="146" y2="18"/><text class="pl-tl" x="135" y="22.5" text-anchor="end">3</text><circle class="pl-closed" cx="142" cy="113" r="4.6" style="fill:var(--c3,#2f7d32);stroke:var(--c3,#2f7d32)"/></svg><div class="sub">\(y=\sqrt x\) – רק \(x\ge0\)</div></div>
+<div><svg class="plot" viewBox="0 0 280 230" role="img" aria-label="שורש שלישי של x" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip31fae03f"><rect x="30" y="16" width="224" height="194"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="208"/><line class="pl-grid" x1="67.33" y1="18" x2="67.33" y2="208"/><line class="pl-grid" x1="104.67" y1="18" x2="104.67" y2="208"/><line class="pl-grid" x1="142" y1="18" x2="142" y2="208"/><line class="pl-grid" x1="179.33" y1="18" x2="179.33" y2="208"/><line class="pl-grid" x1="216.67" y1="18" x2="216.67" y2="208"/><line class="pl-grid" x1="254" y1="18" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="208" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="176.33" x2="254" y2="176.33"/><line class="pl-grid" x1="30" y1="144.67" x2="254" y2="144.67"/><line class="pl-grid" x1="30" y1="113" x2="254" y2="113"/><line class="pl-grid" x1="30" y1="81.33" x2="254" y2="81.33"/><line class="pl-grid" x1="30" y1="49.67" x2="254" y2="49.67"/><line class="pl-grid" x1="30" y1="18" x2="254" y2="18"/></g><g clip-path="url(#clip31fae03f)"><path class="pl-curve" d="M30 158.7 L64.6 153.4 L92.1 147.9 L103.6 145 L113.2 142 L121.2 139.1 L127.9 135.9 L132.1 133.4 L135.6 130.6 L138.2 127.8 L140.1 124.8 L141.7 119.5 L142.6 104.8 L143.9 101.2 L145.5 98.6 L148.4 95.4 L152.2 92.4 L157.4 89.4 L163.4 86.7 L178.8 81.5 L199 76.5 L223.9 71.9 L254 67.3" style="stroke:var(--c3,#2f7d32)"/></g><line class="pl-axis" x1="24" y1="113" x2="262" y2="113"/><path class="pl-arrow" d="M268 113 l-9 -4.5 v9 z"/><line class="pl-axis" x1="142" y1="214" x2="142" y2="10"/><path class="pl-arrow" d="M142 4 l-4.5 9 h9 z"/><text class="pl-al" x="266" y="131" text-anchor="end">x</text><text class="pl-al" x="150" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="109" x2="30" y2="117"/><text class="pl-tl" x="30" y="130" text-anchor="middle">−3</text><line class="pl-tick" x1="67.33" y1="109" x2="67.33" y2="117"/><text class="pl-tl" x="67.33" y="130" text-anchor="middle">−2</text><line class="pl-tick" x1="104.67" y1="109" x2="104.67" y2="117"/><text class="pl-tl" x="104.67" y="130" text-anchor="middle">−1</text><line class="pl-tick" x1="142" y1="109" x2="142" y2="117"/><text class="pl-tl" x="137" y="130" text-anchor="middle">0</text><line class="pl-tick" x1="179.33" y1="109" x2="179.33" y2="117"/><text class="pl-tl" x="179.33" y="130" text-anchor="middle">1</text><line class="pl-tick" x1="216.67" y1="109" x2="216.67" y2="117"/><text class="pl-tl" x="216.67" y="130" text-anchor="middle">2</text><line class="pl-tick" x1="254" y1="109" x2="254" y2="117"/><text class="pl-tl" x="254" y="130" text-anchor="middle">3</text><line class="pl-tick" x1="138" y1="208" x2="146" y2="208"/><text class="pl-tl" x="135" y="212.5" text-anchor="end">−3</text><line class="pl-tick" x1="138" y1="176.33" x2="146" y2="176.33"/><text class="pl-tl" x="135" y="180.83" text-anchor="end">−2</text><line class="pl-tick" x1="138" y1="144.67" x2="146" y2="144.67"/><text class="pl-tl" x="135" y="149.17" text-anchor="end">−1</text><line class="pl-tick" x1="138" y1="81.33" x2="146" y2="81.33"/><text class="pl-tl" x="135" y="85.83" text-anchor="end">1</text><line class="pl-tick" x1="138" y1="49.67" x2="146" y2="49.67"/><text class="pl-tl" x="135" y="54.17" text-anchor="end">2</text><line class="pl-tick" x1="138" y1="18" x2="146" y2="18"/><text class="pl-tl" x="135" y="22.5" text-anchor="end">3</text></svg><div class="sub">\(y=\sqrt[3]x\) – כל x</div></div>
+<div><svg class="plot" viewBox="0 0 280 230" role="img" aria-label="x ברביעית, ולידה x בריבוע מקווקו" xmlns="http://www.w3.org/2000/svg"><defs><clipPath id="clip81c97a7f"><rect x="30" y="16" width="224" height="194"/></clipPath></defs><g style="stroke:var(--rule,#dfdbd0)"><line class="pl-grid" x1="30" y1="18" x2="30" y2="208"/><line class="pl-grid" x1="67.33" y1="18" x2="67.33" y2="208"/><line class="pl-grid" x1="104.67" y1="18" x2="104.67" y2="208"/><line class="pl-grid" x1="142" y1="18" x2="142" y2="208"/><line class="pl-grid" x1="179.33" y1="18" x2="179.33" y2="208"/><line class="pl-grid" x1="216.67" y1="18" x2="216.67" y2="208"/><line class="pl-grid" x1="254" y1="18" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="208" x2="254" y2="208"/><line class="pl-grid" x1="30" y1="176.33" x2="254" y2="176.33"/><line class="pl-grid" x1="30" y1="144.67" x2="254" y2="144.67"/><line class="pl-grid" x1="30" y1="113" x2="254" y2="113"/><line class="pl-grid" x1="30" y1="81.33" x2="254" y2="81.33"/><line class="pl-grid" x1="30" y1="49.67" x2="254" y2="49.67"/><line class="pl-grid" x1="30" y1="18" x2="254" y2="18"/></g><g clip-path="url(#clip81c97a7f)"><path class="pl-curve" d="M30 -172 L77 -172 L77.4 -171.6 L82.8 -87.2 L88.6 -19.9 L91.4 6.5 L94.6 31 L97.8 51 L101.4 68.5 L104.9 82.1 L108.4 92.2 L112.2 100.2 L116.4 106 L120.9 109.8 L126 111.9 L132.1 112.8 L142 113 L151.9 112.8 L158 111.9 L163.1 109.8 L167.6 106 L171.8 100.2 L175.6 92.2 L179.1 82.1 L182.6 68.5 L186.2 51 L189.4 31 L192.6 6.5 L195.4 -19.9 L201.2 -87.2 L206.6 -171.6 L207 -172 L254 -172" style="stroke:var(--c1,#1f5fae)"/><path class="pl-curve" d="M30 -172 L43.8 -106.3 L50.8 -76 L57.8 -47.9 L64.9 -22.1 L71.9 1.4 L79 22.7 L86 41.8 L93 58.5 L100.1 73.1 L107.1 85.4 L114.2 95.4 L120.9 102.9 L127.9 108.5 L131.4 110.5 L135 111.9 L138.5 112.7 L142 113 L145.5 112.7 L149 111.9 L152.6 110.5 L156.1 108.5 L163.1 102.9 L170.2 95 L176.9 85.4 L183.9 73.1 L191 58.5 L198 41.8 L205 22.7 L212.1 1.4 L219.1 -22.1 L226.2 -47.9 L232.9 -74.6 L239.9 -104.8 L254 -172" style="stroke:var(--ink-3,#7b808a);stroke-width:1.5;stroke-dasharray:7 6"/></g><line class="pl-axis" x1="24" y1="113" x2="262" y2="113"/><path class="pl-arrow" d="M268 113 l-9 -4.5 v9 z"/><line class="pl-axis" x1="142" y1="214" x2="142" y2="10"/><path class="pl-arrow" d="M142 4 l-4.5 9 h9 z"/><text class="pl-al" x="266" y="131" text-anchor="end">x</text><text class="pl-al" x="150" y="14" text-anchor="start">y</text><line class="pl-tick" x1="30" y1="109" x2="30" y2="117"/><text class="pl-tl" x="30" y="130" text-anchor="middle">−3</text><line class="pl-tick" x1="67.33" y1="109" x2="67.33" y2="117"/><text class="pl-tl" x="67.33" y="130" text-anchor="middle">−2</text><line class="pl-tick" x1="104.67" y1="109" x2="104.67" y2="117"/><text class="pl-tl" x="104.67" y="130" text-anchor="middle">−1</text><line class="pl-tick" x1="142" y1="109" x2="142" y2="117"/><text class="pl-tl" x="137" y="130" text-anchor="middle">0</text><line class="pl-tick" x1="179.33" y1="109" x2="179.33" y2="117"/><text class="pl-tl" x="179.33" y="130" text-anchor="middle">1</text><line class="pl-tick" x1="216.67" y1="109" x2="216.67" y2="117"/><text class="pl-tl" x="216.67" y="130" text-anchor="middle">2</text><line class="pl-tick" x1="254" y1="109" x2="254" y2="117"/><text class="pl-tl" x="254" y="130" text-anchor="middle">3</text><line class="pl-tick" x1="138" y1="208" x2="146" y2="208"/><text class="pl-tl" x="135" y="212.5" text-anchor="end">−3</text><line class="pl-tick" x1="138" y1="176.33" x2="146" y2="176.33"/><text class="pl-tl" x="135" y="180.83" text-anchor="end">−2</text><line class="pl-tick" x1="138" y1="144.67" x2="146" y2="144.67"/><text class="pl-tl" x="135" y="149.17" text-anchor="end">−1</text><line class="pl-tick" x1="138" y1="81.33" x2="146" y2="81.33"/><text class="pl-tl" x="135" y="85.83" text-anchor="end">1</text><line class="pl-tick" x1="138" y1="49.67" x2="146" y2="49.67"/><text class="pl-tl" x="135" y="54.17" text-anchor="end">2</text><line class="pl-tick" x1="138" y1="18" x2="146" y2="18"/><text class="pl-tl" x="135" y="22.5" text-anchor="end">3</text></svg><div class="sub">\(y=x^4\) – כמו פרבולה, שטוחה יותר ליד 0</div></div>
+<figcaption>הקווים המקווקווים הם <b>אסימפטוטות</b>: ישרים שהגרף מתקרב אליהם בלי לגעת. ב-\(\frac1x\) ו-\(\frac1{x^2}\) – ציר y (\(x=0\)) וציר x (\(y=0\)).</figcaption>
+</figure>
+
+<div class="tbl"><table>
+<caption>סיכום: תחום הגדרה של פונקציות היסוד <span class="nosheet">לזכור בעל פה</span></caption>
+<thead><tr><th>פונקציה</th><th>תחום הגדרה</th><th>טווח</th></tr></thead>
+<tbody>
+<tr><td>\(mx+n\), \(ax^2+bx+c\), \(x^3\), כל פולינום</td><td>כל x</td><td>תלוי בפונקציה</td></tr>
+<tr><td>\(\frac1x\)</td><td>\(x\ne0\)</td><td>\(y\ne0\)</td></tr>
+<tr><td>\(\sqrt x\) (וכל שורש זוגי)</td><td>\(x\ge0\)</td><td>\(y\ge0\)</td></tr>
+<tr><td>\(\sqrt[3]x\) (וכל שורש אי-זוגי)</td><td>כל x</td><td>כל y</td></tr>
+<tr><td>\(a^x\), \(e^x\)</td><td>כל x</td><td>\(y\gt0\)</td></tr>
+<tr><td>\(\log_a x\), \(\ln x\)</td><td>\(x\gt0\)</td><td>כל y</td></tr>
+<tr><td>\(\sin x\), \(\cos x\)</td><td>כל x</td><td>\(-1\le y\le1\)</td></tr>
+<tr><td>\(\tan x\)</td><td>\(x\ne\frac\pi2+\pi k\)</td><td>כל y</td></tr>
+</tbody></table></div>
+<p>הגרפים של \(a^x\), \(\log_a x\) ו-\(\ln x\) מופיעים בסעיף 5, ושל sin, cos, tan בסעיף 11.</p>
+
+<div class="check"><span class="tag">בדקו את עצמכם</span>
+<div class="cq"><p class="q"><span class="qn">1</span><span class="qt">מצאו את הקודקוד ואת החיתוכים עם ציר x של \(y=-x^2+4x+12\).</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>קודקוד \((2,16)\); חיתוכים \((-2,0)\) ו-\((6,0)\).</p>
+<div class="steps">
+<div class="st"><div class="m">\[x_K=-\frac{4}{2\cdot(-1)}=2\]</div><div class="why">\(-\frac b{2a}\) עם \(a=-1,\ b=4\)</div></div>
+<div class="st"><div class="m">\[y_K=-4+8+12=16\]</div><div class="why">מציבים \(x=2\); זה מקסימום, כי \(a\lt0\)</div></div>
+<div class="st"><div class="m">\[-x^2+4x+12=0\ \Rightarrow\ x^2-4x-12=0\]</div><div class="why">כופלים ב-‎−1 (במשוואה מותר, אין סימן להפוך)</div></div>
+<div class="st"><div class="m">\[(x-6)(x+2)=0\]</div><div class="why">מכפלת השורשים ‎−12, סכומם 4</div></div>
+<div class="st res"><div class="m">\[x=6,\quad x=-2\]</div><div class="why">כל גורם שווה 0</div></div>
+</div>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">2</span><span class="qt">אילו מהפונקציות מוגדרות ב-\(x=0\): \(\ln x,\ \frac1x,\ \sqrt x,\ e^x,\ \sqrt[3]x\)?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(\sqrt x\), \(e^x\) ו-\(\sqrt[3]x\).</p>
+<p>\(\ln0\) לא מוגדר (בתוך ln חייב להיות חיובי ממש), ו-\(\frac10\) לא מוגדר (חלוקה ב-0). לעומת זאת \(\sqrt0=0\), \(e^0=1\), \(\sqrt[3]0=0\).</p>
+</div></details></div>
+<div class="cq"><p class="q"><span class="qn">3</span><span class="qt">מה השיפוע של ישר שמאונך ל-\(y=2x+1\)?</span></p><details class="reveal"><summary>הצגת התשובה</summary><div class="a">
+<p>\(-\frac12\)</p>
+<div class="steps">
+<div class="st"><div class="m">\[m_1=2\]</div><div class="why">השיפוע של הישר הנתון</div></div>
+<div class="st"><div class="m">\[m_1\cdot m_2=-1\]</div><div class="why">תנאי ניצבות (בדף הנוסחאות)</div></div>
+<div class="st res"><div class="m">\[m_2=-\frac12\]</div><div class="why">מחלקים את ‎−1 ב-2</div></div>
+</div>
+</div></details></div>
+</div>
+</section>
+
+<div class="cta"><a href="guide.html">סיימתם את הרקע? לחומר הקורס ←</a></div>
+
+</div></main>
+</div>
+
+<footer>
+<p>הדף מבוסס על סיכומי הקורס, דף הנוסחאות של המבחן וחוברת התרגילים. מצאתם טעות? כדאי לבדוק מול הסיכום של הקורס ולספר לנו.</p>
+<p><a href="index.html">דף הבית</a> · <a href="guide.html">חומר הקורס</a> · <a href="formulas.html">דף נוסחאות</a> · <a href="exams.html">מבחנים</a></p>
+</footer>
+</body>
+</html>

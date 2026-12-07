@@ -1,0 +1,462 @@
+<!-- ============================ CHAPTER 5: FAMOUS LIMITS (course summary t5 + the trig famous limits of t4) ============================ -->
+<div data-part="famous" id="ch5">
+<div class="part-head">
+  <div class="d">פרק 5</div>
+  <h2>גבולות מפורסמים</h2>
+  <p>כמה גבולות "קבועים" שפותרים בעזרתם מצבים בלתי מוגדרים שהכלים של פרק 4 לא מסתדרים איתם: \(\frac{\sin x}{x}\) (מצב \(\frac00\) עם טריגו), המספר e ומקרה \(1^\infty\), ועוד ארבעה גבולות מהדף (\(x^n-a^n\), \(a^x-1\), \(\log_a(1+x)\)). כל הנוסחאות האלה <span class="sheet">בדף הנוסחאות</span> – חוץ מהמתכון הכללי ל-\(1^\infty\), שאותו <span class="nosheet">לזכור בעל פה</span>. (שאר סיכום 5 – גבולות חד-צדדיים, ערך מוחלט, שורש, פונקציה מפוצלת ורציפות – נמצא ב-<a href="#s4-2">4.2</a>, <a href="#s4-3">4.3</a>, <a href="#s4-11">4.11</a> ו-<a href="#s4-13">4.13</a>.)</p>
+  <nav class="toc" aria-label="תוכן פרק 5">
+    <a href="#s5-1">\(\frac{\sin x}x\)</a><a href="#s5-2">המספר e</a><a href="#s5-3">מצב \(1^\infty\)</a><a href="#s5-4">עוד גבולות מהדף</a><a href="#s5-5">איזה כלי?</a>
+  </nav>
+</div>
+<main class="page"><div class="flow">
+
+<!-- ---------------------------------------------------------------- 5.1 -->
+<section class="topic" id="s5-1">
+<h3><span class="n">5.1</span><span class="ht">\(\lim\limits_{x\to0}\frac{\sin x}{x}=1\) – וכל המשפחה שלו</span></h3>
+<p><b>הרעיון:</b> ליד 0, \(\sin x\) כמעט שווה ל-x עצמו (ב<b>רדיאנים</b>!). לכן היחס \(\frac{\sin x}x\) שואף ל-1, אף ש-\(\frac{\sin 0}{0}=\frac00\).</p>
+<figure class="narrow">{{fig:sinx_x}}<figcaption>\(\frac{\sin x}x\) לא מוגדרת ב-0, אבל משני הצדדים הגרף עולה לגובה 1. (באינסוף, לעומת זאת, היא שואפת ל-0 – <a href="#s4-12">4.12</a>.)</figcaption></figure>
+<div class="tbl"><table class="c">
+<caption>טבלת ערכים (x ברדיאנים)</caption>
+<thead><tr><th>x</th><td>0.5</td><td>0.1</td><td>0.01</td><td>0.001</td></tr></thead>
+<tbody><tr><th>\(\frac{\sin x}x\)</th><td>0.9589</td><td>0.99833</td><td>0.999983</td><td>0.9999998</td></tr></tbody>
+</table></div>
+
+<div class="fcard"><span class="fname">גבולות מפורסמים (5)–(6) בדף הנוסחאות</span>
+<div class="fx">\[\lim_{x\to0}\frac{\sin x}{x}=\lim_{x\to0}\frac{\tan x}{x}=1\]\[\lim_{x\to0}\frac{\sin ax}{bx}=\lim_{x\to0}\frac{\tan ax}{bx}=\frac ab\]</div>
+<p class="fnote">ההכללה <span class="nosheet">לזכור בעל פה</span>: \(\lim\frac{\sin(\square)}{\square}=1\) כשה-\(\square\) (אותו ביטוי בדיוק, למעלה ולמטה) שואף ל-0. למשל \(\lim_{x\to2}\frac{\sin(x-2)}{x-2}=1\) כי \(x-2\to0\). מכאן גם \(\frac{\square}{\sin\square}\to1\).</p>
+</div>
+
+<div class="recipe" id="r-sinx"><span class="tag">מתכון</span><h5>\(\frac00\) עם sin / tan</h5>
+<ol>
+<li><div>מציבים: יוצא \(\frac00\) ויש \(\sin(\square)\) או \(\tan(\square)\) עם \(\square\to0\)? (אם \(\square\) לא שואף ל-0 – פשוט מציבים, למשל \(\lim_{x\to\pi}\frac{\sin x}{x}=\frac0\pi=0\).)</div></li>
+<li><div>לכל \(\sin(\square)\) "מייצרים" מתחתיו את אותו \(\square\): כופלים ומחלקים ב-\(\square\). למשל \(\sin5x=\frac{\sin5x}{5x}\cdot5x\).</div></li>
+<li><div>כל \(\frac{\sin\square}{\square}\) הופך ל-1; מה שנשאר – מצמצמים (בדרך כלל x-ים) ומציבים.</div></li>
+<li><div>סכום/הפרש (כמו \(5x-\sin2x\)): מחלקים <b>כל איבר</b> במונה ובמכנה ב-x.</div></li>
+<li><div>\(1-\cos x\): כופלים ב-\((1+\cos x)\) ומקבלים \(1-\cos^2x=\sin^2x\) (<span class="nosheet">לזכור בעל פה</span>: \(\sin^2x+\cos^2x=1\)).</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 1 · ארבע הדוגמאות מסיכום הקורס</header><div class="body">
+<p class="q">(1) \(\lim_{x\to2}\dfrac{\sin(x-2)}{x-2}\) (2) \(\lim_{x\to0}\dfrac{\sin5x}{x}\) (3) \(\lim_{x\to0}\dfrac{\sin3x}{\tan5x}\) (4) \(\lim_{x\to0}\dfrac{5x-\sin2x}{3x+3\sin4x}\)</p>
+<steps>
+# (1)
+\square=x-2\to0 || כש-\(x\to2\), הביטוי בתוך ה-sin שואף ל-0, ואותו ביטוי בדיוק במכנה
+! \lim_{x\to2}\frac{\sin(x-2)}{x-2}=1 || ההכללה עם \(\square=x-2\)
+# (2)
+\frac{\sin5x}{x}=\frac{\sin5x}{x}\cdot\frac55=5\cdot\frac{\sin5x}{5x} || כופלים ומחלקים ב-5 – כדי שבמכנה יהיה בדיוק \(5x\)
+! \to5\cdot1=5 || או ישר מהדף: \(\frac{\sin5x}{1\cdot x}\to\frac51\)
+# (3)
+\frac{\sin3x}{\tan5x}=\frac{\frac{\sin3x}{3x}\cdot3x}{\frac{\tan5x}{5x}\cdot5x} || \(\frac00\); מייצרים \(3x\) מתחת ל-sin ו-\(5x\) מתחת ל-tan (כופלים ומחלקים)
+=\frac{\frac{\sin3x}{3x}}{\frac{\tan5x}{5x}}\cdot\frac{3x}{5x}=\frac{\frac{\sin3x}{3x}}{\frac{\tan5x}{5x}}\cdot\frac35 || מפרידים את \(\frac{3x}{5x}\) ומצמצמים בו x (מותר: \(x\ne0\))
+! \to\frac11\cdot\frac35=\frac35 || כל שבר "מפורסם" שואף ל-1
+# (4)
+\frac{5x-\sin2x}{3x+3\sin4x}=\frac{\frac{5x}{x}-\frac{\sin2x}{x}}{\frac{3x}{x}+\frac{3\sin4x}{x}} || \(\frac00\); מחלקים כל איבר ב-x
+=\frac{5-2\cdot\frac{\sin2x}{2x}}{3+3\cdot4\cdot\frac{\sin4x}{4x}} || \(\frac{5x}x=5\), \(\frac{3x}x=3\); \(\frac{\sin2x}{x}=2\cdot\frac{\sin2x}{2x}\), \(\frac{\sin4x}{x}=4\cdot\frac{\sin4x}{4x}\)
+\to\frac{5-2\cdot1}{3+12\cdot1}=\frac{3}{15} || כל \(\frac{\sin\square}\square\to1\)
+! =\frac15 || מצמצמים את השבר ב-3
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · עם פירוק, ועם \(1-\cos x\)</header><div class="body">
+<p class="q">(א) \(\lim_{x\to3}\dfrac{\sin(x-3)}{x^2-9}\) (ב) \(\lim_{x\to0}\dfrac{1-\cos x}{x^2}\) (מחוברת התרגילים)</p>
+<steps>
+# (א)
+x^2-9=(x-3)(x+3) || מפרקים כדי לראות את \(x-3\)
+\frac{\sin(x-3)}{(x-3)(x+3)}=\frac{\sin(x-3)}{x-3}\cdot\frac1{x+3} || מפרידים לשני שברים
+! \to1\cdot\frac1{3+3}=\frac16 || \(\square=x-3\to0\) ולכן השבר הראשון → 1; בשני מציבים \(x=3\)
+# (ב)
+\frac{1-\cos x}{x^2}=\frac{(1-\cos x)(1+\cos x)}{x^2(1+\cos x)} || כופלים ב"צמוד" \(1+\cos x\) למעלה ולמטה
+=\frac{1-\cos^2x}{x^2(1+\cos x)} || הפרש ריבועים
+=\frac{\sin^2x}{x^2(1+\cos x)} || \(\sin^2x+\cos^2x=1\) <span class="nosheet">לזכור בעל פה</span>
+=\left(\frac{\sin x}x\right)^2\cdot\frac1{1+\cos x} || מפרידים
+! \to1^2\cdot\frac1{1+1}=\frac12 || \(\cos0=1\)
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 3 · שורש ו-sin (מסיכום הקורס)</header><div class="body">
+<p class="q">\(\lim_{x\to0}\dfrac{\sqrt{\sin x^2}}{x}\)</p>
+<steps>
+x\to0^+:\ x=\sqrt{x^2} || \(\frac00\) עם שורש ו-x במכנה → שני צדדים. מימין x חיובי (<a href="#s4-2">4.2</a>)
+\frac{\sqrt{\sin x^2}}{\sqrt{x^2}}=\sqrt{\frac{\sin x^2}{x^2}}\to\sqrt1=1 || \(\square=x^2\to0\)
+x\to0^-:\ x=-\sqrt{x^2}\Rightarrow-\sqrt{\frac{\sin x^2}{x^2}}\to-1 || משמאל x שלילי
+! 1\ne-1 || הגבול ב-0 לא קיים
+</steps>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \(\lim_{x\to0}\frac{\sin5x}{x}=1\) &nbsp; <span class="right">✓</span> 5. ה-1 מגיע רק כשבמכנה <b>בדיוק</b> מה שבתוך ה-sin.</p>
+<p><span class="wrong">✗</span> \(\lim_{x\to\infty}\frac{\sin x}x=1\) &nbsp; <span class="right">✓</span> 0 (חסומה חלקי ענק). הגבול המפורסם הוא רק כש-\(\square\to0\).</p>
+<p><span class="wrong">✗</span> לעבוד במעלות: \(\sin(1^\circ)\ne1^\circ\). בחדו"א תמיד רדיאנים.</p>
+<p><span class="wrong">✗</span> "לצמצם" את ה-sin: \(\frac{\sin5x}{\sin2x}=\frac{5x}{2x}\) בלי הסבר, או גרוע מזה \(\frac{\sin5x}{\sin2x}=\frac{\sin5}{\sin2}\) &nbsp; <span class="right">✓</span> sin הוא פונקציה, לא מספר שמצמצמים. הדרך: \(\frac{\frac{\sin5x}{5x}\cdot5x}{\frac{\sin2x}{2x}\cdot2x}=\frac{\frac{\sin5x}{5x}}{\frac{\sin2x}{2x}}\cdot\frac52\to\frac52\).</p>
+</div>
+
+<check>
+<cq>
+<q>(מחוברת התרגילים) חשבו \(\lim_{x\to0}\dfrac{\tan x}{2x}\) ו-\(\lim_{x\to0}\dfrac{3\tan x^2}{2x^2}\).</q>
+<p>\(\frac12\) ו-\(\frac32\).</p>
+<steps>
+\frac{\tan x}{2x}=\frac12\cdot\frac{\tan x}{x}\to\frac12\cdot1=\frac12 || מוציאים \(\frac12\); גבול מפורסם (5)
+! \frac{3\tan x^2}{2x^2}=\frac32\cdot\frac{\tan x^2}{x^2}\to\frac32\cdot1=\frac32 || מוציאים \(\frac32\); \(\square=x^2\to0\)
+</steps>
+</cq>
+<cq>
+<q>(מחוברת התרגילים) חשבו \(\lim_{x\to0}\dfrac{\sin x}{\tan x+2x}\).</q>
+<p>\(\frac13\)</p>
+<steps>
+\frac{\sin x}{\tan x+2x}=\frac{\frac{\sin x}{x}}{\frac{\tan x}{x}+\frac{2x}x}=\frac{\frac{\sin x}{x}}{\frac{\tan x}{x}+2} || \(\frac00\); מחלקים כל איבר במונה ובמכנה ב-x
+! \to\frac{1}{1+2}=\frac13 || שני השברים המפורסמים → 1
+</steps>
+</cq>
+<cq>
+<q>חשבו \(\lim_{x\to0}\dfrac{\sin4x}{\sin6x}\).</q>
+<p>\(\frac23\)</p>
+<steps>
+\frac{\sin4x}{\sin6x}=\frac{\frac{\sin4x}{4x}\cdot4x}{\frac{\sin6x}{6x}\cdot6x} || \(\frac00\); מייצרים \(4x\) ו-\(6x\) (כופלים ומחלקים)
+=\frac{\frac{\sin4x}{4x}}{\frac{\sin6x}{6x}}\cdot\frac{4x}{6x}=\frac{\frac{\sin4x}{4x}}{\frac{\sin6x}{6x}}\cdot\frac46 || מצמצמים x
+! \to\frac11\cdot\frac46=\frac23 || כל שבר מפורסם → 1
+</steps>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 5.2 -->
+<section class="topic" id="s5-2">
+<h3><span class="n">5.2</span><span class="ht">המספר e: \(\left(1+\frac1x\right)^x\to e\)</span></h3>
+<p><b>הרעיון:</b> \(1+\frac1x\) שואף ל-1, והמעריך x שואף ל-\(\infty\) – מצב \(1^\infty\). אפשר היה לחשוב "1 בחזקת כל דבר זה 1", אבל הבסיס הוא <b>קצת יותר</b> מ-1, והמעריך ענק – ושני הכוחות "נאבקים". התוצאה: מספר קבוע, \(e\approx2.718\) (<a href="#s1-4">סעיף 1.4</a>).</p>
+<figure class="narrow">{{fig:e_conv}}</figure>
+<div class="tbl"><table class="c">
+<caption>\(\left(1+\frac1x\right)^x\) ל-x גדל</caption>
+<thead><tr><th>x</th><td>1</td><td>10</td><td>100</td><td>1000</td><td>1,000,000</td></tr></thead>
+<tbody><tr><th>\(\left(1+\frac1x\right)^x\)</th><td>2</td><td>2.5937</td><td>2.7048</td><td>2.7169</td><td>2.71828</td></tr></tbody>
+</table></div>
+
+<div class="fcard"><span class="fname">גבול מפורסם (7) בדף הנוסחאות</span>
+<div class="fx">\[\lim_{x\to0}(1+x)^{\frac1x}=e\]\[\lim_{x\to\infty}\left(1+\frac1x\right)^x=e\]</div>
+<p class="fnote">(גם \(\lim_{x\to-\infty}\left(1+\frac1x\right)^x=e\) – מסיכום הקורס.) ההכללה <span class="nosheet">לזכור בעל פה</span>: \(\lim\left(1+\square\right)^{\frac1\square}=e\) כש-\(\square\to0\) – <b>אותו</b> ביטוי בבסיס ובמכנה של המעריך.</p>
+</div>
+
+<div class="callout note"><span class="tag">למה \(1^\infty\) בלתי מוגדר?</span>
+<p>שלוש פונקציות, כולן מסוג \(1^\infty\) כש-\(x\to\infty\), ושלוש תשובות שונות:</p>
+<p>\(\left(1+\frac1x\right)^x\to e\) &nbsp;·&nbsp; \(\left(1+\frac1x\right)^{x^2}\to\infty\) (המעריך גדל מהר מדי) &nbsp;·&nbsp; \(\left(1+\frac1{x^2}\right)^{x}\to1\) (הבסיס מתקרב ל-1 מהר מדי).</p>
+</div>
+
+<div class="ex"><header>דוגמה 1 · זיהוי התבנית</header><div class="body">
+<p class="q">(א) \(\lim_{x\to0}(1+3x)^{\frac1{3x}}\) (ב) \(\lim_{x\to\infty}\left(1+\frac1{2x}\right)^{2x}\) (ג) \(\lim_{x\to0}(1+2x)^{\frac1x}\) (מחוברת התרגילים)</p>
+<steps>
+! \square=3x\to0:\ (1+\square)^{\frac1\square}\to e || (א) בבסיס \(3x\) ובמעריך \(\frac1{3x}\) – בדיוק התבנית, ולכן התשובה e
+! \square=\tfrac1{2x}\to0:\ \left(1+\square\right)^{\frac1\square}\to e || (ב) כש-\(x\to\infty\), \(\frac1{2x}\to0\); והמעריך \(2x=\frac1\square\) – שוב בדיוק התבנית
+(1+2x)^{\frac1x}=\left[(1+2x)^{\frac1{2x}}\right]^{2} || (ג) המעריך \(\frac1x\) "לא תואם" ל-\(2x\): כותבים \(\frac1x=\frac1{2x}\cdot2\) וחזקה של חזקה <span class="sheet">בדף הנוסחאות</span>
+! \to e^2 || הסוגריים המרובעים → e (תבנית עם \(\square=2x\)), והחזקה 2 נשארת
+</steps>
+</div></div>
+
+<check>
+<cq>
+<q>(מחוברת התרגילים) חשבו \(\lim_{x\to0}(1+x)^{\frac1{2x}}\).</q>
+<p>\(\sqrt e\)</p>
+<steps>
+(1+x)^{\frac1{2x}}=\left[(1+x)^{\frac1x}\right]^{\frac12} || \(\frac1{2x}=\frac1x\cdot\frac12\)
+! \to e^{\frac12}=\sqrt e || הסוגריים המרובעים → e (גבול (7)); חזקת \(\frac12\) = שורש
+</steps>
+</cq>
+<cq>
+<q>(מחוברת התרגילים) חשבו \(\lim_{x\to0}(1-3x)^{\frac1{2x}}\).</q>
+<p>\(e^{-\frac32}=\frac1{\sqrt{e^3}}\)</p>
+<steps>
+\square=-3x:\quad\frac1{2x}=\frac1{-3x}\cdot\left(-\tfrac32\right) || מייצרים במעריך \(\frac1\square\)
+(1-3x)^{\frac1{2x}}=\left[(1+(-3x))^{\frac1{-3x}}\right]^{-\frac32} || חזקה של חזקה
+! \to e^{-\frac32} || הסוגריים המרובעים → e, כי \(\square=-3x\to0\)
+</steps>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 5.3 -->
+<section class="topic" id="s5-3">
+<h3><span class="n">5.3</span><span class="ht">מצב \(1^\infty\) – המתכון הכללי: \(e^{\lim\alpha\beta}\)</span></h3>
+<p><b>הרעיון:</b> כל \(1^\infty\) אפשר לכתוב כ-\((1+\alpha)^\beta\) עם \(\alpha\to0\) ו-\(\beta\to\infty\). מייצרים את התבנית של e בעזרת חזקה של חזקה:</p>
+<div class="mathbox">\[(1+\alpha)^{\beta}=\left[(1+\alpha)^{\frac1\alpha}\right]^{\alpha\beta}\ \longrightarrow\ e^{\lim\alpha\beta}\]</div>
+<p>(כי \(\frac1\alpha\cdot\alpha\beta=\beta\), והסוגריים המרובעים שואפים ל-e.) זה בדיוק מה שעושים בסיכום הקורס עם הסוגריים המרובעים.</p>
+
+<div class="callout memo"><span class="tag">לזכור בעל פה – לא בדף!</span>
+<p>אם \(\alpha\to0\) ו-\(\beta\to\pm\infty\) (ו-\(\alpha\ne0\) בדרך), אז:</p>
+<div class="mathbox">\[\lim(1+\alpha)^\beta=e^{\lim\alpha\cdot\beta}\]</div>
+<p>ובגרסה הכי נוחה למבחן: אם הבסיס \(f(x)\to1\) והמעריך \(g(x)\to\infty\), אז \(\lim f^g=e^{\lim(f-1)\cdot g}\). בדף הנוסחאות מופיע רק המקרה הפרטי (7).</p>
+</div>
+
+<div class="recipe" id="r-one-inf"><span class="tag">מתכון</span><h5>\(1^\infty\) → e</h5>
+<ol>
+<li><div><b>בודקים שזה באמת \(1^\infty\):</b> הבסיס שואף <b>בדיוק</b> ל-1 והמעריך ל-\(\pm\infty\). בסיס שואף למספר אחר (\(\frac13\), 2) → זה לא e! (<a href="#r-power-limit">מתכון 4.10</a>.)</div></li>
+<li><div>\(\alpha=\) הבסיס פחות 1. אם הבסיס שבר – מכנה משותף: \(\frac{3x+4}{3x-1}-1=\frac{3x+4-(3x-1)}{3x-1}=\frac{5}{3x-1}\).</div></li>
+<li><div>מחשבים \(\lim\alpha\cdot\beta\) (בדרך כלל \(\frac\infty\infty\) – משווים חזקות, <a href="#r-rational-inf">4.7</a>).</div></li>
+<li><div>התשובה: e בחזקת הגבול הזה. (אם \(\lim\alpha\beta=\infty\) → \(e^\infty=\infty\); אם \(-\infty\) → \(e^{-\infty}=0\); אם 0 → \(e^0=1\).)</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 1 · \((1+2x)^{\frac1{3x}}\) (מסיכום הקורס)</header><div class="body">
+<p class="q">חשבו \(\lim_{x\to0}(1+2x)^{\frac1{3x}}\).</p>
+<steps>
+# דרך הסיכום – סוגריים מרובעים
+1+2x\to1,\quad\frac1{3x}\to\infty || \(1^\infty\)
+(1+2x)^{\frac1{3x}}=\left[(1+2x)^{\frac1{2x}}\right]^{2x\cdot\frac1{3x}} || מייצרים במעריך \(\frac1{2x}\), ומפצים בכפל ב-\(2x\)
+2x\cdot\frac1{3x}=\frac{2x}{3x}=\frac23 || המעריך החיצוני: מצמצמים x
+! \to e^{\frac23} || הסוגריים המרובעים → e (תבנית עם \(\square=2x\))
+# אותו דבר במתכון
+\alpha=2x,\quad\beta=\frac1{3x},\quad\alpha\beta=\frac{2x}{3x}=\frac23 || \(\alpha\) = בסיס פחות 1
+! e^{\lim\alpha\beta}=e^{\frac23} || אותה תשובה, בשתי שורות
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · \(\left(\frac{x}{x+1}\right)^x\) (מסיכום הקורס)</header><div class="body">
+<p class="q">חשבו \(\lim_{x\to\infty}\left(\dfrac{x}{x+1}\right)^x\).</p>
+<steps>
+\frac{x}{x+1}\to1,\quad x\to\infty || \(1^\infty\) (מעלות שוות, מקדמים 1 ו-1)
+\alpha=\frac{x}{x+1}-1=\frac{x-(x+1)}{x+1}=\frac{-1}{x+1} || בסיס פחות 1, מכנה משותף
+\alpha\beta=\frac{-1}{x+1}\cdot x=\frac{-x}{x+1} || כופלים במעריך
+\lim_{x\to\infty}\frac{-x}{x+1}=\frac{-1}{1}=-1 || מעלות שוות → יחס המקדמים (<a href="#r-rational-inf">4.7</a>)
+! e^{\lim\alpha\beta}=e^{-1}=\frac1e || e בחזקת הגבול שמצאנו
+</steps>
+<p>בסיכום כתבו את אותו דבר כך: \(\frac{x}{x+1}=\frac{x+1-1}{x+1}=1-\frac1{x+1}=1+\frac{-1}{x+1}\), ואז \(\left[\left(1+\frac{-1}{x+1}\right)^{\frac{x+1}{-1}}\right]^{\frac{-1}{x+1}\cdot x}\).</p>
+</div></div>
+
+<div class="ex"><header>דוגמה 3 · \(\left(\frac{3x+4}{3x-1}\right)^x\) – ושתי "לא-דוגמאות" (מסיכום הקורס)</header><div class="body">
+<p class="q">(א) \(\lim_{x\to\infty}\left(\dfrac{3x+4}{3x-1}\right)^x\) (ב) \(\lim_{x\to\infty}\left(\dfrac{3x+4}{4x-1}\right)^x\) (ג) \(\lim_{x\to\infty}\left(\dfrac{4x+4}{3x-1}\right)^x\)</p>
+<steps>
+# (א)
+\frac{3x+4}{3x-1}\to\frac33=1,\quad x\to\infty || בסיס → 1 (מעלות שוות), מעריך → \(\infty\): \(1^\infty\)
+\alpha=\frac{3x+4}{3x-1}-1=\frac{3x+4-(3x-1)}{3x-1}=\frac{5}{3x-1} || בסיס פחות 1, מכנה משותף; \(4-(-1)=5\)
+\alpha\beta=\frac{5}{3x-1}\cdot x=\frac{5x}{3x-1} || כופלים במעריך x
+\lim_{x\to\infty}\frac{5x}{3x-1}=\frac53 || מעלות שוות → יחס המקדמים
+! e^{\lim\alpha\beta}=e^{\frac53} || e בחזקת הגבול שמצאנו
+# (ב)
+\frac{3x+4}{4x-1}\to\frac34 || הבסיס <b>לא</b> שואף ל-1
+! \left(\tfrac34\right)^\infty=0 || לא גבול מפורסם – \(q^\infty\) עם \(q\lt1\)
+# (ג)
+\frac{4x+4}{3x-1}\to\frac43 || גם כאן לא 1
+! \left(\tfrac43\right)^\infty=\infty || \(q\gt1\)
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 4 · פרמטרים (בסגנון המבחן)</header><div class="body">
+<p class="q">\(\lim_{x\to\infty}\left(\dfrac{3x+a}{3x+2}\right)^{6x+b}=\)?</p>
+<ul class="opts"><li>(א) \(e^{2a-4}\)</li><li>(ב) \(\infty\)</li><li>(ג) \(2a+b\)</li><li>(ד) 1</li><li>(ה) \(e^{a-2}\)</li></ul>
+<steps>
+\frac{3x+a}{3x+2}\to1,\quad6x+b\to\infty || \(1^\infty\)
+\alpha=\frac{3x+a}{3x+2}-1=\frac{3x+a-(3x+2)}{3x+2}=\frac{a-2}{3x+2} || בסיס פחות 1, מכנה משותף
+\alpha\beta=\frac{(a-2)(6x+b)}{3x+2} || כופלים במעריך
+\lim_{x\to\infty}\frac{(a-2)(6x+b)}{3x+2}=(a-2)\cdot\frac63=2(a-2) || מעלות שוות: \(\frac{6}{3}=2\); b נעלם
+! e^{2(a-2)}=e^{2a-4} || תשובה (א). שימו לב: b לא משפיע!
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 5 · שלוש השוואות (בסגנון המבחן)</header><div class="body">
+<p class="q">(א) \(K=\lim_{x\to0}(1+3\sin x)^{\frac1{\sin x}}\), \(L=\lim_{x\to0}(2+\cos x)^{\frac1{\cos x}}\). מה גדול יותר? (ב) השוו \(\lim_{x\to\infty}\left(\frac{x+2}{4x}\right)^x\) ו-\(\lim_{x\to\infty}\left(\frac{x+2}{x-1}\right)^x\). (ג) \(\lim_{x\to\infty}\left(\frac{3x^3+x^2}{6x^3-1}\right)^{\frac{x+1}{x^2+1}}\).</p>
+<steps>
+# (א)
+\sin x\to0:\ 1+3\sin x\to1,\quad\frac1{\sin x}\to\infty || K הוא \(1^\infty\)
+\alpha=3\sin x,\quad\beta=\frac1{\sin x},\quad\alpha\beta=\frac{3\sin x}{\sin x}=3 || \(\alpha\) = בסיס פחות 1; מצמצמים \(\sin x\)
+K=e^{\lim\alpha\beta}=e^{3} || המתכון
+L=(2+\cos0)^{\frac1{\cos0}}=(2+1)^{1}=3 || L בכלל <b>לא</b> \(1^\infty\): \(\cos0=1\), מציבים
+! K=e^3\approx20.1\gt L=3 || K גדול יותר
+# (ב)
+\frac{x+2}{4x}\to\frac14\ \Rightarrow\ \left(\tfrac{x+2}{4x}\right)^x\to\left(\tfrac14\right)^\infty=0 || הראשון: בסיס → \(\frac14\) (יחס המקדמים), לא 1 → \(q^\infty\) עם \(q\lt1\)
+\frac{x+2}{x-1}\to1,\quad x\to\infty || השני: בסיס → 1 ומעריך → \(\infty\): \(1^\infty\)
+\alpha=\frac{x+2}{x-1}-1=\frac{x+2-(x-1)}{x-1}=\frac{3}{x-1} || בסיס פחות 1
+\alpha\beta=\frac{3x}{x-1}\to3\ \Rightarrow\ \left(\tfrac{x+2}{x-1}\right)^x\to e^3 || כופלים במעריך x; מעלות שוות
+! 0\lt e^3 || הראשון קטן מהשני
+# (ג)
+\frac{3x^3+x^2}{6x^3-1}\to\frac36=\frac12,\qquad\frac{x+1}{x^2+1}\to0 || בסיס: מעלות שוות; מעריך: מעלה 1 מול 2 (<a href="#s4-10">4.10</a>, דוגמה 2)
+! \left(\tfrac12\right)^{0}=1 || מספר חיובי בחזקת 0. לא \(1^\infty\) – אין כאן e!
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 6 · עוד שלוש מחוברת התרגילים</header><div class="body">
+<p class="q">(א) \(\lim_{x\to0}(\cos x)^{\frac1{x^2}}\) (ב) \(\lim_{x\to0}\left(3^x\right)^{\frac2x}\) (ג) \(\lim_{x\to\infty}\left(\dfrac{3x+4}{2x+5}\right)^{x+3}\)</p>
+<steps>
+# (א)
+\cos x\to1,\quad\frac1{x^2}\to\infty || \(1^\infty\)
+\alpha\beta=(\cos x-1)\cdot\frac1{x^2}=-\frac{1-\cos x}{x^2}\to-\frac12 || \(\alpha=\cos x-1\); מוציאים מינוס, והגבול \(\frac{1-\cos x}{x^2}\to\frac12\) מ-<a href="#s5-1">5.1</a> (דוגמה 2)
+! e^{\lim\alpha\beta}=e^{-\frac12}=\frac1{\sqrt e} || המתכון; חזקה שלילית = 1 חלקי
+# (ב) קודם מפשטים!
+\left(3^x\right)^{\frac2x}=3^{x\cdot\frac2x}=3^2 || חזקה של חזקה <span class="sheet">בדף הנוסחאות</span> – ה-x מתבטל
+! 9 || אין צורך במתכון
+# (ג)
+\frac{3x+4}{2x+5}\to\frac32 || בסיס גדול מ-1, מעריך \(\infty\)
+! \left(\tfrac32\right)^\infty=\infty || \(q^\infty\) עם \(q\gt1\) – לא \(1^\infty\), בלי e
+</steps>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \(1^\infty=1\) &nbsp; <span class="right">✓</span> בלתי מוגדר – בדרך כלל יוצא e בחזקת משהו.</p>
+<p><span class="wrong">✗</span> כל חזקה עם x במעריך → e &nbsp; <span class="right">✓</span> רק אם הבסיס שואף <b>בדיוק</b> ל-1. בדקו את הבסיס ראשון!</p>
+<p><span class="wrong">✗</span> \(\alpha=\frac{3x+4}{3x-1}\) &nbsp; <span class="right">✓</span> \(\alpha\) = הבסיס <b>פחות 1</b>.</p>
+<p><span class="wrong">✗</span> לשכוח שהמעריך יכול להיות \(\frac{x+1}{x^2+1}\to0\) – אז זה \(q^0=1\), לא e.</p>
+</div>
+
+<check>
+<cq>
+<q>חשבו \(\lim_{x\to\infty}\left(\dfrac{x+3}{x-2}\right)^{2x}\).</q>
+<p>\(e^{10}\)</p>
+<steps>
+\frac{x+3}{x-2}\to1,\quad2x\to\infty || \(1^\infty\)
+\alpha=\frac{x+3}{x-2}-1=\frac{x+3-(x-2)}{x-2}=\frac5{x-2} || בסיס פחות 1
+\alpha\beta=\frac{5\cdot2x}{x-2}=\frac{10x}{x-2}\to10 || כופלים במעריך \(2x\); מעלות שוות → \(\frac{10}1\)
+! e^{\lim\alpha\beta}=e^{10} || המתכון
+</steps>
+</cq>
+<cq>
+<q>חשבו \(\lim_{x\to0}(1+\sin2x)^{\frac1x}\).</q>
+<p>\(e^2\)</p>
+<steps>
+\alpha=\sin2x\to0,\quad\beta=\frac1x\to\infty || \(1^\infty\)
+\alpha\beta=\frac{\sin2x}{x}\to2 || גבול מפורסם (6): \(\frac{\sin2x}{1\cdot x}\to\frac21\)
+! e^{\lim\alpha\beta}=e^2 || המתכון
+</steps>
+</cq>
+<cq>
+<q>(מחוברת התרגילים) חשבו \(\lim_{x\to\infty}\left(\dfrac{2x-1}{2x+4}\right)^x\).</q>
+<p>\(e^{-\frac52}=\frac1{\sqrt{e^5}}\)</p>
+<steps>
+\frac{2x-1}{2x+4}\to\frac22=1,\quad x\to\infty || \(1^\infty\)
+\alpha=\frac{2x-1}{2x+4}-1=\frac{2x-1-(2x+4)}{2x+4}=\frac{-5}{2x+4} || בסיס פחות 1; \(-1-4=-5\)
+\alpha\beta=\frac{-5x}{2x+4}\to-\frac52 || כופלים במעריך x; מעלות שוות
+! e^{\lim\alpha\beta}=e^{-\frac52} || המתכון
+</steps>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 5.4 -->
+<section class="topic" id="s5-4">
+<h3><span class="n">5.4</span><span class="ht">עוד ארבעה גבולות מפורסמים מהדף</span></h3>
+<p><b>הרעיון:</b> גבולות עם \(x^n-a^n\), עם \(a^x-1\) ועם \(\log_a(1+x)\). אלה ארבעה מצבי \(\frac00\) "מוכנים" – לא צריך לפרק או לכפול בצמוד, רק לזהות את התבנית ולהתאים אותה.</p>
+<div class="fcard"><span class="fname">גבולות מפורסמים (1)–(4) בדף הנוסחאות</span>
+<div class="fx">\[(1)\quad\lim_{x\to1}\frac{x^n-1}{x-1}=n\]\[(2)\quad\lim_{x\to a}\frac{x^n-a^n}{x-a}=na^{n-1}\]\[(3)\quad\lim_{x\to0}\frac{a^x-1}{x}=\ln a\]\[(4)\quad\lim_{x\to0}\frac{\log_a(1+x)}{x}=\frac1{\ln a}\]</div>
+<p class="fnote">מקרים פרטיים עם \(a=e\) (כי \(\ln e=1\) <span class="nosheet">לזכור בעל פה</span>): \(\lim_{x\to0}\frac{e^x-1}{x}=1\), \(\lim_{x\to0}\frac{\ln(1+x)}{x}=1\). ו-n יכול להיות כל מספר, גם שבר: \(\sqrt x=x^{\frac12}\). ההכללה: במקום x אפשר כל \(\square\to0\) – למשל \(\frac{e^{\square}-1}{\square}\to1\).</p>
+</div>
+
+<div class="recipe" id="r-famous-other"><span class="tag">מתכון</span><h5>\(\frac00\) עם \(a^x-1\), \(e^x-1\), \(\ln(1+x)\), \(x^n-a^n\)</h5>
+<ol>
+<li><div>מזהים את התבנית: חזקה פחות 1 ליד 0 → (3); ln או log של \(1+\square\) → (4); \(x^n-a^n\) ליד a → (2).</div></li>
+<li><div>דואגים שבמכנה יהיה <b>בדיוק</b> אותו \(\square\) שבמעריך / בתוך ה-log (כופלים ומחלקים, כמו ב-sin).</div></li>
+<li><div>כמה תבניות בשבר אחד → מחלקים מונה ומכנה ב-x, וכל חלק לחוד.</div></li>
+<li><div>מחליפים כל תבנית בערך שלה ומציבים.</div></li>
+</ol></div>
+
+<div class="ex"><header>דוגמה 1 · חזקות: (1) ו-(2)</header><div class="body">
+<p class="q">(א) \(\lim_{x\to2}\dfrac{x^5-32}{x-2}\) (ב) \(\lim_{x\to1}\dfrac{x^7-1}{x-1}\) (ג) \(\lim_{x\to9}\dfrac{\sqrt x-3}{x-9}\)</p>
+<steps>
+32=2^5\Rightarrow\frac{x^5-2^5}{x-2}\to5\cdot2^{4} || (א) נוסחה (2) עם \(n=5\), \(a=2\): \(na^{n-1}\)
+! =5\cdot16=80 || \(2^4=16\)
+! \frac{x^7-1}{x-1}\to7 || (ב) נוסחה (1)
+\frac{\sqrt x-3}{x-9}=\frac{x^{\frac12}-9^{\frac12}}{x-9} || (ג) \(\sqrt x=x^{\frac12}\), \(3=\sqrt9=9^{\frac12}\)
+\to\frac12\cdot9^{-\frac12}=\frac12\cdot\frac13 || נוסחה (2) עם \(n=\frac12\), \(a=9\); \(9^{-\frac12}=\frac1{\sqrt9}\)
+! =\frac16 || (ודרך הצמוד: \(\frac{x-9}{(x-9)(\sqrt x+3)}=\frac1{\sqrt x+3}\to\frac16\) – אותה תשובה)
+</steps>
+</div></div>
+
+<div class="ex"><header>דוגמה 2 · מעריכיות ולוגריתמים: (3) ו-(4)</header><div class="body">
+<p class="q">(א) \(\lim_{x\to0}\dfrac{5^x-1}{3x}\) (ב) \(\lim_{x\to0}\dfrac{3^x-1}{2^x-1}\) (ג) \(\lim_{x\to0}\dfrac{\ln(1+4x)}{x}\) (ד) \(\lim_{x\to0}\dfrac{e^{2x}-1}{\ln(1+x)}\) (ה) \(\lim_{x\to\infty}x\left(e^{\frac1x}-1\right)\)</p>
+<steps>
+\frac{5^x-1}{3x}=\frac13\cdot\frac{5^x-1}{x}\to\frac13\ln5=\frac{\ln5}3 || (א) מוציאים \(\frac13\); נוסחה (3) עם \(a=5\)
+\frac{3^x-1}{2^x-1}=\frac{\frac{3^x-1}{x}}{\frac{2^x-1}{x}}\to\frac{\ln3}{\ln2} || (ב) מחלקים מונה ומכנה ב-x; נוסחה (3) פעמיים
+\frac{\ln(1+4x)}{x}=4\cdot\frac{\ln(1+4x)}{4x}\to4\cdot1=4 || (ג) כופלים ומחלקים ב-4; \(\square=4x\), \(\frac{\ln(1+\square)}{\square}\to1\)
+\frac{e^{2x}-1}{\ln(1+x)}=\frac{\frac{e^{2x}-1}{2x}\cdot2x}{\frac{\ln(1+x)}{x}\cdot x}=\frac{\frac{e^{2x}-1}{2x}}{\frac{\ln(1+x)}{x}}\cdot2 || (ד) מייצרים \(2x\) ו-x במכנים; \(\frac{2x}{x}=2\)
+\to\frac11\cdot2=2 || שתי התבניות → 1
+x\left(e^{\frac1x}-1\right)=\frac{e^{\frac1x}-1}{\frac1x} || (ה) \(x\cdot\square=\frac{\square}{\frac1x}\); \(\square=\frac1x\to0\) כש-\(x\to\infty\)
+! \to1 || \(\frac{e^\square-1}{\square}\to1\)
+</steps>
+</div></div>
+
+<div class="callout trap"><span class="tag">מלכודות</span>
+<p><span class="wrong">✗</span> \(\lim_{x\to0}\frac{a^x-1}x=a\) או \(=1\) &nbsp; <span class="right">✓</span> \(\ln a\). (רק ל-\(a=e\) זה 1.)</p>
+<p><span class="wrong">✗</span> להשתמש ב-(1) כש-\(x\to0\): \(\frac{x^n-1}{x-1}\) זה ליד 1.</p>
+<p><span class="wrong">✗</span> \(\frac{\log_a(1+x)}{x}\to\ln a\) &nbsp; <span class="right">✓</span> \(\frac1{\ln a}\) – הפוך מ-(3).</p>
+</div>
+
+<check>
+<cq>
+<q>(מחוברת התרגילים) חשבו \(\lim_{x\to2}\dfrac{x^7-128}{x-2}\).</q>
+<p>448</p>
+<steps>
+128=2^7 || מזהים \(a^n\): \(a=2\), \(n=7\)
+! \frac{x^7-2^7}{x-2}\to7\cdot2^6=7\cdot64=448 || נוסחה (2): \(na^{n-1}\)
+</steps>
+</cq>
+<cq>
+<q>חשבו \(\lim_{x\to0}\dfrac{2^{3x}-1}{x}\) ו-\(\lim_{x\to0}\dfrac{e^{3x}-1}{\sin x}\).</q>
+<p>\(3\ln2\) ו-3.</p>
+<steps>
+\frac{2^{3x}-1}{x}=3\cdot\frac{2^{3x}-1}{3x}\to3\ln2 || כופלים ומחלקים ב-3; נוסחה (3) עם \(\square=3x\), \(a=2\)
+\frac{e^{3x}-1}{\sin x}=\frac{\frac{e^{3x}-1}{3x}\cdot3x}{\frac{\sin x}{x}\cdot x}=\frac{\frac{e^{3x}-1}{3x}}{\frac{\sin x}{x}}\cdot3 || מייצרים את המכנים של שתי התבניות; \(\frac{3x}{x}=3\)
+! \to\frac11\cdot3=3 || (3) עם e, ו-(5) – שתיהן → 1
+</steps>
+</cq>
+<cq>
+<q>(מחוברת התרגילים) חשבו \(\lim_{x\to0}\dfrac{\tan(3^x-1)}{2x}\).</q>
+<p>\(\frac{\ln3}2\)</p>
+<steps>
+\frac{\tan(3^x-1)}{2x}=\frac{\tan(3^x-1)}{3^x-1}\cdot\frac{3^x-1}{2x} || \(\square=3^x-1\to0\) (כי \(3^0=1\)); כופלים ומחלקים ב-\(\square\)
+\frac{3^x-1}{2x}=\frac12\cdot\frac{3^x-1}{x}\to\frac{\ln3}2 || נוסחה (3) עם \(a=3\)
+! \to1\cdot\frac{\ln3}{2}=\frac{\ln3}2 || השבר הראשון → 1 לפי (5) עם \(\square\)
+</steps>
+</cq>
+</check>
+</section>
+
+<!-- ---------------------------------------------------------------- 5.5 -->
+<section class="topic" id="s5-5">
+<h3><span class="n">5.5</span><span class="ht">איזה כלי? – מפת החלטות לשאלת גבול</span></h3>
+<p>במבחן לא כתוב "השתמשו בצמוד". המפה הזו מסדרת את כל הפרקים 4–5 לפי <b>מה שיוצא בהצבה</b>.</p>
+<div class="tbl" id="r-strategy"><table>
+<caption>מה יצא בהצבה → מה עושים</caption>
+<thead><tr><th>יצא</th><th>מה יש בביטוי</th><th>הכלי</th></tr></thead>
+<tbody>
+<tr><td>מספר</td><td>כל דבר</td><td>זו התשובה (<a href="#r-first">4.4</a>)</td></tr>
+<tr><td>\(\frac b0\), \(b\ne0\)</td><td>כל דבר</td><td>סימן המכנה מכל צד → \(\pm\infty\) (<a href="#r-onesided">4.2</a>)</td></tr>
+<tr><td>\(\frac00\)</td><td>פולינומים</td><td>פירוק וצמצום (<a href="#r-factor">4.5</a>) או נוסחה (1)/(2) (<a href="#r-famous-other">5.4</a>)</td></tr>
+<tr><td>\(\frac00\)</td><td>שורש</td><td>צמוד (<a href="#r-conjugate">4.6</a>)</td></tr>
+<tr><td>\(\frac00\)</td><td>\(|x-a|\) או \(\sqrt{x^2}\)</td><td>שני צדדים (<a href="#r-onesided">4.2</a>)</td></tr>
+<tr><td>\(\frac00\)</td><td>sin, tan, \(1-\cos\)</td><td>\(\frac{\sin\square}{\square}\) (<a href="#r-sinx">5.1</a>)</td></tr>
+<tr><td>\(\frac00\)</td><td>\(a^x-1\), \(\ln(1+\square)\)</td><td>נוסחאות (3), (4) (<a href="#r-famous-other">5.4</a>)</td></tr>
+<tr><td>\(\frac\infty\infty\)</td><td>פולינומים / שורשים</td><td>חזקה גבוהה, ו-\(\sqrt{x^2}=-x\) ב-\(-\infty\) (<a href="#r-rational-inf">4.7</a>, <a href="#r-sqrt-inf">4.8</a>)</td></tr>
+<tr><td>\(\infty-\infty\)</td><td>שורש פחות x / פולינום</td><td>צמוד / הוצאת חזקה (<a href="#r-inf-minus">4.9</a>)</td></tr>
+<tr><td>\(1^\infty\)</td><td>חזקה עם בסיס → 1</td><td>\(e^{\lim\alpha\beta}\) (<a href="#r-one-inf">5.3</a>)</td></tr>
+<tr><td>\(q^\infty\), \(q^0\)</td><td>בסיס → מספר אחר</td><td>\(q\gt1\to\infty\), \(q\lt1\to0\), \(q^0=1\) (<a href="#r-power-limit">4.10</a>)</td></tr>
+<tr><td>\(e^{1/0}\), \(a^{1/0}\)</td><td>\(\frac1x\) במעריך</td><td>שני צדדים (<a href="#r-exp-onesided">4.11</a>)</td></tr>
+<tr><td>\(0\cdot\)חסום, \(\sin\infty\)</td><td>sin / cos באינסוף</td><td>חסומה כפול אפס / סנדוויץ' (<a href="#r-sandwich">4.12</a>)</td></tr>
+</tbody></table></div>
+
+<div class="ex"><header>דוגמה · שתי שאלות "מעורבבות"</header><div class="body">
+<p class="q">(א) \(\lim_{x\to0}\dfrac{e^x-1}{\tan4x}\) (ב) \(\lim_{x\to0}\dfrac{1-\cos2x}{x\sin x}\)</p>
+<steps>
+# (א) \(\frac00\), מעריכית ו-tan
+\frac{e^x-1}{\tan4x}=\frac{\frac{e^x-1}{x}\cdot x}{\frac{\tan4x}{4x}\cdot4x} || מייצרים את המכנים של שתי התבניות (כופלים ומחלקים)
+=\frac{\frac{e^x-1}{x}}{\frac{\tan4x}{4x}}\cdot\frac{x}{4x}=\frac{\frac{e^x-1}{x}}{\frac{\tan4x}{4x}}\cdot\frac14 || מצמצמים x
+! \to\frac11\cdot\frac14=\frac14 || שתי התבניות → 1
+# (ב) \(\frac00\), \(1-\cos\)
+1-\cos2x=\frac{(1-\cos2x)(1+\cos2x)}{1+\cos2x} || כופלים ומחלקים ב"צמוד" \(1+\cos2x\)
+=\frac{1-\cos^22x}{1+\cos2x}=\frac{\sin^22x}{1+\cos2x} || הפרש ריבועים, ואז \(\sin^2+\cos^2=1\)
+\frac{1-\cos2x}{x\sin x}=\frac{\sin^22x}{x\sin x\,(1+\cos2x)} || מציבים את זה בשבר המקורי
+=\frac{\left(\frac{\sin2x}{2x}\right)^2\cdot(2x)^2}{\frac{\sin x}{x}\cdot x\cdot x\,(1+\cos2x)} || מייצרים \(2x\) מתחת לכל \(\sin2x\), ו-x מתחת ל-\(\sin x\)
+=\frac{\left(\frac{\sin2x}{2x}\right)^2}{\frac{\sin x}{x}}\cdot\frac{4x^2}{x^2}\cdot\frac1{1+\cos2x} || מפרידים; \((2x)^2=4x^2\), ומצמצמים \(x^2\)
+! \to\frac{1^2}{1}\cdot4\cdot\frac1{1+1}=2 || כל תבנית → 1; \(\cos0=1\)
+</steps>
+</div></div>
+
+<check>
+<cq>
+<q>איזה כלי? (אל תחשבו עד הסוף) (א) \(\lim_{x\to\infty}\left(\frac{x^2+1}{x^2-4}\right)^{x^2}\) (ב) \(\lim_{x\to-\infty}\frac{\sqrt{x^2+1}}{x}\) (ג) \(\lim_{x\to4}\frac{\sqrt x-2}{x-4}\) (ד) \(\lim_{x\to0^-}3^{1/x}\)</q>
+<p>(א) \(1^\infty\) → e (ב) \(\sqrt{x^2}=-x\) (ג) צמוד או נוסחה (2) (ד) \(3^{-\infty}=0\)</p>
+<steps>
+\alpha=\frac{x^2+1-(x^2-4)}{x^2-4}=\frac5{x^2-4} || (א) בסיס → 1, מעריך → \(\infty\): \(1^\infty\); \(\alpha\) = בסיס פחות 1
+\alpha\beta=\frac{5x^2}{x^2-4}\to5\Rightarrow e^5 || כופלים במעריך \(x^2\); מעלות שוות
+\frac{-x\sqrt{1+\frac1{x^2}}}{x}\to-1 || (ב) ב-\(-\infty\)
+\frac{x^{\frac12}-4^{\frac12}}{x-4}\to\frac12\cdot4^{-\frac12}=\frac14 || (ג) נוסחה (2)
+! 3^{\frac1{0^-}}=3^{-\infty}=0 || (ד) בסיס גדול מ-1
+</steps>
+</cq>
+</check>
+</section>
+
+</div></main>
+</div>
+

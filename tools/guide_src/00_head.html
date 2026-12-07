@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>חדו"א 1 – חומר הקורס</title>
+<meta name="description" content="חומר הקורס למבחן אמצע בחדו&quot;א 1: קבוצות ופונקציות יסוד, פונקציות טריגונומטריות ותחום הגדרה, פונקציה מפוצלת, מורכבת וזוגיות, גבולות – שלב אחרי שלב, עם מתכון לכל סוג שאלה">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="site.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<nav class="topbar" aria-label="ניווט">
+  <div class="in">
+    <b>חדו"א 1 · חומר הקורס</b>
+    <a class="pill" data-part="sets" href="#ch1">1 · קבוצות ופונקציות יסוד</a>
+    <a class="pill" data-part="trig" href="#ch2">2 · טריגו ותחום הגדרה</a>
+    <a class="pill" data-part="func" href="#ch3">3 · מפוצלת, מורכבת, זוגיות</a>
+    <a class="pill" data-part="lim" href="#ch4">4 · גבולות</a>
+    <a class="pill" data-part="famous" href="#ch5">5 · גבולות מפורסמים</a>
+    <a class="pill" href="basics.html">רקע מאפס</a>
+    <a class="pill" href="formulas.html">דף נוסחאות</a>
+    <a class="pill" href="exams.html">מבחנים</a>
+    <a class="pill" href="index.html">דף הבית</a>
+    <button class="pill btn" id="themeBtn" type="button">מצב תצוגה</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="kicker">חשבון דיפרנציאלי ואינטגרלי 1 · הכנה למבחן אמצע</div>
+  <h1>חומר הקורס</h1>
+  <p class="lede">כל החומר של מבחן האמצע לפי סיכומי הקורס – חמישה פרקים. בכל נושא: קודם תמונה (גרף), אחר כך ההגדרה, דוגמאות פתורות <b>שורה אחרי שורה</b> עם הסבר ליד כל שורה, מלכודות נפוצות, ובסוף שאלות לבדיקה עצמית. לכל סוג שאלה שחוזר במבחן יש <b>מתכון</b> – רשימת צעדים קבועה. חסר לכם רקע (חזקות, לוגריתמים, אי-שוויונות, מעגל היחידה)? הוא נמצא ב<a href="basics.html">רקע מאפס</a>.</p>
+  <div class="days">
+    <a class="day" href="#ch1" data-part="sets"><div class="d">פרק 1</div><h2>קבוצות, קטעים ופונקציות יסוד</h2><p>קטעים ומערכות אי-שוויונות, ישר, חזקות ושורשים, מעריכית ולוגריתמית, המספר <span class="li">e</span>, פתרון משוואות בעזרת גרפים.</p></a>
+    <a class="day" href="#ch2" data-part="trig"><div class="d">פרק 2</div><h2>פונקציות טריגונומטריות ותחום הגדרה</h2><p>sin, cos, tan, cot, החסימות שלהן, <span class="li">arcsin</span> ו-<span class="li">arccos</span> והטווחים שלהן, ותחום הגדרה של כל פונקציה.</p></a>
+    <a class="day" href="#ch3" data-part="func"><div class="d">פרק 3</div><h2>מפוצלת, מורכבת, ערך מוחלט וזוגיות</h2><p>גרף של פונקציה מפוצלת, <span class="li">f(x+1)</span>, ערך מוחלט, הזזות של גרפים, ופונקציה זוגית / אי-זוגית.</p></a>
+    <a class="day" href="#ch4" data-part="lim"><div class="d">פרק 4</div><h2>גבולות</h2><p>מה זה גבול, חד-צדדיים ופונקציה מפוצלת, חשבון אינסוף, \(\frac00\) (פירוק, צמוד), \(\frac\infty\infty\) ו-\(\sqrt{x^2}=|x|\), \(\infty-\infty\), \(e^{1/x}\), סנדוויץ' ורציפות.</p></a>
+    <a class="day" href="#ch5" data-part="famous"><div class="d">פרק 5</div><h2>גבולות מפורסמים</h2><p>\(\frac{\sin x}{x}\), המספר e ומקרה \(1^\infty\) (המתכון \(e^{\lim\alpha\beta}\)), \(\frac{a^x-1}{x}\), \(\frac{x^n-a^n}{x-a}\) – ומפת החלטות: איזה כלי לאיזה גבול.</p></a>
+  </div>
+  <div class="legend">
+    <span><span class="sheet">בדף הנוסחאות</span> מופיע בדף שמקבלים במבחן</span>
+    <span><span class="nosheet">לזכור בעל פה</span> לא מופיע בדף – צריך לזכור</span>
+    <span><i class="sw" style="background:var(--trap)"></i>מלכודת נפוצה</span>
+  </div>
+</header>
+
+<main class="page"><div class="flow">
+<div class="recap" id="recipes">
+<h3>כל המתכונים – לפי סוג השאלה במבחן</h3>
+<ul>
+<li><a href="#r-system">מערכת אי-שוויונות / אי-שוויון כפול</a></li>
+<li><a href="#r-lnc">טענות על \(y=\ln(x^2+c)\): מוגדרת לכל x? ערכים חיוביים בלבד?</a></li>
+<li><a href="#r-graph-solve">כמה פתרונות יש למשוואה (בעזרת גרפים)</a></li>
+<li><a href="#r-trig-value">ערך של ביטוי כמו \(\sin(-\frac\pi4)+\cos(-\frac\pi3)\)</a></li>
+<li><a href="#r-trig-range">איזו טענה נכונה: \(-2\le\sin4x-1\le0\) וכדומה</a></li>
+<li><a href="#r-arc">ערך של \(\arcsin\), \(\arccos\), \(\arctan\), \(\text{arccot}\)</a></li>
+<li><a href="#r-domain">תחום הגדרה (שורשים, לוגריתמים, מכנים, arcsin/arccos)</a></li>
+<li><a href="#r-piecewise-graph">איזו נוסחה מתאימה לגרף של פונקציה מפוצלת</a></li>
+<li><a href="#r-fx1">\(f(x+1)\) – הצבה של ביטוי בפונקציה</a></li>
+<li><a href="#r-abs-graph">שרטוט פונקציה עם ערך מוחלט</a></li>
+<li><a href="#r-abs-line">איזו נוסחה מתאימה לגרף \(y=a|x|+b\)</a></li>
+<li><a href="#r-parity">זוגית / אי-זוגית / חסרת זוגיות</a></li>
+<li><a href="#r-first">גבול – הצעד הראשון: מציבים, ומזהים מקרה בלתי מוגדר</a></li>
+<li><a href="#r-onesided">גבול חד-צדדי / "האם הגבול קיים?" (ערך מוחלט, \(\sqrt{x^2}\), \(\frac b0\))</a></li>
+<li><a href="#r-pw-param">לאיזה a קיים גבול של פונקציה מפוצלת</a></li>
+<li><a href="#r-factor">\(\frac00\) עם פולינומים – פירוק לגורמים</a></li>
+<li><a href="#r-conjugate">\(\frac00\) עם שורש – כפל בצמוד (גם עם פרמטר a)</a></li>
+<li><a href="#r-rational-inf">\(\frac\infty\infty\) רציונלית – משווים חזקות (וגם "מצאו b")</a></li>
+<li><a href="#r-sqrt-inf">\(\frac\infty\infty\) עם שורש – \(\sqrt{x^2}=-x\) כש-\(x\to-\infty\)</a></li>
+<li><a href="#r-inf-minus">\(\infty-\infty\): \(\sqrt{x^2+\dots}-x\) ב-\(\pm\infty\)</a></li>
+<li><a href="#r-power-limit">גבולות מוכרים וגבול של חזקה \(f^g\) (בסיס שלא שואף ל-1)</a></li>
+<li><a href="#r-exp-onesided">\(e^{1/x}\), \(0.8^{1/x}\), \(\sin(0.8^{1/x})\) – גבולות חד-צדדיים ב-0</a></li>
+<li><a href="#r-sandwich">כלל הסנדוויץ' / "מי שואפת ל-0 באינסוף" (\(\frac{\sin x}x\))</a></li>
+<li><a href="#r-continuity">לאיזה m הפונקציה רציפה</a></li>
+<li><a href="#r-sinx">\(\frac00\) עם sin / tan – \(\frac{\sin\square}\square\to1\)</a></li>
+<li><a href="#r-one-inf">\(1^\infty\) → \(e^{\lim\alpha\beta}\) (כולל פרמטרים והשוואות)</a></li>
+<li><a href="#r-famous-other">\(\frac{a^x-1}x\), \(\frac{\ln(1+x)}x\), \(\frac{x^n-a^n}{x-a}\)</a></li>
+<li><a href="#r-strategy">מפת החלטות: איזה כלי לאיזה גבול</a></li>
+</ul>
+</div>
+</div></main>
+
