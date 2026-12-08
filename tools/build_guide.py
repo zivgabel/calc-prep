@@ -20,6 +20,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from plot import plot, numberline, signline, unit_circle, esc  # noqa: E402,F401
 from htmlmacros import expand  # noqa: E402
+from practice import inject as inject_practice  # noqa: E402
 
 PI = math.pi
 F = {}
@@ -534,7 +535,7 @@ F["e_conv"] = plot(functions=[{"f": lambda x: (1 + 1 / x) ** x, "domain": (0.05,
 def build():
     parts = sorted(glob.glob(os.path.join(HERE, "guide_src", "*.html")))
     src = "".join(open(p, encoding="utf-8").read() for p in parts)
-    out = expand(src, F)
+    out = expand(inject_practice(src), F)
     dst = os.path.join(HERE, "..", "docs", "guide.html")
     with open(dst, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(out)

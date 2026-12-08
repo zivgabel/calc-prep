@@ -70,3 +70,18 @@ details.xsol[open]>summary{background:var(--accent);color:var(--card)}
   body.p-key .xq{break-inside:auto}
   .xguide{display:none}
 }
+/* ---------- practice questions inside the guide chapters (tools/practice.py) ---------- */
+.pq{background:var(--card);border:1px solid var(--rule);border-radius:var(--r);padding:14px 16px 10px;margin:14px 0;scroll-margin-top:4.5rem}
+.pq-h{display:flex;gap:10px;align-items:center;margin-bottom:.3em}
+.pq-h small{color:var(--ink-3);font-weight:700}
+h4.pr-set{margin-top:1.8em}
+.pq .xo.right{border-color:var(--ok);background:var(--ok-bg)}
+.pq .xo.right .L{background:var(--ok);border-color:var(--ok);color:var(--card)}
+.pq .xo.wrong{border-color:var(--trap);background:var(--trap-bg)}
+.pq .xo.wrong .L{background:var(--trap);border-color:var(--trap);color:var(--card)}
+.pq.solved .xo{cursor:default}
+.pq-fb{margin:.2em 0 .4em;font-weight:800;min-height:1.2em}
+.pq-fb.ok{color:var(--ok)}
+.pq-fb.bad{color:var(--trap)}
+@media (max-width:560px){.pq{padding:12px 10px 8px}}
+@media print{.pq{break-inside:avoid;border-color:#bbb}}

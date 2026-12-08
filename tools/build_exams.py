@@ -136,6 +136,7 @@ def render(d, rec):
 def main():
     rec = recipes()
     exams = [json.load(io.open(f, encoding="utf-8")) for f in glob.glob(os.path.join(EXDIR, "*.json"))]
+    exams = [d for d in exams if d["kind"] != "topic"]   # topic practice sets are rendered inside the guide chapters
     exams.sort(key=lambda d: ORDER.index(d["id"]) if d["id"] in ORDER else 99)
     for d in exams:
         io.open(os.path.join(DOCS, f'exam-{d["id"]}.html'), "w", encoding="utf-8", newline="\n").write(render(d, rec))

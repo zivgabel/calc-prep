@@ -63,3 +63,17 @@ window.renderMath=function(root){
   addEventListener("beforeprint",()=>{opened=[...document.querySelectorAll("details:not([open])")];opened.forEach(d=>d.open=true);});
   addEventListener("afterprint",()=>{opened.forEach(d=>d.open=false);opened=[];});
 })();
+
+/* practice questions inside the guide chapters: pick an option → right / wrong; wrong ones can be retried */
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".pq .xo"); if(!b) return;
+  const q=b.closest(".pq"); if(q.classList.contains("solved")) return;
+  const fb=q.querySelector(".pq-fb");
+  if(+b.dataset.i===+q.dataset.a){
+    b.classList.add("right"); q.classList.add("solved");
+    fb.className="pq-fb ok"; fb.textContent="נכון! ✓ כדאי לקרוא את הפתרון גם כשצודקים.";
+  }else{
+    b.classList.add("wrong");
+    fb.className="pq-fb bad"; fb.textContent="לא נכון – נסו שוב, או פתחו את הפתרון שלב אחרי שלב.";
+  }
+});
