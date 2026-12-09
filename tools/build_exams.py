@@ -160,7 +160,8 @@ def main():
   <h1>מבחנים</h1>
   <p class="lede">מבחן האמצע הוא שאלות אמריקאיות על פונקציות וגבולות. כאן יש את <b>מאגר השאלות של הקורס</b> – כל שאלה פתורה שלב אחרי שלב – ו<b>שלושה מבחני תרגול חדשים</b> של 20 שאלות, באותם נושאים ובאותה רמה, עם מספרים אחרים. כדאי להתחיל מהמאגר, ואחר כך לעשות את מבחני התרגול בתנאי מבחן.</p>
 </header>
-<main class="xwrap"><div class="days xcards">
+<main class="xwrap"><div class="callout tip prbox"><span class="tag">חדש: 120 שאלות תרגול</span><p>בסוף כל פרק בחומר הקורס יש עכשיו <b>"תרגול נוסף"</b>: שאלות אמריקאיות לפי נושא, מהקלה ועד רמת מבחן. לוחצים על תשובה ורואים מיד אם צדקתם, ויש פתרון שלב אחרי שלב. קפיצה ישירה לתרגול:</p><p class="prlinks"><a class="pill" href="guide.html#pr-ch1">פרק 1 · קבוצות ופונקציות יסוד</a><a class="pill" href="guide.html#pr-ch2">פרק 2 · טריגונומטריה ותחום הגדרה</a><a class="pill" href="guide.html#pr-ch3">פרק 3 · מפוצלת, מורכבת וזוגיות</a><a class="pill" href="guide.html#pr-ch4">פרק 4 · גבולות</a><a class="pill" href="guide.html#pr-ch5">פרק 5 · גבולות מפורסמים</a></p></div>
+<div class="days xcards">
 {"".join(cards)}
 </div>
 <div class="callout tip"><span class="tag">איך להתאמן</span><ul>

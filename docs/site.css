@@ -340,3 +340,5 @@ ul.opts>li{margin:0;padding:2px 0;font-weight:600}
   body.formulas .part-head *,body.formulas h3{break-after:avoid}
   a{color:inherit;text-decoration:none}
 }
+.prlinks{display:flex;flex-wrap:wrap;gap:6px}
+.prbox{margin-top:1.2em}
