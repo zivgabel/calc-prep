@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>דף נוסחאות אישי</title>
+<meta name="description" content="דף נוסחאות אישי מרוכז למבחן האמצע בחדו&quot;א 1 – שני עמודי A4 להדפסה: אלגברה, אי-שוויונות, טריגונומטריה, תחום הגדרה, פונקציות, גבולות, גבולות מפורסמים, רציפות ומפת החלטות">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  renderMathInElement(document.body, {
+    delimiters: [{left: "\\[", right: "\\]", display: true}, {left: "\\(", right: "\\)", display: false}],
+    throwOnError: false
+  });
+  document.documentElement.classList.add("ready");
+});
+</script>
+<style>
+:root{--ink:#1b1f24;--ink2:#4a5360;--line:#c9d0d8;--bg:#f4f1ea;--paper:#fff;
+  --c1:#1f5fa8;--c2:#a8461f;--c3:#2e7d4f;--c4:#7a3fa0;--c5:#b0262f;--hl:#fff3c4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ink:#e6e9ee;--ink2:#a9b2bf;--line:#3a424d;--bg:#15181c;--paper:#1e2227;
+  --c1:#7fb2ee;--c2:#f0a07a;--c3:#7fd0a0;--c4:#c9a0ef;--c5:#f08a90;--hl:#4a4320}}
+:root[data-theme="dark"]{--ink:#e6e9ee;--ink2:#a9b2bf;--line:#3a424d;--bg:#15181c;--paper:#1e2227;
+  --c1:#7fb2ee;--c2:#f0a07a;--c3:#7fd0a0;--c4:#c9a0ef;--c5:#f08a90;--hl:#4a4320}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Assistant,Arial,sans-serif;font-size:14px;line-height:1.35}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;max-width:1200px;margin:0 auto;padding:12px 16px}
+.bar h1{font-size:20px;margin:0}
+.bar .acts{display:flex;gap:8px;flex-wrap:wrap}
+.bar a,.bar button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:5px 12px;text-decoration:none;cursor:pointer}
+.intro{max-width:1200px;margin:0 auto;padding:0 16px 10px;color:var(--ink2)}
+.sheet{max-width:1200px;margin:0 auto 24px;padding:0 16px}
+.page{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:16px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+@media (max-width:900px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.cols{grid-template-columns:1fr}}
+.m{overflow-x:auto;overflow-y:hidden}
+.box{break-inside:avoid;border:1px solid var(--line);border-top:3px solid var(--c);border-radius:6px;padding:5px 7px 6px;margin:0 0 8px;--c:var(--c1)}
+.box h2{font-size:1.02em;margin:0 0 3px;color:var(--c);font-weight:800}
+.box h3{font-size:.95em;margin:5px 0 1px;font-weight:700}
+.box p,.box li{margin:2px 0}
+.box ul{margin:2px 0;padding-inline-start:16px}
+.alg{--c:var(--c1)}.trig{--c:var(--c3)}.fun{--c:var(--c4)}.lim{--c:var(--c2)}.fam{--c:var(--c5)}
+.m{direction:ltr;display:flex;flex-wrap:wrap;justify-content:center;column-gap:1.3em;row-gap:2px;margin:3px 0}
+.m>span{white-space:nowrap}
+.m .katex-display{margin:2px 0}
+.trap{background:var(--hl);border-radius:4px;padding:1px 4px}
+table{border-collapse:collapse;width:100%;font-size:.93em;margin:3px 0}
+th,td{border:1px solid var(--line);padding:1px 3px;text-align:center}
+th{font-weight:700}
+td.r,th.r{text-align:right}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.pg{font-weight:800;font-size:1.05em;margin:0 0 6px;color:var(--ink2);display:flex;justify-content:space-between}
+.katex{font-size:1.05em}
+@media print{
+  @page{size:A4;margin:7mm}
+  :root{--ink:#000;--ink2:#333;--line:#999;--bg:#fff;--paper:#fff;--hl:#fff1b8}
+  body{font-size:7.9pt;line-height:1.25;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .bar,.intro,.noprint{display:none}
+  .sheet{max-width:none;padding:0;margin:0}
+  .page{border:0;border-radius:0;padding:0;margin:0;break-after:page}
+  .cols{grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5mm}
+  .m{overflow:visible}
+  .page:last-child{break-after:auto}
+  .box{margin-bottom:2.2mm;padding:1.2mm 1.6mm}
+  .katex{font-size:1em}
+  .katex-display{margin:1px 0}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <h1>דף נוסחאות אישי · חדו"א 1</h1>
+  <div class="acts">
+    <button type="button" onclick="window.print()">🖨 הדפסה (2 עמודי A4)</button>
+    <a href="formulas.html">דף הנוסחאות המוסבר</a>
+    <a href="index.html">דף הבית</a>
+  </div>
+</div>
+<p class="intro">כל מה שחשוב למבחן האמצע, מרוכז בשני עמודים. אפשר להדפיס כמו שזה (דף אחד, דו-צדדי), או להעתיק ממנו בכתב יד ולהוסיף דברים משלכם. המסגרות הצהובות הן מלכודות נפוצות.</p>
+
+<div class="sheet">
+<!-- ============================== PAGE 1 ============================== -->
+<section class="page">
+<div class="pg"><span>דף נוסחאות · עמוד 1: אלגברה, טריגונומטריה, פונקציות</span><span>חדו"א 1 · מבחן אמצע</span></div>
+
+<div class="cols">
+<div class="col">
+<div class="box alg"><h2>סימונים</h2>
+<table>
+<tr><td>\(\in\)</td><td class="r">שייך: \(2\in\mathbb N\)</td><td>\(\notin\)</td><td class="r">לא שייך: \(\frac12\notin\mathbb Z\)</td></tr>
+<tr><td>\(\subseteq\)</td><td class="r">מוכל (או שווה)</td><td>\(\subset\)</td><td class="r">מוכל ממש (יש שמשתמשים בו גם ל"מוכל")</td></tr>
+<tr><td>\(\cap\)</td><td class="r">חיתוך: בשתיהן</td><td>\(\cup\)</td><td class="r">איחוד: באחת לפחות</td></tr>
+<tr><td>\(\wedge\)</td><td class="r">וגם</td><td>\(\vee\)</td><td class="r">או</td></tr>
+<tr><td>\(\setminus\)</td><td class="r">הפרש: \(A\setminus B\) = ב-A ולא ב-B</td><td>\(\varnothing\)</td><td class="r">קבוצה ריקה</td></tr>
+<tr><td>\(\forall\)</td><td class="r">לכל</td><td>\(\exists\)</td><td class="r">קיים</td></tr>
+<tr><td>\(\Rightarrow\)</td><td class="r">גורר ("אם… אז")</td><td>\(\iff\)</td><td class="r">אם ורק אם</td></tr>
+<tr><td>\(\{x\mid\dots\}\)</td><td class="r" colspan="3">"כל ה-x כך ש…" (גם \(\{x:\dots\}\))</td></tr>
+</table>
+<p>ℕ טבעיים \(\{1,2,3,\dots\}\) · ℤ שלמים · ℚ רציונליים (שברים) · ℝ ממשיים.</p>
+<div class="m"><span>\(\mathbb N\subset\mathbb Z\subset\mathbb Q\subset\mathbb R\)</span><span>\(\sqrt2,\pi,e\notin\mathbb Q\)</span></div>
+</div>
+
+<div class="box alg"><h2>כפל מקוצר</h2>
+<div class="m"><span>\(a^2-b^2=(a-b)(a+b)\)</span><span>\((a\pm b)^2=a^2\pm2ab+b^2\)</span></div>
+<div class="m"><span>\((a\pm b)^3=a^3\pm3a^2b+3ab^2\pm b^3\)</span></div>
+<div class="m"><span>\(a^3-b^3=(a-b)(a^2+ab+b^2)\)</span></div>
+<div class="m"><span>\(a^3+b^3=(a+b)(a^2-ab+b^2)\)</span></div>
+</div>
+
+<div class="box alg"><h2>משוואה ריבועית \(ax^2+bx+c=0\)</h2>
+<div class="m"><span>\(x_{1,2}=\dfrac{-b\pm\sqrt{\Delta}}{2a},\)</span><span>\(\Delta=b^2-4ac\)</span></div>
+<p>\(\Delta\gt 0\): שני שורשים · \(\Delta=0\): שורש אחד · \(\Delta\lt 0\): אין שורשים ממשיים, ואז הביטוי תמיד <b>בסימן של a</b>.</p>
+<div class="m"><span>\(ax^2+bx+c=a(x-x_1)(x-x_2)\ \ (\Delta\ge0)\)</span></div>
+<div class="m"><span>\(x_1+x_2=-\tfrac ba\)</span><span>\(x_1x_2=\tfrac ca\)</span></div>
+<p>קודקוד הפרבולה: \(x=-\frac b{2a}\).</p>
+<p>ישר (שיפוע, משוואה דרך נקודה, מאונכים):</p>
+<div class="m"><span>\(m=\frac{y_2-y_1}{x_2-x_1}\)</span><span>\(y-y_0=m(x-x_0)\)</span><span>\(m_1m_2=-1\)</span></div>
+</div>
+
+<div class="box alg"><h2>חזקות ושורשים</h2>
+<div class="m"><span>\(a^na^m=a^{n+m}\)</span><span>\(\frac{a^n}{a^m}=a^{n-m}\)</span><span>\((a^n)^m=a^{nm}\)</span></div>
+<div class="m"><span>\((ab)^n=a^nb^n\)</span><span>\(a^0=1\)</span><span>\(a^{-n}=\frac1{a^n}\)</span><span>\(a^{\frac mn}=\sqrt[n]{a^m}\)</span></div>
+<div class="m"><span>\(\sqrt[n]{ab}=\sqrt[n]a\sqrt[n]b\)</span><span>\(\sqrt{x^2}=|x|\)</span></div>
+<p>(החוקים ל-\(a,b\gt0\).) חזקה של בסיס חיובי תמיד חיובית:</p>
+<div class="m"><span>\(a^x\gt 0\)</span><span>\(e^{-\infty}=0\)</span></div>
+</div>
+
+<div class="box alg"><h2>לוגריתמים</h2>
+<div class="m"><span>\(\log_ab=x\iff a^x=b\)</span><span>\((a\gt 0,\ a\ne1,\ b\gt 0)\)</span></div>
+<div class="m"><span>\(\log(xy)=\log x+\log y\ \ (x,y\gt0)\)</span><span>\(\log\frac xy=\log x-\log y\)</span></div>
+<div class="m"><span>\(\log x^k=k\log x\ \ (x\gt0)\)</span><span>\(\ln x^2=2\ln|x|\)</span><span>\(\log_ab=\dfrac{\ln b}{\ln a}\)</span></div>
+<div class="m"><span>\(\ln1=0\)</span><span>\(\ln e=1\)</span><span>\(e^{\ln x}=x\ (x\gt 0)\)</span><span>\(\ln e^x=x\)</span></div>
+<div class="m"><span>\(\ln x\lt 0\iff 0\lt x\lt 1\)</span><span>\(\ln x\gt 0\iff x\gt 1\)</span><span>\(e\approx2.718\)</span></div>
+</div>
+
+<div class="box alg"><h2>קטעים ואי-שוויונות</h2>
+<p>\([a,b]\) סגור (הקצוות בפנים) · \((a,b)\) פתוח · \((-\infty,a]\) <span class="trap">סגור! a בפנים</span> · ∞ תמיד עם סוגר עגול.</p>
+<div class="m"><span>\(|x|\lt a\iff -a\lt x\lt a\)</span><span>\(|x|\gt a\iff x\lt -a\ \vee\ x\gt a\)</span></div>
+<div class="m"><span>\(|x-c|\lt r\iff c-r\lt x\lt c+r\)</span></div>
+<p>כפל/חילוק במספר שלילי <b>הופך</b> את הסימן. שבר או ריבועי ← <b>טבלת סימנים</b> (שורשים של מונה ומכנה; מכנה = 0 תמיד נקודה ריקה). לא מכפילים במכנה שסימנו לא ידוע.</p>
+<p>"וגם" = חיתוך ∩ · "או" = איחוד ∪</p>
+</div>
+
+</div>
+<div class="col">
+<div class="box trig"><h2>מעגל היחידה (\(\pi=180^\circ\))</h2>
+<table>
+<tr><th>x</th><th>0</th><th>\(\frac\pi6\)</th><th>\(\frac\pi4\)</th><th>\(\frac\pi3\)</th><th>\(\frac\pi2\)</th><th>\(\frac{2\pi}3\)</th><th>\(\frac{3\pi}4\)</th><th>\(\frac{5\pi}6\)</th><th>\(\pi\)</th></tr>
+<tr><th>sin</th><td>0</td><td>\(\frac12\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac{\sqrt3}2\)</td><td>1</td><td>\(\frac{\sqrt3}2\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac12\)</td><td>0</td></tr>
+<tr><th>cos</th><td>1</td><td>\(\frac{\sqrt3}2\)</td><td>\(\frac{\sqrt2}2\)</td><td>\(\frac12\)</td><td>0</td><td>\(-\frac12\)</td><td>\(-\frac{\sqrt2}2\)</td><td>\(-\frac{\sqrt3}2\)</td><td>−1</td></tr>
+<tr><th>tan</th><td>0</td><td>\(\frac1{\sqrt3}\)</td><td>1</td><td>\(\sqrt3\)</td><td>—</td><td>\(-\sqrt3\)</td><td>−1</td><td>\(-\frac1{\sqrt3}\)</td><td>0</td></tr>
+</table>
+<p>\(\frac{3\pi}2\): sin = −1, cos = 0 · \(2\pi\): כמו 0. נקודה על המעגל = \((\cos x,\sin x)\).</p>
+<p>סימנים: רביע I הכול +; II רק sin +; III רק tan, cot +; IV רק cos +.</p>
+</div>
+
+<div class="box trig"><h2>זהויות טריגו</h2>
+<div class="m"><span>\(\sin^2x+\cos^2x=1\)</span><span>\(\tan x=\frac{\sin x}{\cos x}\)</span><span>\(\cot x=\frac{\cos x}{\sin x}\)</span></div>
+<div class="m"><span>\(1+\tan^2x=\frac1{\cos^2x}\)</span><span>\(\sin2x=2\sin x\cos x\)</span></div>
+<div class="m"><span>\(\cos2x=\cos^2x-\sin^2x=1-2\sin^2x=2\cos^2x-1\)</span></div>
+<div class="m"><span>\(\sin(-x)=-\sin x\)</span><span>\(\cos(-x)=\cos x\)</span><span>\(\tan(-x)=-\tan x\)</span></div>
+<div class="m"><span>\(\sin(\pi-x)=\sin x\)</span><span>\(\cos(\pi-x)=-\cos x\)</span><span>\(\sin(\tfrac\pi2-x)=\cos x\)</span></div>
+<p>\(-1\le\sin,\cos\le1\) · מחזור: sin, cos ← \(2\pi\); tan, cot ← \(\pi\).</p>
+<p>\(A\sin(kx)+B\) נע בין \(B-|A|\) ל-\(B+|A|\).</p>
+<p>פתרון משוואות (k שלם):</p>
+<div class="m"><span>\(\sin x=a:\)</span><span>\(x=\arcsin a+2k\pi\ \ \vee\ \ x=\pi-\arcsin a+2k\pi\)</span></div>
+<div class="m"><span>\(\cos x=a:\ \ x=\pm\arccos a+2k\pi\)</span><span>\(\tan x=a:\ \ x=\arctan a+k\pi\)</span></div>
+</div>
+
+<div class="box trig"><h2>פונקציות הפוכות</h2>
+<table>
+<tr><th></th><th>תחום</th><th>טווח</th><th>זוגיות</th></tr>
+<tr><th>arcsin</th><td>\([-1,1]\)</td><td>\([-\frac\pi2,\frac\pi2]\)</td><td>אי-זוגית</td></tr>
+<tr><th>arccos</th><td>\([-1,1]\)</td><td>\([0,\pi]\)</td><td>חסרת</td></tr>
+<tr><th>arctan</th><td>ℝ</td><td><span class="trap">\((-\frac\pi2,\frac\pi2)\)</span></td><td>אי-זוגית</td></tr>
+<tr><th>arccot</th><td>ℝ</td><td>\((0,\pi)\)</td><td>חסרת</td></tr>
+</table>
+<div class="m"><span>\(\arccos(-x)=\pi-\arccos x\)</span><span>\(\arcsin x+\arccos x=\tfrac\pi2\)</span></div>
+<div class="m"><span>\(\arcsin(-\tfrac12)=-\tfrac\pi6\)</span><span>\(\arccos(-\tfrac12)=\tfrac{2\pi}3\)</span><span>\(\arctan1=\tfrac\pi4\)</span><span>\(\arctan\sqrt3=\tfrac\pi3\)</span></div>
+<p class="trap">arcsin של שלילי יוצא שלילי (\(-\frac\pi6\), לא \(\frac{7\pi}6\)).</p>
+</div>
+
+</div>
+<div class="col">
+<div class="box fun"><h2>תחום הגדרה</h2>
+<table>
+<tr><th class="r">יש בפונקציה</th><th class="r">תנאי</th></tr>
+<tr><td class="r">מכנה \(\frac{\ }{g}\)</td><td class="r">\(g\ne0\)</td></tr>
+<tr><td class="r">\(\sqrt{g}\), \(\sqrt[4]{g}\) (שורש זוגי)</td><td class="r">\(g\ge0\) (במכנה: \(g\gt 0\))</td></tr>
+<tr><td class="r">\(\ln g\), \(\log_a g\)</td><td class="r">\(g\gt 0\) ממש</td></tr>
+<tr><td class="r">\(\arcsin g\), \(\arccos g\)</td><td class="r">\(-1\le g\le1\)</td></tr>
+<tr><td class="r">\(\tan g\) / \(\cot g\)</td><td class="r">\(g\ne\frac\pi2+k\pi\) / \(g\ne k\pi\)</td></tr>
+<tr><td class="r">\(\sqrt[3]{\ }\), \(a^x\), sin, cos, arctan, פולינום</td><td class="r">אין תנאי</td></tr>
+</table>
+<p>כמה תנאים ← כולם יחד (חיתוך). \(g(x)^{h(x)}\) ← בסיס \(g\gt 0\).</p>
+</div>
+
+<div class="box fun"><h2>זוגיות</h2>
+<p><b>שלב 0: התחום סימטרי?</b> אם לא (למשל \(\ln x\), \(\sqrt x\)) ← חסרת זוגיות.</p>
+<p>זוגית: \(f(-x)=f(x)\) (סימטרית לציר y) · אי-זוגית: \(f(-x)=-f(x)\) (סימטרית לראשית; אם מוגדרת ב-0 אז \(f(0)=0\)).</p>
+<p>חסרת זוגיות: מספיק x אחד שבו \(f(-x)\ne f(x)\) <b>וגם</b> \(f(-x)\ne-f(x)\).</p>
+<p>זוגית·זוגית = זוגית · אי·אי = <b>זוגית</b> · זוגית·אי = אי (גם בחילוק). זוגית+זוגית = זוגית, אי+אי = אי, אי+קבוע≠0 = חסרת. \(f(\text{זוגית})\) = זוגית.</p>
+<p>זוגיות: \(x^2, |x|, \cos x, e^{x^2}\) · אי-זוגיות: \(x^3, \sin x, \tan x, \arctan x, \ln\frac{1+x}{1-x}\)</p>
+</div>
+
+<div class="box fun"><h2>הזזות, מורכבת, מפוצלת</h2>
+<p>(\(c\gt0\)) \(f(x)+c\) למעלה · \(f(x-c)\) <b>ימינה</b> · \(f(x+c)\) <b>שמאלה</b> · \(-f(x)\) שיקוף בציר x · \(f(-x)\) שיקוף בציר y · \(|f(x)|\) החלק שמתחת לציר x עולה למעלה.</p>
+<p>\((f\circ g)(x)=f(g(x))\): קודם g, אחר כך f. תחום: x בתחום של g <b>וגם</b> \(g(x)\) בתחום של f. \(f(x+1)\): מחליפים כל x ב-\((x+1)\) בסוגריים.</p>
+<p>מפוצלת: \(f(a)\) לפי השורה שבה יש \(=\), \(\le\) או \(\ge\).</p>
+</div>
+
+<div class="box fun"><h2>גרפים בסיסיים</h2>
+<p>\(a^x\): עוברת ב-\((0,1)\), אסימפטוטה \(y=0\); עולה אם \(a\gt 1\), יורדת אם \(0\lt a\lt 1\).</p>
+<p>\(\ln x\): עוברת ב-\((1,0)\), אסימפטוטה \(x=0\), עולה.</p>
+<p>\(\frac1x\): אסימפטוטות \(x=0\), \(y=0\). \(\sqrt x\): מתחילה ב-\((0,0)\).</p>
+<p>\(\arctan x\): אסימפטוטות \(y=\pm\frac\pi2\). \(\tan x\): אסימפטוטות \(x=\frac\pi2+k\pi\).</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============================== PAGE 2 ============================== -->
+<section class="page">
+<div class="pg"><span>דף נוסחאות · עמוד 2: גבולות ורציפות</span><span>חדו"א 1 · מבחן אמצע</span></div>
+
+<div class="cols">
+<div class="col">
+<div class="box lim"><h2>שלב 1: תמיד מציבים</h2>
+<p>יצא מספר ← זו התשובה (פונקציה אלמנטרית שמוגדרת בנקודה).</p>
+<p>יצא \(\frac b0\) (\(b\ne0\)) ← בודקים את סימן המכנה מכל צד ← \(\pm\infty\). צדדים שונים ← הגבול לא קיים.</p>
+<div class="m"><span>\(\lim_{x\to a}f=L\iff \lim_{x\to a^-}f=\lim_{x\to a^+}f=L\)</span></div>
+<p><b>בלתי מוגדרים</b> (צריך כלי):</p>
+<div class="m"><span>\(\frac00\)</span><span>\(\frac\infty\infty\)</span><span>\(0\cdot\infty\)</span><span>\(\infty-\infty\)</span><span>\(1^\infty\)</span><span>\(0^0\)</span><span>\(\infty^0\)</span></div>
+</div>
+
+<div class="box lim"><h2>חשבון אינסוף (\(b\gt 0\), a סופי)</h2>
+<div class="m"><span>\(\infty+\infty=\infty\)</span><span>\(\infty+a=\infty\)</span><span>\(\infty\cdot\infty=\infty\)</span><span>\(b\cdot\infty=\infty\)</span></div>
+<div class="m"><span>\(\frac a{\pm\infty}=0\)</span><span>\(\frac b{0^+}=\infty\)</span><span>\(\frac b{0^-}=-\infty\)</span><span>\(\frac{\infty}{0^+}=\infty\)</span></div>
+<p><b>לא</b> בלתי מוגדרים:</p>
+<div class="m"><span>\(0^\infty=0\)</span><span>\(\infty^\infty=\infty\)</span><span>\(\frac0\infty=0\)</span><span>\(-\infty-\infty=-\infty\)</span></div>
+<div class="m"><span>\(q^{\infty}=\begin{cases}\infty & q\gt 1\\ 0 & 0\le q\lt 1\end{cases}\)</span><span>\(q^{-\infty}=\begin{cases}0 & q\gt 1\\ \infty & 0\lt q\lt 1\end{cases}\)</span></div>
+<p>(q קבוע. בסיס ששואף ל-1 עם מעריך ← ∞ הוא \(1^\infty\): בלתי מוגדר!)</p>
+<p>חוק הסימנים כרגיל:</p>
+<div class="m"><span>\((-b)\cdot\infty=-\infty\)</span><span>\(\frac{-b}{0^+}=-\infty\)</span><span>\((-\infty)(-\infty)=\infty\)</span></div>
+</div>
+
+<div class="box lim"><h2>גבולות מוכרים</h2>
+<div class="m"><span>\(\lim_{x\to\infty}e^x=\infty\)</span><span>\(\lim_{x\to-\infty}e^x=0\)</span></div>
+<div class="m"><span>\(\lim_{x\to0^+}\ln x=-\infty\)</span><span>\(\lim_{x\to\infty}\ln x=\infty\)</span></div>
+<div class="m"><span>\(\lim_{x\to\pm\infty}\arctan x=\pm\tfrac\pi2\)</span><span>\(\lim_{x\to\infty}\text{arccot}\,x=0\)</span><span>\(\lim_{x\to-\infty}\text{arccot}\,x=\pi\)</span></div>
+<div class="m"><span>\(\lim_{x\to0^\pm}\tfrac1x=\pm\infty\)</span><span>\(\lim_{x\to\pm\infty}\tfrac{A}{x^n}=0\ (n=1,2,3,\dots)\)</span></div>
+<div class="m"><span>\(e^{\frac1{0^+}}=\infty\)</span><span>\(e^{\frac1{0^-}}=0\)</span><span>\(0.5^{\frac1{0^+}}=0\)</span><span>\(0.5^{\frac1{0^-}}=\infty\)</span></div>
+<div class="m"><span>\(\arctan\tfrac1{0^\pm}=\pm\tfrac\pi2\)</span></div>
+<p>sin, cos, tan ב-\(\pm\infty\): <b>לא קיים</b>.</p>
+<p>מי גדל מהר יותר ב-∞ (\(a\gt1\), \(k\gt0\)):</p>
+<div class="m"><span>\(\ln x\ll x^k\ll a^x\)</span><span>\(\frac{x^k}{e^x}\to0\)</span><span>\(\frac{\ln x}{x}\to0\)</span></div>
+</div>
+
+<div class="box lim"><h2>\(\frac00\) עם פולינומים / שורשים</h2>
+<p><b>פירוק:</b> x→a נתן \(\frac00\) ← a הוא שורש ← מוציאים \((x-a)\) מהמונה ומהמכנה ומצמצמים.</p>
+<p>השורש השני של \(px^2+qx+r\) כשאחד השורשים \(x_1\) ידוע:</p>
+<div class="m"><span>\(x_2=-\frac qp-x_1\)</span><span>\(x_2=\frac{r}{p\,x_1}\ \ (x_1\ne0)\)</span></div>
+<p><b>צמוד:</b> כופלים ומחלקים בצמוד:</p>
+<div class="m"><span>\((\sqrt A-B)(\sqrt A+B)=A-B^2\)</span></div>
+<p><b>\(|x-a|\)</b> או \(\sqrt{(x-a)^2}\) ← גבול מימין ומשמאל בנפרד.</p>
+</div>
+
+</div>
+<div class="col">
+<div class="box lim"><h2>\(\frac\infty\infty\) ו-\(\infty-\infty\)</h2>
+<p>מוציאים את החזקה הגבוהה ביותר במונה ובמכנה:</p>
+<div class="m"><span>\(\dfrac{a_nx^n+\dots}{b_mx^m+\dots}\to\begin{cases}0 & n\lt m\\ \frac{a_n}{b_m} & n=m\\ \pm\infty & n\gt m\end{cases}\)</span></div>
+<p>כש-n&gt;m הסימן נקבע לפי \(\frac{a_n}{b_m}x^{n-m}\) (זהירות ב-−∞).</p>
+<p class="trap">שורש של \(x^2\) הוא |x|, ולכן הסימן תלוי בכיוון!</p>
+<div class="m"><span>\(x\to+\infty:\ \sqrt{x^2}=x\)</span><span>\(x\to-\infty:\ \sqrt{x^2}=-x\)</span></div>
+<div class="m"><span>\(\sqrt{x^2+6}=|x|\sqrt{1+\tfrac6{x^2}}\)</span></div>
+<p>שורש פחות שורש (ב-+∞ וגם ב-−∞), או שורש פחות x ב-+∞ ← צמוד:</p>
+<div class="m"><span>\(\lim_{x\to\infty}\left(\sqrt{x^2+bx+c}-x\right)=\tfrac b2\)</span></div>
+<p>שורש <b>פחות x</b> ב-−∞: אין בעיה, לא צריך צמוד. אבל שורש <b>ועוד x</b> ב-−∞ הוא \(\infty-\infty\) ← צמוד (יוצא \(-\tfrac b2\)):</p>
+<div class="m"><span>\(x\to-\infty:\ \sqrt{x^2+\dots}-x\to\infty+\infty=\infty\)</span></div>
+</div>
+
+<div class="box fam"><h2>הגבולות המפורסמים (כש-\(x\to0\))</h2>
+<div class="m"><span>\(\dfrac{\sin x}{x}\to1\)</span><span>\(\dfrac{\tan x}{x}\to1\)</span><span>\(\dfrac{\sin ax}{bx}\to\dfrac ab\)</span><span>\(\dfrac{\tan ax}{bx}\to\dfrac ab\)</span></div>
+<div class="m"><span>\(\dfrac{1-\cos x}{x^2}\to\dfrac12\)</span><span>\(\dfrac{\arcsin x}{x}\to1\)</span><span>\(\dfrac{\arctan x}{x}\to1\)</span></div>
+<div class="m"><span>\(\dfrac{a^x-1}{x}\to\ln a\)</span><span>\(\dfrac{e^x-1}{x}\to1\)</span><span>\(\dfrac{e^{ax}-1}{x}\to a\)</span></div>
+<div class="m"><span>\(\dfrac{\log_a(1+x)}{x}\to\dfrac1{\ln a}\)</span><span>\(\dfrac{\ln(1+x)}{x}\to1\)</span><span>\(\dfrac{\ln(1+ax)}{x}\to a\)</span></div>
+<div class="m"><span>\(\dfrac{(1+x)^k-1}{x}\to k\)</span></div>
+<div class="m"><span>\(\lim_{x\to1}\dfrac{x^n-1}{x-1}=n\)</span><span>\(\lim_{x\to a}\dfrac{x^n-a^n}{x-a}=na^{n-1}\)</span></div>
+<p>במקום x אפשר כל ביטוי □ ששואף ל-0, <b>בתנאי שהוא זהה בכל המקומות</b>:</p>
+<div class="m"><span>\(\frac{\sin\square}{\square}\xrightarrow[\square\to0]{}1\)</span><span>\(\frac{\sin(x-2)}{x-2}\xrightarrow[x\to2]{}1\)</span></div>
+<p>טריק: כופלים ומחלקים כדי לייצר את התבנית:</p>
+<div class="m"><span>\(\frac{\sin3x}{\tan5x}=\frac{\sin3x}{3x}\cdot\frac{5x}{\tan5x}\cdot\frac35\to\frac35\)</span></div>
+<p class="trap">באינסוף זה לא 1! (חסומה חלקי ∞):</p>
+<div class="m"><span>\(\lim_{x\to\infty}\frac{\sin x}{x}=0\)</span></div>
+</div>
+
+<div class="box fam"><h2>המספר e ומקרה \(1^\infty\)</h2>
+<div class="m"><span>\(\lim_{x\to0}(1+x)^{\frac1x}=e\)</span><span>\(\lim_{x\to\infty}\left(1+\tfrac1x\right)^x=e\)</span></div>
+<div class="m"><span>\(\left(1+\tfrac ax\right)^x\xrightarrow[x\to\infty]{}e^a\)</span><span>\((1+ax)^{\frac1x}\xrightarrow[x\to0]{}e^a\)</span></div>
+<p><b>מתכון כללי</b> (רק כשהבסיס ← <b>בדיוק</b> 1 והמעריך ← ∞):</p>
+<div class="m"><span>\(\lim f^{\,g}=e^{\lim (f-1)\cdot g}\)</span></div>
+<p>דוגמה (\(x\to\infty\)):</p>
+<div class="m"><span>\(\left(\frac{3x+4}{3x-1}\right)^x\)</span><span>\(f-1=\frac5{3x-1}\)</span><span>\((f-1)\cdot x\to\frac53\)</span><span>\(\Rightarrow e^{5/3}\)</span></div>
+<p>בסיס ששואף למספר אחר (לא 1) ← לא צריך e:</p>
+<div class="m"><span>\(\left(\tfrac25\right)^\infty=0\)</span><span>\(3^\infty=\infty\)</span></div>
+</div>
+
+<div class="box lim"><h2>סנדוויץ' וחסומה</h2>
+<div class="m"><span>\(h\le f\le g,\ \ h\to L,\ g\to L\ \Rightarrow\ f\to L\)</span></div>
+<p>שואפת ל-0 <b>כפול</b> חסומה (sin, cos, arctan) ← 0. למשל:</p>
+<div class="m"><span>\(x\sin\tfrac1x\xrightarrow[x\to0]{}0\)</span><span>\(\frac{\cos x}{x}\xrightarrow[x\to\infty]{}0\)</span></div>
+</div>
+
+</div>
+<div class="col">
+<div class="box lim"><h2>רציפות</h2>
+<p>f רציפה ב-\(x_0\):</p>
+<div class="m"><span>\(\lim_{x\to x_0^-}f=\lim_{x\to x_0^+}f=f(x_0)\)</span></div>
+<p>פונקציה אלמנטרית רציפה בכל נקודה שבה היא מוגדרת. בודקים רק נקודות תפר ונקודות שבהן לא מוגדרת.</p>
+<p>סוגי אי-רציפות: <b>סליקה</b> – הגבול קיים וסופי אבל ≠ \(f(x_0)\) או ש-f לא מוגדרת שם ("חור") · <b>קפיצה (סוג 1)</b> – גבולות חד-צדדיים סופיים ושונים · <b>סוג 2</b> – לפחות אחד מהגבולות החד-צדדיים אינסופי או לא קיים.</p>
+<p><b>פרמטר:</b> מחשבים \(f(x_0)\), גבול שמאלי, גבול ימני ← משווים ופותרים.</p>
+<p>ערך הביניים: f רציפה ב-\([a,b]\), \(f(a)\), \(f(b)\) בסימנים מנוגדים ← יש c עם \(f(c)=0\).</p>
+</div>
+
+<div class="box lim"><h2>מפת החלטות: מה יצא בהצבה ← מה עושים</h2>
+<table>
+<tr><th class="r">יצא</th><th class="r">כלי</th></tr>
+<tr><td class="r">מספר</td><td class="r">זו התשובה</td></tr>
+<tr><td class="r">\(\frac b0\)</td><td class="r">סימן המכנה מכל צד ← ±∞</td></tr>
+<tr><td class="r">\(\frac00\) פולינומים</td><td class="r">פירוק, או \(\frac{x^n-a^n}{x-a}\)</td></tr>
+<tr><td class="r">\(\frac00\) שורש</td><td class="r">צמוד</td></tr>
+<tr><td class="r">\(\frac00\) עם \(|\ |\)</td><td class="r">שני צדדים</td></tr>
+<tr><td class="r">\(\frac00\) sin, tan, \(1-\cos\)</td><td class="r">\(\frac{\sin\square}{\square}\)</td></tr>
+<tr><td class="r">\(\frac00\) \(a^x-1\), \(\ln(1+\square)\)</td><td class="r">\(\ln a\), 1</td></tr>
+<tr><td class="r">\(\frac\infty\infty\)</td><td class="r">חזקה גבוהה; \(\sqrt{x^2}=|x|\)</td></tr>
+<tr><td class="r">\(\infty-\infty\)</td><td class="r">צמוד / הוצאת חזקה</td></tr>
+<tr><td class="r">\(1^\infty\)</td><td class="r">\(e^{\lim(f-1)g}\)</td></tr>
+<tr><td class="r">\(e^{1/0}\), \(a^{1/0}\)</td><td class="r">שני צדדים</td></tr>
+<tr><td class="r">0 · חסומה</td><td class="r">0 (סנדוויץ')</td></tr>
+</table>
+</div>
+
+<div class="box fam"><h2>מלכודות נפוצות</h2>
+<ul>
+<li>\(\sqrt{x^2}=-x\) כש-\(x\to-\infty\).</li>
+<li>\(\ln\) רק ל-\(x\gt 0\); \(\ln x\) ליד 0 פירושו \(0^+\).</li>
+<li>\(e^{-\infty}=0\), לא \(-\infty\). \(0^\infty=0\) – לא בלתי מוגדר.</li>
+<li>arcsin מחזיר רק בין \(-\frac\pi2\) ל-\(\frac\pi2\); arccos רק בין 0 ל-π.</li>
+<li>זוגיות: קודם לבדוק שהתחום סימטרי.</li>
+<li>\(\frac{\sin x}{x}\to1\) רק כש-\(x\to0\).</li>
+<li>\(1^\infty\) – רק כשהבסיס שואף בדיוק ל-1.</li>
+<li>אי-שוויון: הופכים סימן בכפל בשלילי; לא מכפילים במכנה שסימנו לא ידוע.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</div>
+</body>
+</html>
