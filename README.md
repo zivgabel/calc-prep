@@ -200,3 +200,7 @@ unit_circle([(math.pi/6, "π/6")], highlight=math.pi/3, quadrants=True)
 
 Hebrew, warm and clear, addressing the students in plural (אתם / נסו / בדקו). Never put any student's name (or the
 local folder name) in pages, files or commits.
+
+## Licence
+
+Every page ends with a licence notice. After any build script run `python tools/license.py` last. Keep the text in line with `LICENSE`.
