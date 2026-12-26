@@ -342,3 +342,10 @@ ul.opts>li{margin:0;padding:2px 0;font-weight:600}
 }
 .prlinks{display:flex;flex-wrap:wrap;gap:6px}
 .prbox{margin-top:1.2em}
+/* top bar arrows (site.js) */
+.topbar.arrows{display:flex;align-items:center;justify-content:center;padding-inline:4px}
+.topbar.arrows .in{flex:0 1 var(--wide);min-width:0;margin:0;padding-inline:6px}
+.navarr{flex:none;width:36px;height:36px;padding:0;display:grid;place-items:center;border-radius:50%;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.navarr[hidden]{display:none}
+.navarr:disabled{opacity:.3;cursor:default}
+.navarr svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
